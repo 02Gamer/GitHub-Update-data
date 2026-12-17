@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-17T22:24:32+08:00",
+    "updatedAt": "2026-12-18T04:24:38+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4199,
+      "stars": 4200,
       "releases": [
         {
           "kind": "release",
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4013,
+      "stars": 4015,
       "releases": [
         {
           "kind": "commit",
@@ -1342,7 +1342,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8845,
+      "stars": 8846,
       "releases": [
         {
           "kind": "release",
@@ -1422,91 +1422,6 @@ window.REPO_PULSE_UPDATES = {
             "This version currently supports inference with only two engines: ONNXRuntime and OpenVINO. Support for…"
           ],
           "author": "SWHL",
-          "prerelease": false
-        }
-      ]
-    },
-    "R-YaTian/Luma3DS": {
-      "name": "Luma3DS",
-      "description": "Nintendo 3DS \"Custom Firmware\"",
-      "language": "C",
-      "stars": 134,
-      "releases": [
-        {
-          "kind": "release",
-          "version": "v13.5-chs",
-          "tag": "v13.5-chs",
-          "publishedAt": "2026-11-02T03:40:19Z",
-          "url": "https://github.com/R-YaTian/Luma3DS/releases/tag/v13.5-chs",
-          "title": "v13.5 Chinese Edition",
-          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.4-chs (which locks the language to zh-Hans) of the Homebrew Menu, itself bundled with updated…",
-          "highlights": [
-            "Merge with offical v13.5 同步官方v13.5版本"
-          ],
-          "author": "R-YaTian",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v13.4-chs",
-          "tag": "v13.4-chs",
-          "publishedAt": "2026-04-03T02:36:50Z",
-          "url": "https://github.com/R-YaTian/Luma3DS/releases/tag/v13.4-chs",
-          "title": "v13.4 Chinese Edition",
-          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.3-chs (which locked language to zh-Hans) of the Homebrew Menu, itself bundled with config/ssl/cacert.pem…",
-          "highlights": [
-            "Merge with offical v13.4: 同步官方v13.4版本:",
-            "Remove the Year 2050 limit in System Settings date picker 移除系统设置-日期设定中的2050年限制",
-            "LayeredFS: Call UnMountArchive before Mount (by @R-YaTian, https://github.com/LumaTeam/Luma3DS/pull/2200)…"
-          ],
-          "author": "R-YaTian",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v13.3.3-chs",
-          "tag": "v13.3.3-chs",
-          "publishedAt": "2025-07-16T10:56:51Z",
-          "url": "https://github.com/R-YaTian/Luma3DS/releases/tag/v13.3.3-chs",
-          "title": "v13.3.3 Chinese Edition",
-          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.3-chs (which locked language to zh-Hans) of the Homebrew Menu, itself bundled with config/ssl/cacert.pem…",
-          "highlights": [
-            "Merge with offical v13.3.3 同步官方v13.3.3版本",
-            "l10n: Dynamically allocating font buffer, fix #2 动态分配字体缓存,释放系统基内存,解决老三由于基内存不足导致的某些问题",
-            "plugindisp: Update translations 插件显示菜单中文化"
-          ],
-          "author": "R-YaTian",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v13.3.2-chs",
-          "tag": "v13.3.2-chs",
-          "publishedAt": "2025-03-11T05:23:02Z",
-          "url": "https://github.com/R-YaTian/Luma3DS/releases/tag/v13.3.2-chs",
-          "title": "v13.3.2 Chinese Edition",
-          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.3-chs (which locked language to zh-Hans) of the Homebrew Menu, itself bundled with config/ssl/cacert.pem…",
-          "highlights": [
-            "Merge with offical v13.3.2",
-            "rosalina: Use left/up/right/down keyfont for drawing arrow character"
-          ],
-          "author": "R-YaTian",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v13.3.1-chs",
-          "tag": "v13.3.1-chs",
-          "publishedAt": "2025-03-05T06:23:08Z",
-          "url": "https://github.com/R-YaTian/Luma3DS/releases/tag/v13.3.1-chs",
-          "title": "v13.3.1 Chinese Edition",
-          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.3-chs (which locked language to zh-Hans) of the Homebrew Menu, itself bundled with config/ssl/cacert.pem…",
-          "highlights": [
-            "Merge with offical v13.3.1",
-            "rosalina: Improve cheats menu drawing",
-            "rosalina: No longer crash if font file not found"
-          ],
-          "author": "R-YaTian",
           "prerelease": false
         }
       ]
@@ -1905,7 +1820,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "bank_and_mover_offline_patch",
       "description": "luma3ds layeredfs patch for pokemon bank and mover offline using",
       "language": "C",
-      "stars": 47,
+      "stars": 48,
       "releases": [
         {
           "kind": "release",
@@ -2013,7 +1928,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18590,
+      "stars": 18592,
       "releases": [
         {
           "kind": "release",
