@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-16T23:56:00+08:00",
+    "updatedAt": "2026-12-17T22:24:32+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4195,
+      "stars": 4199,
       "releases": [
         {
           "kind": "release",
@@ -27,10 +27,10 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-10-13T02:28:25Z",
           "url": "https://github.com/DS-Homebrew/TWiLightMenu/releases/tag/v27.25.1",
           "title": "v27.25.1 (hotfix)",
-          "summary": "Fixed a regression which caused a non-inited game card slot (Slot-1) to crash when attempting to read data, including in the DS Classic Menu.",
+          "summary": "Check here on how to update TWiLight Menu++:",
           "highlights": [
-            "DS Classic Menu: `???` is now displayed instead of `slot1` if no Slot-1 info was found",
-            "Fixed a regression which caused a non-inited game card slot to crash when reading data"
+            "In the DS Classic Menu, ??? is now displayed instead of slot1 if no Slot-1 info was found.",
+            "Fixed a regression which caused a non-inited game card slot (aka Slot-1) to crash when attempting to read…"
           ],
           "author": "RocketRobz",
           "prerelease": false
@@ -42,11 +42,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-10-13T00:26:33Z",
           "url": "https://github.com/DS-Homebrew/TWiLightMenu/releases/tag/v27.25.0",
           "title": "",
-          "summary": "Includes nds-bootstrap v2.17.0 (10th Anniversary Release!) along with a large batch of TWLMenu++ improvements and bug fixes.",
+          "summary": "Includes nds-bootstrap v2.17.0 (10th Anniversary Release!)",
           "highlights": [
-            "Includes nds-bootstrap v2.17.0 (10th Anniversary Release!)",
-            "Font now loads during the DS(i) or TWLMenu++ splash screen to reduce load times",
-            "Slot-1 microSD access setting now supports more flashcards"
+            "Multimedia: Image viewer, and Rocket Video Player",
+            "Virtual Console",
+            "To reduce load times each time a screen mode loads (or loading a different .srldr file), the currently set…"
           ],
           "author": "RocketRobz",
           "prerelease": false
@@ -58,9 +58,9 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-05-24T03:11:51Z",
           "url": "https://github.com/DS-Homebrew/TWiLightMenu/releases/tag/v27.24.1",
           "title": "v27.24.1 (hotfix)",
-          "summary": "Fixed an overlooked bug which caused box art to not appear in the 3DS UI.",
+          "summary": "Check here on how to update TWiLight Menu++:",
           "highlights": [
-            "Fixed box art not appearing in the 3DS UI"
+            "Fixed an overlooked bug which caused box art to not appear in the 3DS UI."
           ],
           "author": "RocketRobz",
           "prerelease": false
@@ -74,7 +74,7 @@ window.REPO_PULSE_UPDATES = {
           "title": "Rocket Robz' Birthday Release",
           "summary": "Includes nds-bootstrap v2.16.0",
           "highlights": [
-            "As some of the emulators included in the Virtual Console add-on have better alternatives for 3DS users, the add-on has been split into Minimal and Full versions.",
+            "As some of the emulators included in the Virtual Console add-on have better alternatives for 3DS users, the…",
             "Minimal: Does not include NES/GEN/SNES/GBA emulators (recommended for most users)",
             "Full: Does include NES/GEN/SNES/GBA emulators"
           ],
@@ -102,8 +102,8 @@ window.REPO_PULSE_UPDATES = {
     "d0k3/GodMode9": {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
-      "language": "C++",
-      "stars": 2701,
+      "language": "C",
+      "stars": 2707,
       "releases": [
         {
           "kind": "release",
@@ -112,9 +112,9 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-03-31T13:36:06Z",
           "url": "https://github.com/d0k3/GodMode9/releases/tag/v2.2.3",
           "title": "GodMode9 v2.2.3 Tenth Anniversary Hotfix",
-          "summary": "Fixes translations broken in v2.2.2; update by replacing `GodMode9.firm` on your SD card with the file from the release ZIP.",
+          "summary": "You didn’t expect another release this soon, did you? Well, these things happen — the previous release v2.2.2 broke translations.",
           "highlights": [
-            "[fixed] Translations work again"
+            "[fixed] Translations work again (thanks @Epicpkmn11)"
           ],
           "author": "d0k3",
           "prerelease": false
@@ -126,11 +126,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-03-29T20:07:32Z",
           "url": "https://github.com/d0k3/GodMode9/releases/tag/v2.2.2",
           "title": "GodMode9 v2.2.2 Tenth Anniversary Release",
-          "summary": "Tenth anniversary release: a new text editor replaces the text viewer, `nvram.mem` write support, Lua io improvements, and Lua 5.4.8.",
+          "summary": "Is it really ten years already? On March 22nd, 2016, a simple ARM9-based file browser was first released to the public. Back then, it was little more than a nerdy tool for…",
           "highlights": [
-            "[new] Text editor replaces the text viewer",
-            "[new] Ability to write to `nvram.mem`",
-            "[improved] Lua updated to 5.4.8"
+            "[new] Text editor replaces the text viewer (@nevumx)",
+            "[new] Ability to write to nvram.mem (@Wolfvak)",
+            "[new] Implemented Lua io file:lines function (@ihaveamac)"
           ],
           "author": "d0k3",
           "prerelease": false
@@ -142,7 +142,7 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-03-29T20:00:46Z",
           "url": "https://github.com/d0k3/GodMode9/releases/tag/v2.2.0",
           "title": "GodMode9 v2.2.0 Ninth Anniversary Release",
-          "summary": "On the faraway date of March 22nd, 2016, a simple ARM9-based file browser with one very cool feature (browsing your 3DS NAND file system) was released to the general public…",
+          "summary": "On the faraway date of March 22nd, 2016, a simple ARM9-based file browser with one very cool feature (browsing your 3DS NAND file system) was released to the general public. At…",
           "highlights": [
             "[new] Translations support, thanks to @Epicpkmn11",
             "[new] Lua scriping support, thanks to @ihaveamac",
@@ -158,11 +158,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2025-10-24T09:29:03Z",
           "url": "https://github.com/d0k3/GodMode9/releases/tag/v2.2.1",
           "title": "GodMode9 v2.2.1 Ninth Anniversary Release",
-          "summary": "Brings translation and Lua scripting support to all users, plus optional signature checking and encryption restoration for NCSD & NCCH.",
+          "summary": "Didn't we already have a Ninth Anniversary Release? That's what you'd be asking if you closely followed the GodMode9 repo and noticed the prerelease that came out on the proper…",
           "highlights": [
-            "[new] Optional signature checking when verifying NCSD & NCCH",
-            "[new] Ability to restore original encryption in NCSD & NCCH",
-            "[new] Lua scripting support and translation support from v2.2.0"
+            "[new] Translation support, thanks to @Epicpkmn11",
+            "[new] Lua scripting support, thanks to @ihaveamac",
+            "[improved?] A shiny new anniversary splash logo"
           ],
           "author": "d0k3",
           "prerelease": false
@@ -188,7 +188,7 @@ window.REPO_PULSE_UPDATES = {
     "DS-Homebrew/GodMode9i": {
       "name": "GodMode9i",
       "description": "GodMode9i Explorer - A full access file browser for the Nintendo DS and DSi consoles :godmode:",
-      "language": "C++",
+      "language": "C",
       "stars": 669,
       "releases": [
         {
@@ -198,11 +198,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-10-10T00:36:13Z",
           "url": "https://github.com/DS-Homebrew/GodMode9i/releases/tag/v3.10.0",
           "title": "",
-          "summary": "Fixed DSi binaries not being dumped when dumping ROMs of DSi-Enhanced/Exclusive game cards on DS/DS Lite, plus a new hardware info screen and boot info.",
+          "summary": "= Improved by @RocketRobz",
           "highlights": [
-            "Fixed DSi binaries not being dumped when dumping ROMs of DSi-Enhanced/Exclusive game cards on DS/DS Lite",
-            "Added boot information after boot showing where GM9i is booted from",
-            "A hardware information screen now appears when holding `SELECT` after boot"
+            "@Wokann: Fixed DSi binaries not being dumped when dumping ROMs of DSi-Enhanced/Exclusive game cards on DS/DS…",
+            "You'll be prompted to re-insert the game card before dumping.",
+            "@xp0x00: Add dev DSi blowfish key in order to dump dev ROMs."
           ],
           "author": "RocketRobz",
           "prerelease": false
@@ -214,11 +214,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2025-12-25T10:39:19Z",
           "url": "https://github.com/DS-Homebrew/GodMode9i/releases/tag/v3.9.0",
           "title": "TWL Christmas Release 🎄",
-          "summary": "Added support for mounting several flashcards without launching them first, TWLNAND contents can now be read from 3DS consoles, and libfat fixes.",
+          "summary": "@ApacheThunder: Added support for mounting these flashcards without the need to launch them first:",
           "highlights": [
-            "Added support for mounting CycloDS Evolution, DSpico, DSTT, Demon/DSTTi clones, EZ Flash Parallel and Games n' Music without launching them first",
-            "TWLNAND contents can now be read from 3DS consoles",
-            "Fixed libfat to properly read and write files above 2GB"
+            "@ApacheThunder: Added support for mounting these flashcards without the need to launch them first:",
+            "CycloDS Evolution",
+            "Demon/DSTTi clones"
           ],
           "author": "RocketRobz",
           "prerelease": false
@@ -230,11 +230,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2025-06-15T03:01:30Z",
           "url": "https://github.com/DS-Homebrew/GodMode9i/releases/tag/v3.8.0",
           "title": "",
-          "summary": "Expanded the RAM drive on DSi & 3DS consoles to use all 768KB of DSi WRAM + 32KB of shared WRAM, with an error message if the SD card is full when dumping.",
+          "summary": "Expanded RAM drive on DSi & 3DS consoles to use all 768KB of DSi WRAM + 32KB of shared WRAM!",
           "highlights": [
-            "Expanded RAM drive on DSi & 3DS consoles to use all 768KB of DSi WRAM + 32KB of shared WRAM",
-            "Added error message if SD card space is full when dumping",
-            "Added back the option to remount the flashcard's SD when running from Slot-2 flashcards"
+            "Expanded RAM drive on DSi & 3DS consoles to use all 768KB of DSi WRAM + 32KB of shared WRAM!",
+            "The expanded space will not be used if Memory Pit is used to start GM9i.",
+            "@ellieplayswow: Added error message if SD card space is full when dumping."
           ],
           "author": "RocketRobz",
           "prerelease": false
@@ -249,7 +249,7 @@ window.REPO_PULSE_UPDATES = {
           "summary": "Expanded DLDI driver space to 32KB by using libnds32 (by @lifehackerhansol)!",
           "highlights": [
             "Expanded DLDI driver space to 32KB by using libnds32 (by @lifehackerhansol)!",
-            "@ApacheThunder: Added support for mounting the N-Card and original R4 DLDI drivers when launched from DSi/3DS NAND or SD card!",
+            "@ApacheThunder: Added support for mounting the N-Card and original R4 DLDI drivers when launched from…",
             "Added workaround to make homebrew only supporting up to 16KB DLDI drivers, now working with 32KB DLDI drivers!"
           ],
           "author": "RocketRobz",
@@ -381,7 +381,7 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2024-12-31T14:39:37Z",
           "url": "https://github.com/edo9300/SCSFW/releases/tag/v1.7",
           "title": "",
-          "summary": "Update bundled dldis; Don't make the custom hbmenu put its own bootstub in memory, so that homebrews can properly return to the loder",
+          "summary": "Update bundled dldis Don't make the custom hbmenu put its own bootstub in memory, so that homebrews can properly return to the loder",
           "highlights": [],
           "author": "edo9300",
           "prerelease": false
@@ -435,7 +435,7 @@ window.REPO_PULSE_UPDATES = {
     "flashcarts/PassMeLoader": {
       "name": "PassMeLoader",
       "description": "",
-      "language": "C",
+      "language": "Makefile",
       "stars": 7,
       "releases": [
         {
@@ -499,9 +499,33 @@ window.REPO_PULSE_UPDATES = {
     "zaksabeast/PokemonRNGGuides": {
       "name": "PokemonRNGGuides",
       "description": "A repository of Pokemon RNG abuse guides",
-      "language": "",
+      "language": "TypeScript",
       "stars": 121,
       "releases": [
+        {
+          "kind": "commit",
+          "version": "31e85d7",
+          "tag": "31e85d770d3c7ee1f53ee5732ccfc87f1282ca2e",
+          "publishedAt": "2026-12-17T12:21:48Z",
+          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/31e85d770d3c7ee1f53ee5732ccfc87f1282ca2e",
+          "title": "Update vite and add start:network script",
+          "summary": "",
+          "highlights": [],
+          "author": "zaksabeast",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "79e50c2",
+          "tag": "79e50c244158b991926c119653a31f30c07ff8c8",
+          "publishedAt": "2026-12-17T13:03:18Z",
+          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/79e50c244158b991926c119653a31f30c07ff8c8",
+          "title": "Increase tone play duration to 2 seconds in chatterFilter (#508)",
+          "summary": "",
+          "highlights": [],
+          "author": "aljegan",
+          "prerelease": false
+        },
         {
           "kind": "commit",
           "version": "772e1ac",
@@ -537,37 +561,13 @@ window.REPO_PULSE_UPDATES = {
           "highlights": [],
           "author": "aljegan",
           "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "bc2e703",
-          "tag": "bc2e703b103f3884537e3b81386136fab95d8a9d",
-          "publishedAt": "2026-12-14T13:37:27Z",
-          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/bc2e703b103f3884537e3b81386136fab95d8a9d",
-          "title": "Add new stepper UI",
-          "summary": "",
-          "highlights": [],
-          "author": "zaksabeast",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "8715bbb",
-          "tag": "8715bbba5f3a24fd5c0f88f584973a4af5492dce",
-          "publishedAt": "2026-12-13T13:28:11Z",
-          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/8715bbba5f3a24fd5c0f88f584973a4af5492dce",
-          "title": "Update outdated guide tests",
-          "summary": "",
-          "highlights": [],
-          "author": "zaksabeast",
-          "prerelease": false
         }
       ]
     },
     "SlyAceZeta/Ribbons.Guide": {
       "name": "Ribbons.Guide",
       "description": "Keep track of your Pokémon's Ribbons!",
-      "language": "",
+      "language": "JavaScript",
       "stars": 38,
       "releases": [
         {
@@ -589,7 +589,7 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-10-26T18:27:25Z",
           "url": "https://github.com/SlyAceZeta/Ribbons.Guide/commit/0e21aec3a5b7b5b58dfec318d148659d3d113a2c",
           "title": "multiple updates",
-          "summary": "- prevent more than one update popup from appearing - allow GO Safari Ball Pokémon to move to other games - show Bank shutdown warning for Alolan Rattata and Raticate, closes #174 - prevent FRLG (Switch) Pokémon from earning the Master Rank Ribbon",
+          "summary": "- prevent more than one update popup from appearing - allow GO Safari Ball Pokémon to move to other games - show Bank shutdown warning for Alolan Rattata and Raticate, closes…",
           "highlights": [],
           "author": "SlyAceZeta",
           "prerelease": false
@@ -636,8 +636,72 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 191,
+      "stars": 273,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.250",
+          "tag": "v0.1.250",
+          "publishedAt": "2026-12-16T23:57:18Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.250",
+          "title": "",
+          "summary": "No conversion needed: same game data as 0.1.246.",
+          "highlights": [
+            "#539 The farm cave's mushroom boxes give a mushroom every other day, as in the original (it grows overnight…",
+            "#540 The Special Orders board: after taking an order you can't take another one there until it refreshes…",
+            "#541 Working machines (the deluxe worm bin and others) no longer show thin lines at their edges while they…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.249",
+          "tag": "v0.1.249",
+          "publishedAt": "2026-12-16T20:43:11Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.249",
+          "title": "",
+          "summary": "No conversion needed: same game data as 0.1.246.",
+          "highlights": [
+            "#538 The in-game updater picks up a download where a dropped connection left it (up to 20 tries on its own)…",
+            "#535 Trees' shadows show over the water's edges and cliffs, as in the original.",
+            "#538 El actualizador sigue la descarga donde la dejó un corte de conexión (hasta 20 intentos solo) en vez de…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.248",
+          "tag": "v0.1.248",
+          "publishedAt": "2026-12-16T20:08:57Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.248",
+          "title": "",
+          "summary": "No conversion needed: same game data as 0.1.246.",
+          "highlights": [
+            "#537 Golden walnuts: the palm tree north of the island can be hit with the slingshot (the shot no longer…",
+            "#537 Nueces doradas: a la palmera del norte de la isla se le puede pegar con la gomera (el disparo ya no se…",
+            "#537 Nozes douradas: a palmeira do norte da ilha pode ser atingida com o estilingue (o tiro não para mais na…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.247",
+          "tag": "v0.1.247",
+          "publishedAt": "2026-12-16T19:17:32Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.247",
+          "title": "",
+          "summary": "No conversion needed: same game data as 0.1.246.",
+          "highlights": [
+            "#534 No more crash after blowing up lots of stones at once (several mega bombs in the quarry).",
+            "#532 The shipping summary shows totals of a million and more, with seven digits as in the original.",
+            "When an exit says \"That place isn't available yet.\", the reason is written to /3ds/sdv3ds/warpfail.log…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.246",
@@ -645,71 +709,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-12-16T15:06:38Z",
           "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.246",
           "title": "",
-          "summary": "New game data (181): the game converts again when you open it, but only the parts that changed. This time it takes about a minute and the sounds aren't redone. Keep the Content folder on the SD card for it.",
+          "summary": "New game data (181): the game converts again when you open it, but only the parts that changed. This time it takes about a minute and the sounds aren't redone. Keep the Content…",
           "highlights": [
-            "Updates that change the game data now convert only the parts that changed, not everything again.",
-            "The cloudy sky over the sea shows behind the north of Ginger Island, by day and by night.",
-            "Sweat drops jump off the energy bar when you're low on energy."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.245",
-          "tag": "v0.1.245",
-          "publishedAt": "2026-12-16T13:45:48Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.245",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.240.",
-          "highlights": [
-            "Shop lists keep scrolling while up or down is held, wrap around at the ends, and L/R jump a page.",
-            "The arrival scene on the Meadowlands Farm plays by the house.",
-            "Each shed keeps its own wallpaper and flooring."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.244",
-          "tag": "v0.1.244",
-          "publishedAt": "2026-12-16T02:56:41Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.244",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.240.",
-          "highlights": [
-            "Using a tool with 20 energy or less shakes the energy bar, as in the original."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.243",
-          "tag": "v0.1.243",
-          "publishedAt": "2026-12-16T02:41:58Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.243",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.240.",
-          "highlights": [
-            "Picking another item while charging the hoe or watering can cancels the charge, instead of using the new item."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.242",
-          "tag": "v0.1.242",
-          "publishedAt": "2026-12-16T00:56:05Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.242",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.240.",
-          "highlights": [
-            "Old 3DS: less stutter while walking around (a texture that didn't fit no longer pushes out the water and floors every 10 seconds).",
-            "The update notice shows the new version's notes again; A talks to or mounts the horse before a machine on the same tile.",
-            "The dresser's tabs are drawn at an even scale."
+            "#528 Updates that change the game data now convert only the parts that changed, not everything again.",
+            "#508 The cloudy sky over the sea shows behind the north of Ginger Island, by day and by night.",
+            "#523 Sweat drops jump off the energy bar when you're low on energy."
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
@@ -719,8 +723,8 @@ window.REPO_PULSE_UPDATES = {
     "mtvpls/MoonTVPlus": {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
-      "language": "",
-      "stars": 3972,
+      "language": "TypeScript",
+      "stars": 4013,
       "releases": [
         {
           "kind": "commit",
@@ -787,7 +791,7 @@ window.REPO_PULSE_UPDATES = {
     "HaKu76/PokeRNGKit": {
       "name": "PokeRNGKit",
       "description": "",
-      "language": "",
+      "language": "TypeScript",
       "stars": 4,
       "releases": [
         {
@@ -854,68 +858,88 @@ window.REPO_PULSE_UPDATES = {
     },
     "Decryptu/pokeldn": {
       "name": "pokeldn",
-      "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA.",
-      "language": "",
-      "stars": 0,
+      "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
+      "language": "Python",
+      "stars": 312,
       "releases": [
         {
-          "kind": "commit",
-          "version": "f513dd0",
-          "tag": "f513dd0d5e1150aaa48fe99d165b0cec49c8c249",
-          "publishedAt": "2026-10-18T21:44:19Z",
-          "url": "https://github.com/Decryptu/pokeldn/commit/f513dd0d5e1150aaa48fe99d165b0cec49c8c249",
-          "title": "Pick a Sword/Shield event raid boss in the app",
-          "summary": "Max Raid (Host) gains the Raid event card (the shared event gallery picker, now game-aware) and an Event boss choice listing the event's bosses a base den holds, with their stars, level and game.",
-          "highlights": [],
+          "kind": "release",
+          "version": "v0.71.1",
+          "tag": "v0.71.1",
+          "publishedAt": "2026-12-16T10:22:08Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.71.1",
+          "title": "pokeldn v0.71.1",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Event Pokemon built in Link Trade (such as shiny Zacian, shiny Zamazenta, shiny Eternatus and the",
+            "Let's Go, Pikachu!/Eevee! (13 gifts) and Brilliant Diamond/Shining Pearl (5 gifts) now also carry",
+            "Link Trade's Pokemon builder now shares the same gift fixes as Mystery Gift – Simulated, including"
+          ],
+          "author": "github-actions[bot]",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.71.0",
+          "tag": "v0.71.0",
+          "publishedAt": "2026-12-15T14:06:30Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.71.0",
+          "title": "pokeldn v0.71.0",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "The M5Stack StickS3 is supported: its 1.14-inch screen shows each trade, raid lobby and Mystery Gift",
+            "Plugins can bring their own board firmware, for another board or their own screen design (plugin API",
+            "Installing a screen or Bluetooth firmware from a file no longer ends with \"the board runs a different"
+          ],
           "author": "Decryptu",
           "prerelease": false
         },
         {
-          "kind": "commit",
-          "version": "f01ff67",
-          "tag": "f01ff674c011ade027e0d9238a7f47a8bdbf6858",
-          "publishedAt": "2026-10-18T21:33:33Z",
-          "url": "https://github.com/Decryptu/pokeldn/commit/f01ff674c011ade027e0d9238a7f47a8bdbf6858",
-          "title": "Host Gigantamax and event Max Raid bosses a retail Sword accepts",
-          "summary": "A guest matches the boss's species, form and party Dynamax kind with the den slot the advertisement names, and every reward pair with that slot's bonus and drop tables at the advertised rank.",
-          "highlights": [],
-          "author": "Decryptu",
+          "kind": "release",
+          "version": "v0.70.4",
+          "tag": "v0.70.4",
+          "publishedAt": "2026-12-14T15:00:13Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.70.4",
+          "title": "pokeldn v0.70.4",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Sword/Shield Max Raids: Find by reward on the raid host's Boss card lists every boss whose den",
+            "Legends Z-A and BD/SP trades: the board's screen shows the offered Pokemon as soon as the session",
+            "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder."
+          ],
+          "author": "github-actions[bot]",
           "prerelease": false
         },
         {
-          "kind": "commit",
-          "version": "ecf9d3c",
-          "tag": "ecf9d3c3c0cc8c06c0bfb3aa6e12d0b9dd472302",
-          "publishedAt": "2026-10-18T21:18:13Z",
-          "url": "https://github.com/Decryptu/pokeldn/commit/ecf9d3c3c0cc8c06c0bfb3aa6e12d0b9dd472302",
-          "title": "Read Sword/Shield event Max Raids from the EventsGallery",
-          "summary": "pokeldn/swsh/raid_event.py parses a Wild Area Event's den encounters and its drop and bonus rewards, and builds an event boss on a den boss record.",
-          "highlights": [],
-          "author": "Decryptu",
+          "kind": "release",
+          "version": "v0.70.3",
+          "tag": "v0.70.3",
+          "publishedAt": "2026-12-13T19:22:13Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.70.3",
+          "title": "pokeldn v0.70.3",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Sword/Shield trades: the board's screen shows the offered Pokemon as soon as the session starts,",
+            "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder.",
+            "macOS: the app is unsigned, so the first launch is blocked. Open it once and close the warning,"
+          ],
+          "author": "github-actions[bot]",
           "prerelease": false
         },
         {
-          "kind": "commit",
-          "version": "6bda919",
-          "tag": "6bda919ebbd16d3cebd6b6b2a0063439298921bb",
-          "publishedAt": "2026-10-18T20:50:46Z",
-          "url": "https://github.com/Decryptu/pokeldn/commit/6bda919ebbd16d3cebd6b6b2a0063439298921bb",
-          "title": "List Max Raid (Host) after Mystery Gift, in every game's order",
-          "summary": "Every game lists Trade (Host), Trade (Join), Trade (Online), Mystery Gift, then its raids; a test holds that order.",
-          "highlights": [],
-          "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "f5c9348",
-          "tag": "f5c9348cd8bf5af8e2528b9268163a87d848734e",
-          "publishedAt": "2026-10-18T20:49:38Z",
-          "url": "https://github.com/Decryptu/pokeldn/commit/f5c9348cd8bf5af8e2528b9268163a87d848734e",
-          "title": "Add the Sword/Shield Max Raid (Host) tool",
-          "summary": "The app's Sword & Shield list gains Max Raid (Host): a boss and our Pokemon from the shared Pokemon picker, and the shared rewards editor, now capped and templated per game.",
-          "highlights": [],
-          "author": "Decryptu",
+          "kind": "release",
+          "version": "v0.70.2",
+          "tag": "v0.70.2",
+          "publishedAt": "2026-12-13T16:58:53Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.70.2",
+          "title": "pokeldn v0.70.2",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Trade queues: removed the 6-Pokemon session limit across all games (trades, simulated Mystery Gifts,",
+            "UI fixes: fixed the missing icon on New token in Settings and fixed crushed dropdown chevrons",
+            "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder."
+          ],
+          "author": "github-actions[bot]",
           "prerelease": false
         }
       ]
@@ -923,7 +947,7 @@ window.REPO_PULSE_UPDATES = {
     "axechaso/frlg-auto-rng": {
       "name": "frlg-auto-rng",
       "description": "Pokemon FireRed/LeafGreen automatic RNG planner for EasyCon 1.6.4-a",
-      "language": "",
+      "language": "IL Assembly",
       "stars": 1,
       "releases": [
         {
@@ -935,9 +959,9 @@ window.REPO_PULSE_UPDATES = {
           "title": "FRLG Auto RNG 0.9.5 PySide6版",
           "summary": "本版同步 2026-10-06 更新的 2.0 正式版、时间轴版及全部运行库，内部版本码为 2026100701。TID 母本保留已验收的 2026-09-25-r5，不回退到下载包中恢复的 r4。",
           "highlights": [
-            "完整同步两个 2.0 入口、31 个 ECS 运行库及 Seed 表状态文件，包含新增的 29_孵蛋校准.ecs。",
-            "Seed 校准方案 1、2 统一使用新版控制器：先粗调、近目标确认，再做毫秒微调。",
-            "错误窗口保留完整报错，并显示可能原因和逐步排查方法。"
+            "完整同步两个 2.0 入口、31 个 ECS 运行库及 Seed 表状态文件，包含新增的 29孵蛋校准.ecs。保留母本的模块委托与状态传递，不再用旧覆盖层替换新版 Seed 校准和孵蛋帧校准。",
+            "Seed 校准方案 1、2 统一使用新版控制器：先粗调、近目标确认，再做毫秒微调；持续漂移时重新粗调。方案 1 保留为旧配置兼容编号。野生／定点默认仍为 0，孵蛋默认 2，连续御三家固定 0。",
+            "孵蛋的野生 Seed 复核窗口默认随目标变化：从 Held 到 Pickup +4000。开启高级模式仍保留自动窗口；只有选择手动才使用输入范围，且不会在运行时被自动初始化改回。保存全部配置可保留自动／手动选择。"
           ],
           "author": "axechaso",
           "prerelease": false
@@ -952,8 +976,8 @@ window.REPO_PULSE_UPDATES = {
           "summary": "本版同步 2026-10-02 的 2.0 脚本母本，内部版本码为 2026100201。",
           "highlights": [
             "同步正式版和时间轴版最新入口脚本及 lib 更新。",
-            "同步野生目标识别流程的最新修正。",
-            "同步孵蛋流程最新等待时序更新。"
+            "同步孵蛋流程最新等待时序更新，领取/菜单操作使用原包的 1500ms 等待。",
+            "保留 1.6.4-a 兼容运行器、SID 采集关闭游戏的双主机标签判断和暗色关闭动画等待修正。"
           ],
           "author": "axechaso",
           "prerelease": false
@@ -967,9 +991,9 @@ window.REPO_PULSE_UPDATES = {
           "title": "FRLG Auto RNG 0.9.4.1 PySide6版",
           "summary": "本版同步 2026-09-27 的 2.0 母本与 PySide6 生成流程，内部版本码为 2026092701。",
           "highlights": [
-            "孵蛋指定 Seed 默认自动搜索精确可达的 Seed 模式，优先选择启动等待时间最短的模式。",
-            "同步孵蛋 Held 无蛋证据的 ±1 帧吸收与恢复锚点重置。",
-            "游走路线不再错误要求自行车。"
+            "孵蛋指定 Seed 默认自动搜索精确可达的 Seed 模式，优先选择启动等待时间最短的模式；仍可手动固定 0–9。",
+            "同步孵蛋 Held 无蛋证据的 ±1 帧吸收、恢复锚点重置及完成后不存档日志分支；保留母本已实测的普通菜单 114 帧推进值。",
+            "所有普通钓鱼路线统一用 Y 快捷键使用钓竿；TV 钓鱼从重要道具第一格打开 Teachy TV，并按普通TV、普通非TV与狩猎区分别修正抓获后的主菜单光标。"
           ],
           "author": "axechaso",
           "prerelease": false
@@ -983,9 +1007,9 @@ window.REPO_PULSE_UPDATES = {
           "title": "FRLG Auto RNG 0.9.4 PySide6版",
           "summary": "同步 2026-09-25 的 TID → 御三家连续流程修正版，内部版本码为 2026092501。",
           "highlights": [
-            "TID 关闭阶段识别已经在 HOME 且游戏未运行的状态。",
-            "球前覆盖存档改为使用当前母脚本的语言分支。",
-            "生成器只填写语言和御三家相关设置。"
+            "TID 关闭阶段识别已经在 HOME 且游戏未运行的状态，连续确认后直接进入后续流程，不再无意义地递增关闭延迟。",
+            "球前覆盖存档改为使用当前母脚本的语言分支：英文版执行六次 A / WAIT 1500，日文版执行七次；随后统一执行 UP / WAIT 500 / A / WAIT 2500。",
+            "同步 TID 连续流程的测试与文档，覆盖英文、日文、HOME 已关闭和球前存档分支。"
           ],
           "author": "axechaso",
           "prerelease": false
@@ -999,9 +1023,9 @@ window.REPO_PULSE_UPDATES = {
           "title": "FRLG Auto RNG 0.9.2 PySide6版",
           "summary": "同步当前 2.0 正式脚本原包，并合入 0.9.1 发布后的修复。",
           "highlights": [
-            "修复日版“取得任意 TID 后继续”未进入御三家流程的问题。",
-            "同步 NS2 Blackout 固定等待与孵蛋机型参数。",
-            "同步游走按格跑步、换区计步和黄金喷雾补充流程。"
+            "修复日版“取得任意 TID 后继续”未进入御三家流程的问题。去噪开启时等待重复确认，关闭时首个完整合法 TID 即可接续；缺位或非法识别仍不放行。",
+            "同步 NS2 Blackout 固定等待与孵蛋机型参数，避免早期 Seed 被错误的最低时间拦截；TID 原有机型补偿不重复扣减。",
+            "同步游走按格跑步、换区计步和黄金喷雾补充流程；游走目标按火红/叶绿截断 IV 规则搜索。"
           ],
           "author": "axechaso",
           "prerelease": false
@@ -1011,7 +1035,7 @@ window.REPO_PULSE_UPDATES = {
     "Admiral-Fish/PokeFinder": {
       "name": "PokeFinder",
       "description": "Cross platform Pokémon RNG tool",
-      "language": "",
+      "language": "C++",
       "stars": 496,
       "releases": [
         {
@@ -1021,7 +1045,7 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-12-08T00:03:26Z",
           "url": "https://github.com/Admiral-Fish/PokeFinder/releases/tag/v4.4.3",
           "title": "PokéFinder 4.4.3",
-          "summary": "Changes: Improve performance to SHA1 cache loading and SHA1 seed hashing. Bugs: Fix issue where Marvelous Bridge Magikarp had the wrong speed IV and several Gen 3/Gen 5 search and model display issues.",
+          "summary": "If you download a windows build you might need to install the c++ redistributable. You can find the download page here.",
           "highlights": [
             "Improve performance to SHA1 cache loading",
             "Improve performance to SHA1 seed hashing",
@@ -1049,11 +1073,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-10-18T19:37:50Z",
           "url": "https://github.com/Admiral-Fish/PokeFinder/releases/tag/v4.4.2",
           "title": "PokéFinder 4.4.2",
-          "summary": "An issue with IV cache files was identified while using Pass Powers. Download the updated ivcache files and recreate any sha1cache files if you plan on RNG abuse.",
+          "summary": "An issue with IV cache files was identified while using Pass Powers. it is required to download the updated ivcache files provided in this release (or recreate ones created…",
           "highlights": [
-            "Download updated IV cache files provided in this release",
-            "Recreate any sha1cache files created previously",
-            "Only affects Pass Powers RNG abuse"
+            "Improve performance for Jirachi Advancer",
+            "Updated Italian translations (thanks @Real96)",
+            "Fix issue where in Gen 5 Static/Wild using Pass Powers doesn't have correct IVs"
           ],
           "author": "Admiral-Fish",
           "prerelease": false
@@ -1065,11 +1089,10 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-10-05T05:47:47Z",
           "url": "https://github.com/Admiral-Fish/PokeFinder/releases/tag/v4.4.1",
           "title": "PokéFinder 4.4.1",
-          "summary": "An issue with IV cache files was identified for Larvesta/Happiny eggs. Download the updated ivcache files and recreate any sha1cache files if you plan on RNG abuse for Larvesta or Happiny.",
+          "summary": "An issue with IV cache files was identified for Larvesta/Happiny eggs. It is required to download the updated ivcache files provided in this release (or recreate ones created…",
           "highlights": [
-            "Download updated IV cache files provided in this release",
-            "Recreate any sha1cache files created previously",
-            "Affects Larvesta/Happiny egg RNG abuse"
+            "Fix issue where using filters would cause most Gen 5 windows to not give correct results",
+            "Fix issue where Larvesta/Happiny eggs don't have correct IVs with cache searching"
           ],
           "author": "Admiral-Fish",
           "prerelease": false
@@ -1081,11 +1104,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-10-01T02:03:50Z",
           "url": "https://github.com/Admiral-Fish/PokeFinder/releases/tag/v4.4.0",
           "title": "PokéFinder 4.4.0",
-          "summary": "Additions: Added Height/Weight to Underground, level filtering, encounter modifiers to Gen 3 Rock Smash, and additional relevant information to Gen 4 tables. Added Adjacent Seed info and more.",
+          "summary": "If you download a windows build you might need to install the c++ redistributable. You can find the download page here.",
           "highlights": [
             "Added Height/Weight to Underground",
-            "Added level filtering",
-            "Added encounter modifiers to Gen 3 Rock Smash"
+            "Added level filtering (thanks @NickPlayeZ)",
+            "Added encounter modifiers to Gen 3 Rock Smash (thanks @Real96)"
           ],
           "author": "Admiral-Fish",
           "prerelease": false
@@ -1095,9 +1118,21 @@ window.REPO_PULSE_UPDATES = {
     "Finb/Bark": {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
-      "language": "",
-      "stars": 9771,
+      "language": "Swift",
+      "stars": 9780,
       "releases": [
+        {
+          "kind": "commit",
+          "version": "6b1ef7d",
+          "tag": "6b1ef7d806b00ca517e4561559e58c7b035b5871",
+          "publishedAt": "2026-12-17T06:58:54Z",
+          "url": "https://github.com/Finb/Bark/commit/6b1ef7d806b00ca517e4561559e58c7b035b5871",
+          "title": "support pinning single-message groups",
+          "summary": "",
+          "highlights": [],
+          "author": "Finb",
+          "prerelease": false
+        },
         {
           "kind": "commit",
           "version": "7c18dff",
@@ -1145,26 +1180,14 @@ window.REPO_PULSE_UPDATES = {
           "highlights": [],
           "author": "Finb",
           "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "ac05e18",
-          "tag": "ac05e1861f6b08c31e4e4fbe3354811041286440",
-          "publishedAt": "2026-12-07T02:34:13Z",
-          "url": "https://github.com/Finb/Bark/commit/ac05e1861f6b08c31e4e4fbe3354811041286440",
-          "title": "修复不能导入 mp3 铃声的问题。",
-          "summary": "",
-          "highlights": [],
-          "author": "Finb",
-          "prerelease": false
         }
       ]
     },
     "PokeAPI/pokeapi": {
       "name": "pokeapi",
       "description": "The Pokémon API",
-      "language": "",
-      "stars": 5513,
+      "language": "Python",
+      "stars": 5518,
       "releases": [
         {
           "kind": "release",
@@ -1221,7 +1244,11 @@ window.REPO_PULSE_UPDATES = {
           "url": "https://github.com/PokeAPI/pokeapi/releases/tag/2.6.0",
           "title": "",
           "summary": "New data and new changelog tables",
-          "highlights": [],
+          "highlights": [
+            "data: fix pound id on SV pokemonmoves",
+            "Fix pound move",
+            "Fixed Hisuian Braviary Hidden Ability to be Tinted Lens"
+          ],
           "author": "Naramsim",
           "prerelease": false
         },
@@ -1233,7 +1260,11 @@ window.REPO_PULSE_UPDATES = {
           "url": "https://github.com/PokeAPI/pokeapi/releases/tag/2.5.0",
           "title": "",
           "summary": "Minor changes including updated copyright and new data.",
-          "highlights": [],
+          "highlights": [
+            "Add growth rate to generation 9 Pokémon",
+            "Fix Gen/Region/Version data inconsistencies for Gen9",
+            "Add Paldea Pokedex Entries"
+          ],
           "author": "Naramsim",
           "prerelease": false
         }
@@ -1242,7 +1273,7 @@ window.REPO_PULSE_UPDATES = {
     "Real96/PokeLua": {
       "name": "PokeLua",
       "description": "Useful lua scripts for RNG abusing in Pokémon games",
-      "language": "",
+      "language": "Lua",
       "stars": 89,
       "releases": [
         {
@@ -1309,9 +1340,9 @@ window.REPO_PULSE_UPDATES = {
     },
     "RapidAI/RapidOCR": {
       "name": "RapidOCR",
-      "description": "Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
-      "language": "",
-      "stars": 8824,
+      "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
+      "language": "Python",
+      "stars": 8845,
       "releases": [
         {
           "kind": "release",
@@ -1321,7 +1352,11 @@ window.REPO_PULSE_UPDATES = {
           "url": "https://github.com/RapidAI/RapidOCR/releases/tag/v3.10.1",
           "title": "Release v3.10.1",
           "summary": "(openvino) make CPU inference precision explicit by @SWHL in 1145ef4",
-          "highlights": [],
+          "highlights": [
+            "(openvino) make CPU inference precision explicit by @SWHL in 1145ef4",
+            "(openvino) add inferenceprecisionhint to the CPU config by @nicdeluc in b885ecf",
+            "(python) draw Arabic text in vis() with khatt from the rtl extra by @DrEssam97 in a538d3a"
+          ],
           "author": "SWHL",
           "prerelease": false
         },
@@ -1332,8 +1367,12 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-10-08T15:21:09Z",
           "url": "https://github.com/RapidAI/RapidOCR/releases/tag/v3.10.0",
           "title": "Release v3.10.0",
-          "summary": "(model-routing) centralize routes in YAML and expose supported languages (#741)",
-          "highlights": [],
+          "summary": "(model-routing) centralize routes in YAML and expose supported languages by SWHL in 75946b1",
+          "highlights": [
+            "(model-routing) centralize routes in YAML and expose supported languages by SWHL in 75946b1",
+            "(models) add multilingual model routing and licensing metadata. (issue #739) by SWHL in 4a3070f",
+            "support loading raw memory image buffers with format and stride metadata by SWHL in deea2a0"
+          ],
           "author": "SWHL",
           "prerelease": false
         },
@@ -1344,8 +1383,12 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-07-21T10:53:34Z",
           "url": "https://github.com/RapidAI/RapidOCR/releases/tag/v3.9.2",
           "title": "Release v3.9.2",
-          "summary": "add use_preprocess_img and use_vertical_padding logic",
-          "highlights": [],
+          "summary": "add usepreprocessimg and useverticalpadding logic by @SWHL in 3cc33f8",
+          "highlights": [
+            "add usepreprocessimg and useverticalpadding logic by @SWHL in 3cc33f8",
+            "add usepreprocessimg and useapplyverticalpadding parameter by @SWHL in 83866d6",
+            "improve IDE support for lazy package exports by @SWHL in 0962933"
+          ],
           "author": "SWHL",
           "prerelease": false
         },
@@ -1356,8 +1399,12 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-07-02T13:52:44Z",
           "url": "https://github.com/RapidAI/RapidOCR/releases/tag/v3.9.1",
           "title": "Release v3.9.1",
-          "summary": "(python) add PP-OCRv6 PaddlePaddle backend support (#696)",
-          "highlights": [],
+          "summary": "(python) add PP-OCRv6 PaddlePaddle backend support by @JinmingMei in 29b812f",
+          "highlights": [
+            "(python) add PP-OCRv6 PaddlePaddle backend support by @JinmingMei in 29b812f",
+            "support PP-OCRv6 PyTorch as the inference engine by @SWHL in 370f01d",
+            "add PP-OCrv6 MNN backend support."
+          ],
           "author": "SWHL",
           "prerelease": false
         },
@@ -1368,8 +1415,12 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-06-23T02:29:23Z",
           "url": "https://github.com/RapidAI/RapidOCR/releases/tag/v3.9.0",
           "title": "Release v3.9.0",
-          "summary": "This release sets the PP-OCRv6 det small detection model and rec small recognition model as the default models.",
-          "highlights": [],
+          "summary": "This release sets the PP-OCRv6 det small detection model and rec small recognition model as the default…",
+          "highlights": [
+            "This release sets the PP-OCRv6 det small detection model and rec small recognition model as the default…",
+            "The total size of the whl package has increased from the previous 15 MB to 29 MB, resulting from the larger…",
+            "This version currently supports inference with only two engines: ONNXRuntime and OpenVINO. Support for…"
+          ],
           "author": "SWHL",
           "prerelease": false
         }
@@ -1378,7 +1429,7 @@ window.REPO_PULSE_UPDATES = {
     "R-YaTian/Luma3DS": {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
-      "language": "",
+      "language": "C",
       "stars": 134,
       "releases": [
         {
@@ -1388,7 +1439,7 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-11-02T03:40:19Z",
           "url": "https://github.com/R-YaTian/Luma3DS/releases/tag/v13.5-chs",
           "title": "v13.5 Chinese Edition",
-          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.4-chs (which locks the language to zh-Hans) of the Homebrew Menu, itself bundled with updated config/ssl/cacert.pem which does not contain the compromised eMudhra and Sectigo certificates, for use with libcurl.",
+          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.4-chs (which locks the language to zh-Hans) of the Homebrew Menu, itself bundled with updated…",
           "highlights": [
             "Merge with offical v13.5 同步官方v13.5版本"
           ],
@@ -1402,11 +1453,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-04-03T02:36:50Z",
           "url": "https://github.com/R-YaTian/Luma3DS/releases/tag/v13.4-chs",
           "title": "v13.4 Chinese Edition",
-          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.3-chs (which locks language to zh-Hans) of the Homebrew Menu, itself bundled with config/ssl/cacert.pem for use with libcurl.",
+          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.3-chs (which locked language to zh-Hans) of the Homebrew Menu, itself bundled with config/ssl/cacert.pem…",
           "highlights": [
-            "Remove the Year 2050 limit in System Settings date picker",
-            "LayeredFS: Call UnMountArchive before Mount",
-            "Add \"Return to Home Menu\" option to Rosalina"
+            "Merge with offical v13.4: 同步官方v13.4版本:",
+            "Remove the Year 2050 limit in System Settings date picker 移除系统设置-日期设定中的2050年限制",
+            "LayeredFS: Call UnMountArchive before Mount (by @R-YaTian, https://github.com/LumaTeam/Luma3DS/pull/2200)…"
           ],
           "author": "R-YaTian",
           "prerelease": false
@@ -1418,11 +1469,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2025-07-16T10:56:51Z",
           "url": "https://github.com/R-YaTian/Luma3DS/releases/tag/v13.3.3-chs",
           "title": "v13.3.3 Chinese Edition",
-          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.3-chs (which locks language to zh-Hans) of the Homebrew Menu, itself bundled with config/ssl/cacert.pem for use with libcurl.",
+          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.3-chs (which locked language to zh-Hans) of the Homebrew Menu, itself bundled with config/ssl/cacert.pem…",
           "highlights": [
             "Merge with offical v13.3.3 同步官方v13.3.3版本",
-            "l10n: Dynamically allocating font buffer, fix #2",
-            "plugindisp: Update translations"
+            "l10n: Dynamically allocating font buffer, fix #2 动态分配字体缓存,释放系统基内存,解决老三由于基内存不足导致的某些问题",
+            "plugindisp: Update translations 插件显示菜单中文化"
           ],
           "author": "R-YaTian",
           "prerelease": false
@@ -1434,7 +1485,7 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2025-03-11T05:23:02Z",
           "url": "https://github.com/R-YaTian/Luma3DS/releases/tag/v13.3.2-chs",
           "title": "v13.3.2 Chinese Edition",
-          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.3-chs (which locks language to zh-Hans) of the Homebrew Menu, itself bundled with config/ssl/cacert.pem for use with libcurl.",
+          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.3-chs (which locked language to zh-Hans) of the Homebrew Menu, itself bundled with config/ssl/cacert.pem…",
           "highlights": [
             "Merge with offical v13.3.2",
             "rosalina: Use left/up/right/down keyfont for drawing arrow character"
@@ -1449,7 +1500,7 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2025-03-05T06:23:08Z",
           "url": "https://github.com/R-YaTian/Luma3DS/releases/tag/v13.3.1-chs",
           "title": "v13.3.1 Chinese Edition",
-          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.3-chs (which locks language to zh-Hans) of the Homebrew Menu, itself bundled with config/ssl/cacert.pem for use with libcurl.",
+          "summary": "In addition, this release of Luma3DS comes bundled with the version 2.4.3-chs (which locked language to zh-Hans) of the Homebrew Menu, itself bundled with config/ssl/cacert.pem…",
           "highlights": [
             "Merge with offical v13.3.1",
             "rosalina: Improve cheats menu drawing",
@@ -1460,10 +1511,94 @@ window.REPO_PULSE_UPDATES = {
         }
       ]
     },
+    "LumaTeam/Luma3DS": {
+      "name": "Luma3DS",
+      "description": "Nintendo 3DS \"Custom Firmware\"",
+      "language": "C",
+      "stars": 6992,
+      "releases": [
+        {
+          "kind": "release",
+          "version": "v13.5",
+          "tag": "v13.5",
+          "publishedAt": "2026-11-02T00:07:07Z",
+          "url": "https://github.com/LumaTeam/Luma3DS/releases/tag/v13.5",
+          "title": "",
+          "summary": "This release of Luma3DS brings many quality-of-life improvements and lays the groundwork for future releases.",
+          "highlights": [
+            "\"Enhance top/bottom screen colors\" in the Screen Filters menu",
+            "Audio routing (automatic, force speakers, force headphones)",
+            "Volume slider override and left/right audio balance"
+          ],
+          "author": "TuxSH",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v13.4",
+          "tag": "v13.4",
+          "publishedAt": "2026-04-02T22:54:32Z",
+          "url": "https://github.com/LumaTeam/Luma3DS/releases/tag/v13.4",
+          "title": "",
+          "summary": "Small release this time, mostly shipping external contributions.",
+          "highlights": [
+            "Remove the Year 2050 limit in System Settings date picker (rest of system handles 2000-30 Dec. 2099 just fine)",
+            "HOME menu may crash when setting date to 31 Dec. 2099",
+            "pluginloader: make plugin reply timeout configurable"
+          ],
+          "author": "TuxSH",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v13.3.3",
+          "tag": "v13.3.3",
+          "publishedAt": "2025-07-15T19:36:12Z",
+          "url": "https://github.com/LumaTeam/Luma3DS/releases/tag/v13.3.3",
+          "title": "",
+          "summary": "Fix screen-flickering and burn-in issues sometimes happening on IPS screens (usually after using the splash…",
+          "highlights": [
+            "Fix screen-flickering and burn-in issues sometimes happening on IPS screens (usually after using the splash…",
+            "This was caused by the very old code we were using disabling PWM and signal on screen \"deinit\" but…",
+            "Improved LCD controller initialization. While some technical debt remains, this fix should cover the vast…"
+          ],
+          "author": "TuxSH",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v13.3.2",
+          "tag": "v13.3.2",
+          "publishedAt": "2025-03-10T21:17:09Z",
+          "url": "https://github.com/LumaTeam/Luma3DS/releases/tag/v13.3.2",
+          "title": "",
+          "summary": "Fix regression introduced by latest commit/release, where essential file backup wasn't done if /luma/backups…",
+          "highlights": [
+            "Fix regression introduced by latest commit/release, where essential file backup wasn't done if /luma/backups…"
+          ],
+          "author": "TuxSH",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v13.3.1",
+          "tag": "v13.3.1",
+          "publishedAt": "2025-03-04T23:30:23Z",
+          "url": "https://github.com/LumaTeam/Luma3DS/releases/tag/v13.3.1",
+          "title": "",
+          "summary": "Automatic backups of essential files, executed each time a new release of Luma3DS is run on a console, now…",
+          "highlights": [
+            "Automatic backups of essential files, executed each time a new release of Luma3DS is run on a console, now…"
+          ],
+          "author": "TuxSH",
+          "prerelease": false
+        }
+      ]
+    },
     "DasAmpharos/EonTimer": {
       "name": "EonTimer",
       "description": "Pokémon RNG Timer",
-      "language": "",
+      "language": "TypeScript",
       "stars": 136,
       "releases": [
         {
@@ -1473,8 +1608,10 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-03-17T00:01:14Z",
           "url": "https://github.com/DasAmpharos/EonTimer/releases/tag/3.0.0-rc.8",
           "title": "",
-          "summary": "fix: revert logging from loguru to stdlib to fix Windows startup crash (#207)",
-          "highlights": [],
+          "summary": "fix: revert logging from loguru to stdlib to fix Windows startup crash",
+          "highlights": [
+            "fix: revert logging from loguru to stdlib to fix Windows startup crash"
+          ],
           "author": "DasAmpharos",
           "prerelease": false
         },
@@ -1485,8 +1622,12 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-03-16T02:19:02Z",
           "url": "https://github.com/DasAmpharos/EonTimer/releases/tag/3.0.0-rc.7",
           "title": "",
-          "summary": "Bump packaging from 24.0 to 24.1",
-          "highlights": [],
+          "summary": "Bump packaging from 24.0 to 24.1 by @dependabot[bot] in https://github.com/DasAmpharos/EonTimer/pull/173",
+          "highlights": [
+            "Bump packaging from 24.0 to 24.1 by @dependabot[bot] in https://github.com/DasAmpharos/EonTimer/pull/173",
+            "Bump the pyinstaller group across 1 directory with 2 updates by @dependabot[bot] in…",
+            "Bump the pyside group across 1 directory with 4 updates by @dependabot[bot] in…"
+          ],
           "author": "DasAmpharos",
           "prerelease": false
         },
@@ -1497,8 +1638,10 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2025-02-04T20:36:42Z",
           "url": "https://github.com/DasAmpharos/EonTimer/releases/tag/3.0.0-rc.6-calibration-fix",
           "title": "",
-          "summary": "Fixing bug where Gen 5 calibration would not update when using the update button after inputting second hit.",
-          "highlights": [],
+          "summary": "(currently no ubuntu or macos version available; use 3.0.0-rc.6 there instead unless you want to use it for Gen 5 RNG in which case use 3.0.0-rc.4 or earlier)",
+          "highlights": [
+            "Fixing bug where Gen 5 calibration would not update when using the update button after inputting second hit."
+          ],
           "author": "NickPlayeZ",
           "prerelease": true
         },
@@ -1509,8 +1652,10 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2024-08-10T23:20:17Z",
           "url": "https://github.com/DasAmpharos/EonTimer/releases/tag/3.0.0-rc.6",
           "title": "",
-          "summary": "Fixing bug where set_radix was called instead of using the radix property",
-          "highlights": [],
+          "summary": "Known Issues: Gen 5 calibration does not update when using the update button after inputting second hit. Use 3.0.0-rc.6-calibration-fix for Gen 5 RNG instead.",
+          "highlights": [
+            "Fixing bug where setradix was called instead of using the radix property"
+          ],
           "author": "DasAmpharos",
           "prerelease": false
         },
@@ -1521,8 +1666,12 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2024-08-08T04:06:26Z",
           "url": "https://github.com/DasAmpharos/EonTimer/releases/tag/3.0.0-rc.5",
           "title": "",
-          "summary": "Bump requests from 2.31.0 to 2.32.2",
-          "highlights": [],
+          "summary": "Known Issues: Gen 5 calibration does not update when using the update button after inputting second hit. Use 3.0.0-rc.4 or earlier",
+          "highlights": [
+            "Bump requests from 2.31.0 to 2.32.2",
+            "Bump platformdirs from 4.2.1 to 4.2.2",
+            "Bump the pyside group with 4 updates"
+          ],
           "author": "DasAmpharos",
           "prerelease": false
         }
@@ -1531,8 +1680,8 @@ window.REPO_PULSE_UPDATES = {
     "kwsch/PKHeX": {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
-      "language": "",
-      "stars": 5323,
+      "language": "C#",
+      "stars": 5327,
       "releases": [
         {
           "kind": "release",
@@ -1541,11 +1690,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-12-03T03:14:49Z",
           "url": "https://github.com/kwsch/PKHeX/releases/tag/26.12.02",
           "title": "",
-          "summary": "Added: Legends: Z-A Spewpa and Vivillon encounter checks, including Poké Ball Vivillon's never-shiny behavior.",
+          "summary": "26/12/02 - New Update:",
           "highlights": [
-            "Added: Legends: Z-A Spewpa and Vivillon encounter checks, including Poké Ball Vivillon's never-shiny behavior.",
-            "Added: Pokéwalker PP glitch legality recognition.",
-            "Added: Gen4 HG/SS Safari Zone editor with area visualizer and click-to-edit object placement."
+            "- Added: Legends: Z-A Spewpa and Vivillon encounter checks, including Poké Ball Vivillon's never-shiny…",
+            "- Added: Pokéwalker PP glitch legality recognition. Thanks @SnorlaxMonster & @Lusamine !",
+            "- Added: Pokémon GO ball legality restrictions for GO Pass, Special Research, and Wild Area 2026 encounters."
           ],
           "author": "kwsch",
           "prerelease": false
@@ -1557,10 +1706,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-10-19T05:50:18Z",
           "url": "https://github.com/kwsch/PKHeX/releases/tag/26.10.18",
           "title": "",
-          "summary": "Added: FireRed/LeafGreen Virtual Console transfer to HOME now recognized.",
+          "summary": "26/10/18 - New Update:",
           "highlights": [
-            "Added: FireRed/LeafGreen Virtual Console transfer to HOME now recognized.",
-            "Added: FireRed/LeafGreen Virtual Console legality checks enhanced (mostly around breeding egg move exclusivity)."
+            "- Added: FireRed/LeafGreen Virtual Console transfer to HOME now recognized.",
+            "- Added: FireRed/LeafGreen Virtual Console legality checks enhanced (mostly around breeding egg move…",
+            "- Added: Gen3/4 EV checks now verify that sufficient EXP was gained to obtain the current EVs."
           ],
           "author": "kwsch",
           "prerelease": false
@@ -1572,10 +1722,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-08-27T19:24:26Z",
           "url": "https://github.com/kwsch/PKHeX/releases/tag/26.08.26",
           "title": "",
-          "summary": "Added: Gen2-5 Recursive Egg Move inheritance checking to verify chain breeding movesets.",
+          "summary": "26/08/26 - New Update:",
           "highlights": [
-            "Added: Gen2-5 Recursive Egg Move inheritance checking to verify chain breeding movesets.",
-            "Added: Gen4 My Pokémon Ranch IV reversal and improved LCRNG seed recovery."
+            "- Added: Gen2-5 Recursive Egg Move inheritance checking to verify chain breeding movesets.",
+            "- Added: Gen4 My Pokémon Ranch IV reversal and improved LCRNG seed recovery. Thanks @StarfBerry !",
+            "- Added: Gen5 Global Link promotion language restrictions and additional Mystery Gift restrictions from card…"
           ],
           "author": "kwsch",
           "prerelease": false
@@ -1587,10 +1738,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-07-08T03:08:36Z",
           "url": "https://github.com/kwsch/PKHeX/releases/tag/26.07.07",
           "title": "",
-          "summary": "Added: Handling for HOME 4.0.0 absolute (float) size mismatches with Legends: Arceus.",
+          "summary": "26/07/07 - New Update:",
           "highlights": [
-            "Added: Handling for HOME 4.0.0 absolute (float) size mismatches with Legends: Arceus.",
-            "Added: Handling for HOME BD/SP \"None\" location remapping unused location IDs."
+            "- Added: Handling for HOME 4.0.0 absolute (float) size mismatches with Legends: Arceus.",
+            "- Added: Handling for HOME BD/SP \"None\" location remapping unused location IDs.",
+            "- Added: Handling for Gen1/2=>Gen7 Virtual Console bugged current PP values. Thanks @Lusamine, @santacrab2…"
           ],
           "author": "kwsch",
           "prerelease": false
@@ -1602,11 +1754,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-05-05T03:48:05Z",
           "url": "https://github.com/kwsch/PKHeX/releases/tag/26.05.05",
           "title": "",
-          "summary": "Legality: Updated handling for HOME=>ZA transfers.",
+          "summary": "26/05/05 - New Update:",
           "highlights": [
             "Legality: Updated handling for HOME=>ZA transfers.",
-            "Added: Gen9a HOME gifts are now recognized.",
-            "Added: Gen9a HOME 4.0.0 scale reset handling."
+            "- Added: Gen9a HOME gifts are now recognized. Thanks @Manu098vm !",
+            "- Added: Gen9a HOME 4.0.0 scale reset handling. Thanks ILCA !"
           ],
           "author": "kwsch",
           "prerelease": false
@@ -1616,7 +1768,7 @@ window.REPO_PULSE_UPDATES = {
     "LegoFigure11/owoow": {
       "name": "owoow",
       "description": "Overworld RNG Tool for Pokémon Sword and Shield",
-      "language": "",
+      "language": "C#",
       "stars": 25,
       "releases": [
         {
@@ -1626,12 +1778,8 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-12-13T08:51:36Z",
           "url": "https://github.com/LegoFigure11/owoow/releases/tag/v2.2.0",
           "title": "Tree Item RNG",
-          "summary": "This release adds support for RNGing the Items you get from shaking Trees on Routes and in Wild Areas.",
-          "highlights": [
-            "Adds support for RNGing items from shaking Trees on Routes and in Wild Areas",
-            "Fixes some missing or incorrect encounters",
-            "Improves the user experience of Hidden RNG"
-          ],
+          "summary": "This release adds support for RNGing the Items you get from shaking Trees on Routes and in Wild Areas. Thanks Anubis for the table dumps that you will need to reference to use…",
+          "highlights": [],
           "author": "LegoFigure11",
           "prerelease": false
         },
@@ -1642,7 +1790,7 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-09-21T11:28:09Z",
           "url": "https://github.com/LegoFigure11/owoow/releases/tag/v2.1.2",
           "title": "Bugfix, Titles, and minor optimizations",
-          "summary": "This release fixes missing Overcast, Stormy, Intense Sun, and Heavy Fog encounters in Insular Sea (thanks Nyashiro/nyashiniku for reporting on Discord!) and also adds the Title that is awarded by a mark on mouse hover over the mark in results.",
+          "summary": "This release fixes missing Overcast, Stormy, Intense Sun, and Heavy Fog encounters in Insular Sea (thanks Nyashiro/nyashiniku for reporting on Discord!) and also adds the Title…",
           "highlights": [],
           "author": "LegoFigure11",
           "prerelease": false
@@ -1666,7 +1814,7 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-08-05T06:00:02Z",
           "url": "https://github.com/LegoFigure11/owoow/releases/tag/v2.1.0",
           "title": "Fix Level generation and Capture Card Feed improvements",
-          "summary": "This release fixes a generation inaccuracy affecting encounters where the min and max level is the same.",
+          "summary": "This release fixes a generation inaccuracy affecting encounters where the min and max level is the same. Thanks to Nyashiro on discord for reporting, and Anubis and Billo for…",
           "highlights": [],
           "author": "LegoFigure11",
           "prerelease": false
@@ -1678,7 +1826,7 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-07-26T07:51:04Z",
           "url": "https://github.com/LegoFigure11/owoow/releases/tag/v2.0.3",
           "title": "Filter Update",
-          "summary": "This release adds support for an \"Any Mark except Uncommon\" filter, and also updates the bundle sys-module to be compatible with the latest release.",
+          "summary": "This release adds support for an \"Any Mark except Uncommon\" filter, and also updates the bundle sys-module to be compatible with the latest release (this was meant to be done…",
           "highlights": [],
           "author": "LegoFigure11",
           "prerelease": false
@@ -1688,9 +1836,21 @@ window.REPO_PULSE_UPDATES = {
     "easyworld/pokeldn": {
       "name": "pokeldn",
       "description": "pokeldn 简体中文本地化分支，提供中文桌面界面与文档。通过 ESP32 与真实 Nintendo Switch 上的宝可梦游戏进行本地无线通信（LDN/Pia），支持《火红／叶绿》《Let's Go! 皮卡丘／伊布》《剑／盾》《晶灿钻石／明亮珍珠》《传说 阿尔宙斯》《朱／紫》和《传说 Z-A》的宝可梦交换，以及《火红／叶绿》和《剑／盾》的神秘礼物分发。",
-      "language": "",
+      "language": "Python",
       "stars": 9,
       "releases": [
+        {
+          "kind": "release",
+          "version": "plugin-zh-hans-v3.16.1",
+          "tag": "plugin-zh-hans-v3.16.1",
+          "publishedAt": "2026-12-17T04:29:00Z",
+          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.16.1",
+          "title": "Simplified Chinese language plugin 3.16.1 (pokeldn 0.71.1)",
+          "summary": "Simplified Chinese language plugin 3.16.1 for pokeldn v0.71.1 (upstream 4ac3647db3a06202c61f58c00b0357cf9a68fe5f).",
+          "highlights": [],
+          "author": "easyworld",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "plugin-zh-hans-v3.16.0",
@@ -1738,25 +1898,13 @@ window.REPO_PULSE_UPDATES = {
           "highlights": [],
           "author": "easyworld",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "plugin-zh-hans-v3.14.17",
-          "tag": "plugin-zh-hans-v3.14.17",
-          "publishedAt": "2026-12-13T12:55:13Z",
-          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.14.17",
-          "title": "Simplified Chinese language plugin 3.14.17 (pokeldn 0.69.29)",
-          "summary": "Simplified Chinese language plugin 3.14.17 for pokeldn v0.69.29 (upstream 813c3092).",
-          "highlights": [],
-          "author": "easyworld",
-          "prerelease": false
         }
       ]
     },
     "Wokann/bank_and_mover_offline_patch": {
       "name": "bank_and_mover_offline_patch",
       "description": "luma3ds layeredfs patch for pokemon bank and mover offline using",
-      "language": "",
+      "language": "C",
       "stars": 47,
       "releases": [
         {
@@ -1766,11 +1914,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-10-31T11:41:22Z",
           "url": "https://github.com/Wokann/bank_and_mover_offline_patch/releases/tag/v1.0.0",
           "title": "v1.0.0 release",
-          "summary": "Added six configurable Bank gift distributions, enabled by default, with PL6, WC6, WC7 and other supported assets.",
+          "summary": "Added six configurable Bank gift distributions, enabled by default, with PL6, WC6, WC7 and other supported…",
           "highlights": [
-            "Added six configurable Bank gift distributions, enabled by default",
-            "Added configurable free-use periods, 30-day trial passes, 365-day annual passes and virtual top-ups",
-            "Fixed discovery of SD Gen5 sources when no cartridge or valid VC save is available"
+            "Added six configurable Bank gift distributions, enabled by default, with PL6, WC6, WC7 and other supported…",
+            "Added configurable free-use periods, 30-day trial passes, 365-day annual passes and virtual top-ups. Virtual…",
+            "Fixed discovery of SD Gen5 sources when no cartridge or valid VC save is available, retaining source…"
           ],
           "author": "Wokann",
           "prerelease": false
@@ -1782,8 +1930,12 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-10-10T18:00:03Z",
           "url": "https://github.com/Wokann/bank_and_mover_offline_patch/releases/tag/v0.9.1",
           "title": "v0.9.1 release",
-          "summary": "Added Unlock Mode, which displays one server-returned unlock candidate on the official challenge-code screen while retaining native input validation and transaction recovery.",
-          "highlights": [],
+          "summary": "Added Unlock Mode, which displays one server-returned unlock candidate on the official challenge-code screen…",
+          "highlights": [
+            "Added Unlock Mode, which displays one server-returned unlock candidate on the official challenge-code screen…",
+            "Added Original Mode, restoring official menus, messages, tickets, HOME, eShop, and online Bank operations.",
+            "Offline Mode stores the local record in sd:/3ds/Bank/sav.bin. Download, Unlock, and Original modes reload…"
+          ],
           "author": "Wokann",
           "prerelease": false
         },
@@ -1796,9 +1948,9 @@ window.REPO_PULSE_UPDATES = {
           "title": "v0.9 release",
           "summary": "This release provides Luma3DS patches that let Pokemon Bank and Poke Mover use a shared local Bank file:",
           "highlights": [
-            "Pokemon Bank — Offline Mode: load, edit, and save Bank data locally without a server connection",
-            "Pokemon Bank — Download Mode: download the complete Bank associated with the current official account",
-            "Poke Mover — Offline Mode: transfer supported Pokemon into the Transport Box of the same local Bank"
+            "Pokemon Bank — Offline Mode: load, edit, and save Bank data locally without a server connection.",
+            "Pokemon Bank — Download Mode: download the complete Bank associated with the current official account and…",
+            "Poke Mover — Offline Mode: transfer supported Pokemon into the Transport Box of the same local Bank."
           ],
           "author": "Wokann",
           "prerelease": false
@@ -1808,7 +1960,7 @@ window.REPO_PULSE_UPDATES = {
     "Xzonn/PCTRGen6": {
       "name": "PCTRGen6",
       "description": "《宝可梦 X／Y》汉化修正补丁",
-      "language": "",
+      "language": "Python",
       "stars": 23,
       "releases": [
         {
@@ -1818,11 +1970,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-10-17T13:41:42Z",
           "url": "https://github.com/Xzonn/PCTRGen6/releases/tag/v261017",
           "title": "《宝可梦》第六世代汉化修正补丁 261017 版本",
-          "summary": "本补丁是对《宝可梦 X／Y／欧米伽红宝石／阿尔法蓝宝石》汉化版的修正补丁，基于起航汉化组制作的“精灵宝可梦”版汉化版制作。",
+          "summary": "本补丁是对《宝可梦 X／Y／欧米伽红宝石／阿尔法蓝宝石》汉化版的修正补丁，基于起航汉化组制作的“精灵宝可梦”版汉化版制作，感谢他们用心的汉化，汉化历程可以参考： 。",
           "highlights": [
-            "新增 CIA 格式的更新补丁",
-            "修正字体加载时可能卡在黑屏的问题",
-            "新增拼音输入法与高清字体纹理"
+            "新增 CIA 格式的更新补丁。",
+            "0004000000055D00：《宝可梦 X》",
+            "0004000000055E00：《宝可梦 Y》"
           ],
           "author": "Xzonn",
           "prerelease": false
@@ -1834,11 +1986,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-10-13T05:04:39Z",
           "url": "https://github.com/Xzonn/PCTRGen6/releases/tag/v261013",
           "title": "《宝可梦》第六世代汉化修正补丁 261013 版本",
-          "summary": "本补丁是对《宝可梦 X／Y／欧米伽红宝石／阿尔法蓝宝石》汉化版的修正补丁，基于起航汉化组制作的“精灵宝可梦”版汉化版制作。",
+          "summary": "本补丁是对《宝可梦 X／Y／欧米伽红宝石／阿尔法蓝宝石》汉化版的修正补丁，基于起航汉化组制作的“精灵宝可梦”版汉化版制作，感谢他们用心的汉化，汉化历程可以参考： 。",
           "highlights": [
-            "新增《欧米伽红宝石／阿尔法蓝宝石》的汉化修正补丁",
-            "修正《X／Y》英文版的宝可梦名字、预设昵称和盒子名字显示",
-            "更新字体渲染方式"
+            "0004000000055D00：《宝可梦 X》",
+            "0004000000055E00：《宝可梦 Y》",
+            "000400000011C400：《宝可梦 欧米伽红宝石》"
           ],
           "author": "Xzonn",
           "prerelease": false
@@ -1850,89 +2002,9 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2025-10-13T14:27:32Z",
           "url": "https://github.com/Xzonn/PCTRGen6/releases/tag/251013",
           "title": "",
-          "summary": "本补丁是对《宝可梦 X／Y》汉化版的修正补丁，基于起航汉化组制作的“精灵宝可梦”版汉化版制作。",
-          "highlights": [
-            "最初发布版本。此版本未经完整测试，理论上不会导致死机"
-          ],
+          "summary": "本补丁是对《宝可梦 X／Y》汉化版的修正补丁，基于起航汉化组制作的“精灵宝可梦”版汉化版制作，感谢他们用心的汉化，汉化历程可以参考： 。",
+          "highlights": [],
           "author": "Xzonn",
-          "prerelease": false
-        }
-      ]
-    },
-    "LumaTeam/Luma3DS": {
-      "name": "Luma3DS",
-      "description": "Nintendo 3DS \"Custom Firmware\"",
-      "language": "",
-      "stars": 6967,
-      "releases": [
-        {
-          "kind": "release",
-          "version": "v13.5",
-          "tag": "v13.5",
-          "publishedAt": "2026-11-02T00:07:07Z",
-          "url": "https://github.com/LumaTeam/Luma3DS/releases/tag/v13.5",
-          "title": "",
-          "summary": "This release of Luma3DS brings many quality-of-life improvements and lays the groundwork for future releases.",
-          "highlights": [
-            "Several settings moved from config.ini to unused MCU registers and can now be changed directly through Rosalina and saved automatically",
-            "Rosalina: significant improvements to screen filters",
-            "Rosalina: rework and extend several options in the System configuration menu"
-          ],
-          "author": "TuxSH",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v13.4",
-          "tag": "v13.4",
-          "publishedAt": "2026-04-02T22:54:32Z",
-          "url": "https://github.com/LumaTeam/Luma3DS/releases/tag/v13.4",
-          "title": "",
-          "summary": "Small release this time, mostly shipping external contributions.",
-          "highlights": [
-            "Remove the Year 2050 limit in System Settings date picker",
-            "LayeredFS: Call UnMountArchive before Mount",
-            "Add \"Return to Home Menu\" option to Rosalina"
-          ],
-          "author": "TuxSH",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v13.3.3",
-          "tag": "v13.3.3",
-          "publishedAt": "2025-07-15T19:36:12Z",
-          "url": "https://github.com/LumaTeam/Luma3DS/releases/tag/v13.3.3",
-          "title": "",
-          "summary": "Fix screen-flickering and burn-in issues sometimes happening on IPS screens (usually after using the splash screen feature)",
-          "highlights": [
-            "Fix screen-flickering and burn-in issues sometimes happening on IPS screens"
-          ],
-          "author": "TuxSH",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v13.3.2",
-          "tag": "v13.3.2",
-          "publishedAt": "2025-03-10T21:17:09Z",
-          "url": "https://github.com/LumaTeam/Luma3DS/releases/tag/v13.3.2",
-          "title": "",
-          "summary": "Fix regression introduced by latest commit/release, where essential file backup wasn't done if /luma/backups folder didn't exist",
-          "highlights": [],
-          "author": "TuxSH",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v13.3.1",
-          "tag": "v13.3.1",
-          "publishedAt": "2025-03-04T23:30:23Z",
-          "url": "https://github.com/LumaTeam/Luma3DS/releases/tag/v13.3.1",
-          "title": "",
-          "summary": "Automatic backups of essential files, executed each time a new release of Luma3DS is run on a console, now put backups in /luma/backups/<8-hex-digit DeviceId> instead of /luma/backups/ to account for users swapping SD card",
-          "highlights": [],
-          "author": "TuxSH",
           "prerelease": false
         }
       ]
@@ -1941,7 +2013,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18587,
+      "stars": 18590,
       "releases": [
         {
           "kind": "release",
