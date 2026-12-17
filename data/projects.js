@@ -12,38 +12,37 @@
  */
 window.REPO_PULSE_PROJECTS = {
   "projects": [
-    { "repo": "DS-Homebrew/TWiLightMenu", "tags": ["菜单替换", "烧录卡", "DSi"] },
-    { "repo": "d0k3/GodMode9", "tags": ["3DS", "NAND"] },
-    { "repo": "DS-Homebrew/GodMode9i", "tags": ["文件管理器", "Nintendo DS", "NAND"] },
+    { "repo": "DS-Homebrew/TWiLightMenu", "tags": ["3DS", "NDS", "GBA", "自制软件"] },
+    { "repo": "d0k3/GodMode9", "tags": ["3DS", "提取", "文件管理器"] },
+    { "repo": "DS-Homebrew/GodMode9i", "tags": ["NDS", "GBA", "文件管理器"] },
     { "repo": "zaksabeast/PokeReader", "tags": ["3DS", "Pokemon", "RNG"] },
 
     { "repo": "edo9300/SCSFW", "tags": ["烧录卡", "固件", "GBA"] },
     { "repo": "Wokann/SCKILL", "tags": ["烧录卡", "固件", "GBA"] },
-    { "repo": "flashcarts/PassMeLoader", "tags": ["烧录卡", "引导", "GBA"] },
-    { "repo": "ezflash-team/ezbluekernel", "tags": ["烧录卡", "核心", "GBA"] },
+    { "repo": "flashcarts/PassMeLoader", "tags": ["烧录卡", "GBA"] },
+    { "repo": "ezflash-team/ezbluekernel", "tags": ["烧录卡", "GBA"] },
 
-    { "repo": "zaksabeast/PokemonRNGGuides", "tags": ["Pokemon", "RNG", "指南"] },
-    { "repo": "SlyAceZeta/Ribbons.Guide", "tags": ["Pokemon", "工具", "图鉴"] },
-    { "repo": "gonzalo-araoz/SV3DS-releases", "tags": ["3DS", "游戏", "移植"] },
-    { "repo": "mtvpls/MoonTVPlus", "tags": ["影视", "播放器", "自托管"] },
+    { "repo": "zaksabeast/PokemonRNGGuides", "tags": ["Pokemon", "RNG", "教程"] },
+    { "repo": "SlyAceZeta/Ribbons.Guide", "tags": ["Pokemon", "收集", "工具"] },
+    { "repo": "gonzalo-araoz/SV3DS-releases", "tags": ["3DS", "Game", "移植", "星露谷"] },
+    { "repo": "mtvpls/MoonTVPlus", "tags": ["影视"] },
     { "repo": "HaKu76/PokeRNGKit", "tags": ["Pokemon", "RNG", "工具"] },
     { "repo": "Decryptu/pokeldn", "tags": ["Pokemon", "ESP32", "Switch"] },
     { "repo": "axechaso/frlg-auto-rng", "tags": ["Pokemon", "RNG", "自动化"] },
     { "repo": "Admiral-Fish/PokeFinder", "tags": ["Pokemon", "RNG", "工具"] },
-    { "repo": "Finb/Bark", "tags": ["iOS", "推送", "工具"] },
+    { "repo": "Finb/Bark", "tags": ["推送", "工具"] },
 
     { "repo": "PokeAPI/pokeapi", "tags": ["Pokemon", "API", "数据"] },
-    { "repo": "Real96/PokeLua", "tags": ["Pokemon", "RNG", "Lua"] },
-    { "repo": "RapidAI/RapidOCR", "tags": ["OCR", "AI", "工具"] },
-    { "repo": "R-YaTian/Luma3DS", "tags": ["3DS", "固件", "中文"] },
-    { "repo": "LumaTeam/Luma3DS", "tags": ["3DS", "固件", "CFW"] },
-    { "repo": "DasAmpharos/EonTimer", "tags": ["Pokemon", "RNG", "计时器"] },
-    { "repo": "kwsch/PKHeX", "tags": ["Pokemon", "工具", "存档"] },
-    { "repo": "LegoFigure11/owoow", "tags": ["Pokemon", "RNG", "Switch"] },
-    { "repo": "easyworld/pokeldn", "tags": ["Pokemon", "Switch", "中文"] },
-    { "repo": "Wokann/bank_and_mover_offline_patch", "tags": ["3DS", "Pokemon", "补丁"] },
+    { "repo": "Real96/PokeLua", "tags": ["Pokemon", "RNG"] },
+    { "repo": "RapidAI/RapidOCR", "tags": ["OCR", "工具"] },
+    { "repo": "LumaTeam/Luma3DS", "tags": ["3DS", "固件"] },
+    { "repo": "DasAmpharos/EonTimer", "tags": ["Pokemon", "RNG"] },
+    { "repo": "kwsch/PKHeX", "tags": ["Pokemon", "工具"] },
+    { "repo": "LegoFigure11/owoow", "tags": ["Pokemon", "RNG"] },
+    { "repo": "easyworld/pokeldn", "tags": ["Pokemon", "Switch"] },
+    { "repo": "Wokann/bank_and_mover_offline_patch", "tags": ["3DS", "Pokemon"] },
     { "repo": "Xzonn/PCTRGen6", "tags": ["3DS", "Pokemon", "汉化"] },
 
-    { "repo": "vuejs/vitepress", "tags": ["静态站点", "Vue", "Markdown"] }
+    { "repo": "vuejs/vitepress", "tags": ["静态站点"] }
   ]
 };
