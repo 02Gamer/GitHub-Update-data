@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitHub 项目更新动态</title>
+  <meta name="description" content="GitHub 项目更新动态：自动同步多个开源项目在 GitHub 上的最新发布，每个项目一张卡片，最多保存 5 条更新、默认显示 2 条并可在 2–5 条间切换，支持标签筛选与关键词搜索。">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="GitHub 项目更新动态">
+  <meta property="og:description" content="从 GitHub 自动拉取项目信息与最多 5 条最近更新（默认显示 2 条，可切换 2–5 条），卡片式查看与搜索。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="data/projects.js" defer></script>
+  <script src="data/updates.js" defer></script>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#updates">跳到更新卡片</a>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="10.8" cy="10.8" r="6.4" fill="none" stroke="currentColor" stroke-width="2"></circle>
+      <path d="m15.6 15.6 4.7 4.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="M6.5 6.5l11 11m0-11-11 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="M12 3.4l2.65 5.38 5.94.86-4.3 4.19 1.02 5.91L12 16.95l-5.31 2.79 1.02-5.91-4.3-4.19 5.94-.86L12 3.4z" fill="currentColor"></path>
+    </symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+      <path d="M7 17 17 7M8.5 7H17v8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24">
+      <path d="M5 12h13m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 19V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24">
+      <path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5M4.5 4.5v4.8h4.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24">
+      <path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+    <symbol id="i-caret-down" viewBox="0 0 24 24">
+      <path d="M6 9h12l-6 8z" fill="currentColor"></path>
+    </symbol>
+    <symbol id="i-caret-up" viewBox="0 0 24 24">
+      <path d="M6 15h12l-6-8z" fill="currentColor"></path>
+    </symbol>
+  </svg>
+
+  <main id="main">
+    <section class="browser container" id="updates" aria-labelledby="page-title">
+      <header class="page-head">
+        <h1 class="page-head__title" id="page-title">GitHub 项目更新动态</h1>
+        <div class="page-head__updated" role="group" aria-label="更新时间">
+          <span class="page-head__updated-label">更新时间</span>
+          <time class="page-head__time" id="updated-at" datetime="2026-12-16T23:56:00+08:00" title="中国标准时间（UTC+8）">2026-12-16 23:56 （UTC+08） 星期三</time>
+        </div>
+      </header>
+
+      <div class="toolbar" id="toolbar">
+        <div class="toolbar__search-row">
+          <div class="search" role="search">
+            <label class="sr-only" for="search-input">搜索项目、标签、版本或更新内容</label>
+            <svg class="icon search__icon" aria-hidden="true"><use href="#i-search"></use></svg>
+            <input class="search__input" id="search-input" type="search" name="q" placeholder="搜索项目、标签、版本或更新内容…" autocomplete="off" spellcheck="false" enterkeyhint="search">
+            <button class="search__clear" id="search-clear" type="button" aria-label="清空搜索" hidden>
+              <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+            </button>
+            <kbd class="search__kbd" aria-hidden="true">/</kbd>
+          </div>
+          <div class="sort" id="sort">
+            <span class="sort__label" id="sort-label">排序</span>
+            <div class="sort__control">
+              <button class="sort__trigger" id="sort-trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="sort-label sort-value">
+                <span id="sort-value">最近更新</span>
+                <svg class="icon sort__chevron" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+              </button>
+              <ul class="sort__menu" id="sort-menu" role="listbox" aria-labelledby="sort-label" hidden>
+                <li class="sort__option" id="sort-option-recent" role="option" data-value="recent" aria-selected="true" tabindex="-1">最近更新</li>
+                <li class="sort__option" id="sort-option-stars" role="option" data-value="stars" aria-selected="false" tabindex="-1">星标最多</li>
+                <li class="sort__option" id="sort-option-name" role="option" data-value="name" aria-selected="false" tabindex="-1">名称 A–Z</li>
+              </ul>
+            </div>
+          </div>
+          <div class="stepper" id="limit">
+            <span class="stepper__label" id="limit-label">显示</span>
+            <div class="stepper__control" role="group" aria-labelledby="limit-label">
+              <button class="stepper__btn" id="limit-down" type="button" aria-label="减少显示的更新条数" title="减少显示条数" disabled>
+                <svg class="icon stepper__icon" aria-hidden="true"><use href="#i-caret-down"></use></svg>
+              </button>
+              <span class="stepper__value" id="limit-value" aria-live="polite">2 条</span>
+              <button class="stepper__btn" id="limit-up" type="button" aria-label="增加显示的更新条数" title="增加显示条数">
+                <svg class="icon stepper__icon" aria-hidden="true"><use href="#i-caret-up"></use></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="toolbar__filters">
+          <div class="chips" id="tag-chips" role="group" aria-label="按标签筛选"></div>
+        </div>
+      </div>
+
+      <div class="results-bar" id="results-bar">
+        <p class="results-bar__summary" id="results-summary" role="status" aria-live="polite">正在读取项目更新…</p>
+        <button class="text-btn" id="reset-filters" type="button" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-reset"></use></svg>重置筛选
+        </button>
+      </div>
+
+      <div class="card-grid" id="project-grid" aria-busy="true"></div>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <div class="empty-state__icon" aria-hidden="true"><svg class="icon"><use href="#i-search"></use></svg></div>
+        <h2 class="empty-state__title">没有找到匹配的项目</h2>
+        <p class="empty-state__text" id="empty-text">换个更短的关键词，或者切回「全部」标签再试试。</p>
+        <div class="empty-state__actions">
+          <button class="btn btn--primary" id="empty-reset" type="button">清空搜索与筛选</button>
+          <button class="btn btn--ghost" id="empty-browse" type="button">查看全部项目</button>
+        </div>
+      </div>
+
+      <noscript>
+        <p class="noscript">需要启用 JavaScript 才能查看、搜索和筛选项目卡片。数据位于 <code>data/projects.js</code> 与 <code>data/updates.js</code>。</p>
+      </noscript>
+    </section>
+  </main>
+</body>
+</html>

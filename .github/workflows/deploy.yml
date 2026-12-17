@@ -1,0 +1,89 @@
+name: Update data & deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # 每天北京时间 06:00、12:00、18:00、24:00 各刷新一次
+    # 对应 UTC 22:00、04:00、10:00、16:00（即 0 4,10,16,22 * * *）
+    - cron: "0 4,10,16,22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Refresh GitHub data
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: node scripts/update-projects.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit refreshed data
+        id: commit
+        if: github.event_name != 'push'
+        run: |
+          if git diff --quiet -- data/updates.js; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/updates.js
+          git commit -m "chore(data): refresh GitHub project updates"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # 可选：在 Cloudflare Pages 项目里创建 Deploy Hook，并把地址存为仓库 Secret
+      # CLOUDFLARE_DEPLOY_HOOK。定时刷新产生新提交时，会顺便触发 Cloudflare 重新构建。
+      - name: Trigger Cloudflare Pages deploy hook (optional)
+        if: github.event_name != 'push' && steps.commit.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          CLOUDFLARE_DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$CLOUDFLARE_DEPLOY_HOOK" ]; then
+            curl -fsS -X POST "$CLOUDFLARE_DEPLOY_HOOK" > /dev/null
+            echo "Cloudflare Pages deploy hook triggered."
+          else
+            echo "CLOUDFLARE_DEPLOY_HOOK is not configured; skipped."
+          fi
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+          include-hidden-files: true
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
