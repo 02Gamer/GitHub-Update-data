@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-18T18:25:19+08:00",
+    "updatedAt": "2026-12-19T04:25:11+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2707,
+      "stars": 2708,
       "releases": [
         {
           "kind": "release",
@@ -189,7 +189,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9i",
       "description": "GodMode9i Explorer - A full access file browser for the Nintendo DS and DSi consoles :godmode:",
       "language": "C",
-      "stars": 670,
+      "stars": 671,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,56 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 273,
+      "stars": 274,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.254",
+          "tag": "v0.1.254",
+          "publishedAt": "2026-12-18T19:26:58Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.254",
+          "title": "",
+          "summary": "This version converts the game data again on start (data 183, a few seconds: only the texts).",
+          "highlights": [
+            "#548 The Adventurer's Guild stays shut until the 10 slimes are slain (an old save fix opened it too early…",
+            "#562 The Mini-Obelisks work: A on one takes you to the other.",
+            "#563 The journal scraps you've read are in the Collections menu (secret notes tab) to read again."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.253",
+          "tag": "v0.1.253",
+          "publishedAt": "2026-12-18T17:26:36Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.253",
+          "title": "",
+          "summary": "No conversion needed: same game data as 0.1.252.",
+          "highlights": [
+            "#560 Gus's bar at the island resort: A on the counter opens his shop.",
+            "#560 El bar de Gus en el centro turístico de la isla: A en el mostrador abre su tienda.",
+            "#560 O bar do Gus no resort da ilha: A no balcão abre a loja dele."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.252",
+          "tag": "v0.1.252",
+          "publishedAt": "2026-12-18T15:12:31Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.252",
+          "title": "",
+          "summary": "No conversion needed: same game data as 0.1.251.",
+          "highlights": [
+            "#545 The magnifying glass scene: only one Krobus, the one that runs away.",
+            "#557 The Wizard offers the Island Obelisk once you've been to Ginger Island.",
+            "#558 Passing out on the island wakes you in the island farmhouse once it's repaired."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.251",
@@ -669,54 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.249",
-          "tag": "v0.1.249",
-          "publishedAt": "2026-12-16T20:43:11Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.249",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.246.",
-          "highlights": [
-            "#538 The in-game updater picks up a download where a dropped connection left it (up to 20 tries on its own)…",
-            "#535 Trees' shadows show over the water's edges and cliffs, as in the original.",
-            "#538 El actualizador sigue la descarga donde la dejó un corte de conexión (hasta 20 intentos solo) en vez de…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.248",
-          "tag": "v0.1.248",
-          "publishedAt": "2026-12-16T20:08:57Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.248",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.246.",
-          "highlights": [
-            "#537 Golden walnuts: the palm tree north of the island can be hit with the slingshot (the shot no longer…",
-            "#537 Nueces doradas: a la palmera del norte de la isla se le puede pegar con la gomera (el disparo ya no se…",
-            "#537 Nozes douradas: a palmeira do norte da ilha pode ser atingida com o estilingue (o tiro não para mais na…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.247",
-          "tag": "v0.1.247",
-          "publishedAt": "2026-12-16T19:17:32Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.247",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.246.",
-          "highlights": [
-            "#534 No more crash after blowing up lots of stones at once (several mega bombs in the quarry).",
-            "#532 The shipping summary shows totals of a million and more, with seven digits as in the original.",
-            "When an exit says \"That place isn't available yet.\", the reason is written to /3ds/sdv3ds/warpfail.log…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4019,
+      "stars": 4020,
       "releases": [
         {
           "kind": "commit",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9784,
+      "stars": 9786,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5520,
+      "stars": 5521,
       "releases": [
         {
           "kind": "release",
@@ -1342,7 +1342,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8852,
+      "stars": 8855,
       "releases": [
         {
           "kind": "release",
@@ -1430,7 +1430,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 6992,
+      "stars": 6993,
       "releases": [
         {
           "kind": "release",
@@ -1596,7 +1596,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5328,
+      "stars": 5331,
       "releases": [
         {
           "kind": "release",
