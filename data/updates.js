@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-18T09:18:08+08:00",
+    "updatedAt": "2026-12-18T18:25:19+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -189,7 +189,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9i",
       "description": "GodMode9i Explorer - A full access file browser for the Nintendo DS and DSi consoles :godmode:",
       "language": "C",
-      "stars": 669,
+      "stars": 670,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 274,
+      "stars": 273,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.251",
+          "tag": "v0.1.251",
+          "publishedAt": "2026-12-18T03:19:49Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.251",
+          "title": "",
+          "summary": "New game data (182): the game converts again when you open it, but only the interface part. It takes about a minute and the sounds aren't redone. Keep the Content folder on the…",
+          "highlights": [
+            "#542 Co-op: each farmer is drawn carrying their own selected item.",
+            "#543 The forge's red cursor no longer stays on screen over the next menus.",
+            "#544 Wild ginger uses the game's own leafy sprite, with its four frames."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.250",
@@ -701,22 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.246",
-          "tag": "v0.1.246",
-          "publishedAt": "2026-12-16T15:06:38Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.246",
-          "title": "",
-          "summary": "New game data (181): the game converts again when you open it, but only the parts that changed. This time it takes about a minute and the sounds aren't redone. Keep the Content…",
-          "highlights": [
-            "#528 Updates that change the game data now convert only the parts that changed, not everything again.",
-            "#508 The cloudy sky over the sea shows behind the north of Ginger Island, by day and by night.",
-            "#523 Sweat drops jump off the energy bar when you're low on energy."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4016,
+      "stars": 4019,
       "releases": [
         {
           "kind": "commit",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9780,
+      "stars": 9784,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5519,
+      "stars": 5520,
       "releases": [
         {
           "kind": "release",
@@ -1342,7 +1342,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8847,
+      "stars": 8852,
       "releases": [
         {
           "kind": "release",
@@ -1596,7 +1596,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5327,
+      "stars": 5328,
       "releases": [
         {
           "kind": "release",
@@ -1928,7 +1928,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18592,
+      "stars": 18595,
       "releases": [
         {
           "kind": "release",
