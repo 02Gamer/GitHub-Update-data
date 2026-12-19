@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-19T23:25:24+08:00",
+    "updatedAt": "2026-12-20T03:38:04+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2710,
+      "stars": 2711,
       "releases": [
         {
           "kind": "release",
@@ -640,6 +640,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.1.259",
+          "tag": "v0.1.259",
+          "publishedAt": "2026-12-19T16:21:54Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.259",
+          "title": "",
+          "summary": "No conversion needed: same game data as 0.1.258.",
+          "highlights": [
+            "#568 The Junimo Chest opens, and all of them share the same 9 slots (picking one up keeps what's inside).",
+            "#568 \"Danger In The Deep\": Qi's harder mines last until the end of the day, so floor 120 gives the…",
+            "#554 Talk to villagers while riding the horse."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.1.258",
           "tag": "v0.1.258",
           "publishedAt": "2026-12-19T03:56:47Z",
@@ -698,22 +714,6 @@ window.REPO_PULSE_UPDATES = {
             "#564 More cheats (Options > Cheats): tomorrow's weather; an item spawner by group; one-hit break, one-hit…",
             "#564 Más trucos (Opciones > Trucos): el clima de mañana; aparecer objetos por grupo; romper y matar de un…",
             "#564 Mais trapaças (Opções > Trapaças): o clima de amanhã; criar itens por grupo; quebrar e matar com um…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.254",
-          "tag": "v0.1.254",
-          "publishedAt": "2026-12-18T19:26:58Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.254",
-          "title": "",
-          "summary": "This version converts the game data again on start (data 183, a few seconds: only the texts).",
-          "highlights": [
-            "#548 The Adventurer's Guild stays shut until the 10 slimes are slain (an old save fix opened it too early…",
-            "#562 The Mini-Obelisks work: A on one takes you to the other.",
-            "#563 The journal scraps you've read are in the Collections menu (secret notes tab) to read again."
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
@@ -1342,7 +1342,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8855,
+      "stars": 8860,
       "releases": [
         {
           "kind": "release",
@@ -1596,7 +1596,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5330,
+      "stars": 5331,
       "releases": [
         {
           "kind": "release",
