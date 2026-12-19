@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-19T04:25:11+08:00",
+    "updatedAt": "2026-12-19T09:04:38+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2708,
+      "stars": 2709,
       "releases": [
         {
           "kind": "release",
@@ -640,6 +640,38 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.1.256",
+          "tag": "v0.1.256",
+          "publishedAt": "2026-12-18T22:44:47Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.256",
+          "title": "",
+          "summary": "No conversion needed: same game data as 0.1.255.",
+          "highlights": [
+            "#565 The Quarry Mine's reaper statue: his hands are empty once you take the Golden Scythe (also on later…",
+            "#565 La estatua del Segador de la cantera: queda con las manos vacías al tomar la Guadaña dorada (también en…",
+            "#565 A estátua do ceifador da mina da pedreira: fica de mãos vazias ao pegar a Foice Dourada (também nas…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.255",
+          "tag": "v0.1.255",
+          "publishedAt": "2026-12-18T20:55:56Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.255",
+          "title": "",
+          "summary": "No conversion needed: same game data as 0.1.254.",
+          "highlights": [
+            "#564 More cheats (Options > Cheats): tomorrow's weather; an item spawner by group; one-hit break, one-hit…",
+            "#564 Más trucos (Opciones > Trucos): el clima de mañana; aparecer objetos por grupo; romper y matar de un…",
+            "#564 Mais trapaças (Opções > Trapaças): o clima de amanhã; criar itens por grupo; quebrar e matar com um…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.1.254",
           "tag": "v0.1.254",
           "publishedAt": "2026-12-18T19:26:58Z",
@@ -682,38 +714,6 @@ window.REPO_PULSE_UPDATES = {
             "#545 The magnifying glass scene: only one Krobus, the one that runs away.",
             "#557 The Wizard offers the Island Obelisk once you've been to Ginger Island.",
             "#558 Passing out on the island wakes you in the island farmhouse once it's repaired."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.251",
-          "tag": "v0.1.251",
-          "publishedAt": "2026-12-18T03:19:49Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.251",
-          "title": "",
-          "summary": "New game data (182): the game converts again when you open it, but only the interface part. It takes about a minute and the sounds aren't redone. Keep the Content folder on the…",
-          "highlights": [
-            "#542 Co-op: each farmer is drawn carrying their own selected item.",
-            "#543 The forge's red cursor no longer stays on screen over the next menus.",
-            "#544 Wild ginger uses the game's own leafy sprite, with its four frames."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.250",
-          "tag": "v0.1.250",
-          "publishedAt": "2026-12-16T23:57:18Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.250",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.246.",
-          "highlights": [
-            "#539 The farm cave's mushroom boxes give a mushroom every other day, as in the original (it grows overnight…",
-            "#540 The Special Orders board: after taking an order you can't take another one there until it refreshes…",
-            "#541 Working machines (the deluxe worm bin and others) no longer show thin lines at their edges while they…"
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
@@ -1596,7 +1596,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5331,
+      "stars": 5330,
       "releases": [
         {
           "kind": "release",
