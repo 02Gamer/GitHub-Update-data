@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-19T17:55:40+08:00",
+    "updatedAt": "2026-12-19T23:25:24+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -504,6 +504,30 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "commit",
+          "version": "af8c88a",
+          "tag": "af8c88ac6095ac3861c84b774d5dd3c2aad8e39d",
+          "publishedAt": "2026-12-19T13:00:07Z",
+          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/af8c88ac6095ac3861c84b774d5dd3c2aad8e39d",
+          "title": "Fix map marker anchoring",
+          "summary": "",
+          "highlights": [],
+          "author": "zaksabeast",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "a8d6fda",
+          "tag": "a8d6fda11fea5b900c07553faa927f5289ab0e9c",
+          "publishedAt": "2026-12-19T13:26:11Z",
+          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/a8d6fda11fea5b900c07553faa927f5289ab0e9c",
+          "title": "Add standalone map for Hgss (Gen 4) (#510)",
+          "summary": "",
+          "highlights": [],
+          "author": "fiaskotto",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
           "version": "31e85d7",
           "tag": "31e85d770d3c7ee1f53ee5732ccfc87f1282ca2e",
           "publishedAt": "2026-12-17T12:21:48Z",
@@ -536,30 +560,6 @@ window.REPO_PULSE_UPDATES = {
           "summary": "",
           "highlights": [],
           "author": "zaksabeast",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "2e89e00",
-          "tag": "2e89e00223d692bf2788d98bda53082c420d80a2",
-          "publishedAt": "2026-12-15T01:22:26Z",
-          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/2e89e00223d692bf2788d98bda53082c420d80a2",
-          "title": "Technical guide: How Audio Affects Wild Methods in Emerald (#504)",
-          "summary": "",
-          "highlights": [],
-          "author": "RainingChain",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "f02fbfb",
-          "tag": "f02fbfbaafa7dc91f883f6e791c979710ad74882",
-          "publishedAt": "2026-12-15T01:21:46Z",
-          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/f02fbfbaafa7dc91f883f6e791c979710ad74882",
-          "title": "Hgss save file prep (#505)",
-          "summary": "",
-          "highlights": [],
-          "author": "aljegan",
           "prerelease": false
         }
       ]
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4022,
+      "stars": 4025,
       "releases": [
         {
           "kind": "commit",
@@ -1928,7 +1928,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18596,
+      "stars": 18597,
       "releases": [
         {
           "kind": "release",
