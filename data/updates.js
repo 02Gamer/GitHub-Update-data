@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-20T08:36:34+08:00",
+    "updatedAt": "2026-12-20T17:58:56+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4201,
+      "stars": 4202,
       "releases": [
         {
           "kind": "release",
@@ -640,6 +640,38 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.1.263",
+          "tag": "v0.1.263",
+          "publishedAt": "2026-12-20T02:47:13Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.263",
+          "title": "",
+          "summary": "No conversion needed: same game data as 0.1.262.",
+          "highlights": [
+            "#573 After a Community Center room is restored, its Junimo runs to the hut and brings the star to the…",
+            "#573 The Junimos by the notes have their rooms' right colors.",
+            "#573 Al restaurarse una sala del Centro Comunitario, su Junimo corre a la choza y trae la estrella a la…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.262",
+          "tag": "v0.1.262",
+          "publishedAt": "2026-12-20T01:12:35Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.262",
+          "title": "",
+          "summary": "No conversion needed: same game data as 0.1.261.",
+          "highlights": [
+            "#573 When a Community Center room is restored, the Junimos come in the game's random colors and the farmer…",
+            "#574 When a scene starts while riding, the farmer gets off the horse, which stays where it was.",
+            "#573 Al restaurarse una sala del Centro Comunitario, los Junimos salen con los colores al azar del juego y…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.1.261",
           "tag": "v0.1.261",
           "publishedAt": "2026-12-19T22:42:19Z",
@@ -685,38 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.258",
-          "tag": "v0.1.258",
-          "publishedAt": "2026-12-19T03:56:47Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.258",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.257.",
-          "highlights": [
-            "#566 A new farmer wears the shirt and pants picked in the character creator as clothes (in the shirt and…",
-            "#566 Un granjero nuevo lleva puestas la camisa y los pantalones elegidos al crear el personaje (en las…",
-            "#566 Um fazendeiro novo veste a camisa e as calças escolhidas na criação do personagem (nos espaços de…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.257",
-          "tag": "v0.1.257",
-          "publishedAt": "2026-12-19T01:11:39Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.257",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.256.",
-          "highlights": [
-            "#559 The walnut bush past Qi's Walnut Room: A now reaches a bush on the diagonal, as in the original (stand…",
-            "#559 El arbusto de nuez pasando la sala de Qi: A ahora alcanza un arbusto en diagonal, como en el original…",
-            "#559 O arbusto de noz depois da sala do Qi: A agora alcança um arbusto na diagonal, como no original (no fim…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4027,
+      "stars": 4033,
       "releases": [
         {
           "kind": "commit",
@@ -860,7 +860,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 316,
+      "stars": 319,
       "releases": [
         {
           "kind": "release",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9789,
+      "stars": 9793,
       "releases": [
         {
           "kind": "commit",
@@ -1342,7 +1342,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8860,
+      "stars": 8862,
       "releases": [
         {
           "kind": "release",
@@ -1430,7 +1430,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 6993,
+      "stars": 6995,
       "releases": [
         {
           "kind": "release",
@@ -1596,7 +1596,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5332,
+      "stars": 5333,
       "releases": [
         {
           "kind": "release",
@@ -1752,7 +1752,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "pokeldn 简体中文本地化分支，提供中文桌面界面与文档。通过 ESP32 与真实 Nintendo Switch 上的宝可梦游戏进行本地无线通信（LDN/Pia），支持《火红／叶绿》《Let's Go! 皮卡丘／伊布》《剑／盾》《晶灿钻石／明亮珍珠》《传说 阿尔宙斯》《朱／紫》和《传说 Z-A》的宝可梦交换，以及《火红／叶绿》和《剑／盾》的神秘礼物分发。",
       "language": "Python",
-      "stars": 9,
+      "stars": 10,
       "releases": [
         {
           "kind": "release",
@@ -1928,7 +1928,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18597,
+      "stars": 18600,
       "releases": [
         {
           "kind": "release",
