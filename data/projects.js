@@ -34,6 +34,7 @@ window.REPO_PULSE_PROJECTS = {
 
     { "repo": "PokeAPI/pokeapi", "tags": ["Pokemon", "API", "数据"] },
     { "repo": "Real96/PokeLua", "tags": ["Pokemon", "RNG"] },
+    { "repo": "HaKu76/PokeRNGPilot", "tags": ["Pokemon", "RNG"] },
     { "repo": "RapidAI/RapidOCR", "tags": ["OCR", "工具"] },
     { "repo": "LumaTeam/Luma3DS", "tags": ["3DS", "固件"] },
     { "repo": "DasAmpharos/EonTimer", "tags": ["Pokemon", "RNG"] },
