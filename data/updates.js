@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-20T17:58:56+08:00",
+    "updatedAt": "2026-12-20T23:38:56+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4202,
+      "stars": 4203,
       "releases": [
         {
           "kind": "release",
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2711,
+      "stars": 2712,
       "releases": [
         {
           "kind": "release",
@@ -504,6 +504,18 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "commit",
+          "version": "93a00ae",
+          "tag": "93a00ae0422951335836c8c860b07e4067a1c0c1",
+          "publishedAt": "2026-12-20T13:14:41Z",
+          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/93a00ae0422951335836c8c860b07e4067a1c0c1",
+          "title": "Emerald held egg: account for live battery in PokeNav calls (#507)",
+          "summary": "",
+          "highlights": [],
+          "author": "ShinySylveon04",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
           "version": "af8c88a",
           "tag": "af8c88ac6095ac3861c84b774d5dd3c2aad8e39d",
           "publishedAt": "2026-12-19T13:00:07Z",
@@ -548,18 +560,6 @@ window.REPO_PULSE_UPDATES = {
           "summary": "",
           "highlights": [],
           "author": "aljegan",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "772e1ac",
-          "tag": "772e1ac3435e74935afd2c6e32095a78526be072",
-          "publishedAt": "2026-12-15T01:45:25Z",
-          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/772e1ac3435e74935afd2c6e32095a78526be072",
-          "title": "Bump Emerald audio technical guide added on date",
-          "summary": "",
-          "highlights": [],
-          "author": "zaksabeast",
           "prerelease": false
         }
       ]
@@ -860,7 +860,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 319,
+      "stars": 320,
       "releases": [
         {
           "kind": "release",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9793,
+      "stars": 9796,
       "releases": [
         {
           "kind": "commit",
@@ -1342,7 +1342,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8862,
+      "stars": 8865,
       "releases": [
         {
           "kind": "release",
@@ -1430,7 +1430,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 6995,
+      "stars": 6998,
       "releases": [
         {
           "kind": "release",
