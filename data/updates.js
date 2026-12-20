@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-20T03:38:04+08:00",
+    "updatedAt": "2026-12-20T08:36:34+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -636,8 +636,40 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 274,
+      "stars": 275,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.261",
+          "tag": "v0.1.261",
+          "publishedAt": "2026-12-19T22:42:19Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.261",
+          "title": "",
+          "summary": "No conversion needed: same game data as 0.1.260.",
+          "highlights": [
+            "#572 Holding the button after a use charges an upgraded watering can or hoe again, instead of swinging it…",
+            "#572 Mantener el botón después de usarla vuelve a cargar la regadera o la azada mejorada, en vez de un solo…",
+            "#572 Segurar o botão depois de usar carrega de novo o regador ou a enxada melhorados, em vez de um só golpe…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.260",
+          "tag": "v0.1.260",
+          "publishedAt": "2026-12-19T21:22:16Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.260",
+          "title": "",
+          "summary": "No conversion needed: same game data as 0.1.259.",
+          "highlights": [
+            "#569 Smoked fish (and jellies, wines...) fade with the other items a bundle can't take.",
+            "#570 An enchanted tool shows its enchantment under the description.",
+            "#571 The fireplace flames are drawn behind the farmer standing in front of them (Adventurer's Guild and the…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.259",
@@ -685,38 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.256",
-          "tag": "v0.1.256",
-          "publishedAt": "2026-12-18T22:44:47Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.256",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.255.",
-          "highlights": [
-            "#565 The Quarry Mine's reaper statue: his hands are empty once you take the Golden Scythe (also on later…",
-            "#565 La estatua del Segador de la cantera: queda con las manos vacías al tomar la Guadaña dorada (también en…",
-            "#565 A estátua do ceifador da mina da pedreira: fica de mãos vazias ao pegar a Foice Dourada (também nas…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.255",
-          "tag": "v0.1.255",
-          "publishedAt": "2026-12-18T20:55:56Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.255",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.254.",
-          "highlights": [
-            "#564 More cheats (Options > Cheats): tomorrow's weather; an item spawner by group; one-hit break, one-hit…",
-            "#564 Más trucos (Opciones > Trucos): el clima de mañana; aparecer objetos por grupo; romper y matar de un…",
-            "#564 Mais trapaças (Opções > Trapaças): o clima de amanhã; criar itens por grupo; quebrar e matar com um…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4025,
+      "stars": 4027,
       "releases": [
         {
           "kind": "commit",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9788,
+      "stars": 9789,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5521,
+      "stars": 5523,
       "releases": [
         {
           "kind": "release",
@@ -1596,7 +1596,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5331,
+      "stars": 5332,
       "releases": [
         {
           "kind": "release",
