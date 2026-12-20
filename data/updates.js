@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-20T23:38:56+08:00",
+    "updatedAt": "2026-12-21T03:52:22+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -189,7 +189,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9i",
       "description": "GodMode9i Explorer - A full access file browser for the Nintendo DS and DSi consoles :godmode:",
       "language": "C",
-      "stars": 671,
+      "stars": 672,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 275,
+      "stars": 274,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.264",
+          "tag": "v0.1.264",
+          "publishedAt": "2026-12-20T18:55:54Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.264",
+          "title": "",
+          "summary": "This version converts part of the game data again on start (data 184: the menus' pieces and the textures, for the bus ride).",
+          "highlights": [
+            "#577 #581 The ConcernedApe logo screen when the game starts, with the original's startup messages by how…",
+            "#580 The farmer jumps in scenes again (the first Junimo in the Community Center, and more). The scene's…",
+            "#580 The Wizard's tower: the green smoke from the cauldron, the flames under it and in the fireplace, and…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.263",
@@ -698,22 +714,6 @@ window.REPO_PULSE_UPDATES = {
             "#569 Smoked fish (and jellies, wines...) fade with the other items a bundle can't take.",
             "#570 An enchanted tool shows its enchantment under the description.",
             "#571 The fireplace flames are drawn behind the farmer standing in front of them (Adventurer's Guild and the…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.259",
-          "tag": "v0.1.259",
-          "publishedAt": "2026-12-19T16:21:54Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.259",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.258.",
-          "highlights": [
-            "#568 The Junimo Chest opens, and all of them share the same 9 slots (picking one up keeps what's inside).",
-            "#568 \"Danger In The Deep\": Qi's harder mines last until the end of the day, so floor 120 gives the…",
-            "#554 Talk to villagers while riding the horse."
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9796,
+      "stars": 9798,
       "releases": [
         {
           "kind": "commit",
@@ -1338,11 +1338,79 @@ window.REPO_PULSE_UPDATES = {
         }
       ]
     },
+    "HaKu76/PokeRNGPilot": {
+      "name": "PokeRNGPilot",
+      "description": "",
+      "language": "C#",
+      "stars": 1,
+      "releases": [
+        {
+          "kind": "commit",
+          "version": "2c30da9",
+          "tag": "2c30da9b293bdec9a22ed00839da5db4d34c1cf4",
+          "publishedAt": "2026-12-20T14:58:49Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/2c30da9b293bdec9a22ed00839da5db4d34c1cf4",
+          "title": "feat: 五代定点按日期检索，缓存启动种子与御三家个体值并支持取消",
+          "summary": "",
+          "highlights": [],
+          "author": "HaKu76",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "7d6ace2",
+          "tag": "7d6ace290a6adc3900c2ab4ae5d1da90ad16298e",
+          "publishedAt": "2026-12-20T14:42:22Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/7d6ace290a6adc3900c2ab4ae5d1da90ad16298e",
+          "title": "feat: 五代定点支持跨日检索和五项高个体值筛选，整理 MAC 设置与异色术语",
+          "summary": "",
+          "highlights": [],
+          "author": "HaKu76",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "4eb500c",
+          "tag": "4eb500cc9f64dc6fad8d57705e6a39defe2e292d",
+          "publishedAt": "2026-12-20T14:25:41Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/4eb500cc9f64dc6fad8d57705e6a39defe2e292d",
+          "title": "feat: 读取五代启动参数并支持自定义 melonDS 固件 MAC",
+          "summary": "",
+          "highlights": [],
+          "author": "HaKu76",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "c03cbc7",
+          "tag": "c03cbc785a592d95967bb827b6727776caf3997f",
+          "publishedAt": "2026-12-20T14:11:54Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/c03cbc785a592d95967bb827b6727776caf3997f",
+          "title": "feat: 四五代定点启动前检索、按时间启动 melonDS 并联动工具窗口",
+          "summary": "",
+          "highlights": [],
+          "author": "HaKu76",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "be80042",
+          "tag": "be80042734a194d996abe908d5ec0f0765bb5bc5",
+          "publishedAt": "2026-12-20T12:44:41Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/be80042734a194d996abe908d5ec0f0765bb5bc5",
+          "title": "feat: 收录日版红宝石表里 ID 等待画面和实测偏移值",
+          "summary": "",
+          "highlights": [],
+          "author": "HaKu76",
+          "prerelease": false
+        }
+      ]
+    },
     "RapidAI/RapidOCR": {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8865,
+      "stars": 8867,
       "releases": [
         {
           "kind": "release",
@@ -1596,7 +1664,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5333,
+      "stars": 5335,
       "releases": [
         {
           "kind": "release",
@@ -1928,7 +1996,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18600,
+      "stars": 18601,
       "releases": [
         {
           "kind": "release",
