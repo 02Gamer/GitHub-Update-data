@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-21T19:37:59+08:00",
+    "updatedAt": "2026-12-22T06:54:13+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -189,7 +189,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9i",
       "description": "GodMode9i Explorer - A full access file browser for the Nintendo DS and DSi consoles :godmode:",
       "language": "C",
-      "stars": 672,
+      "stars": 673,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,56 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 275,
+      "stars": 276,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.272",
+          "tag": "v0.1.272",
+          "publishedAt": "2026-12-21T19:49:20Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.272",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#593 Professor Snail's desk opens the donation menu: the skeletons' picture shows what's donated, and each…",
+            "#600 The Hopper works: it opens as a chest and loads the machine under it, when you close it and when you…",
+            "#601 The Trash Bear answers when you stand beside it."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.271",
+          "tag": "v0.1.271",
+          "publishedAt": "2026-12-21T15:37:39Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.271",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#598 Professor Snail's last scene at the field office, with all fossils and both plant surveys done: he…",
+            "#598 The Treasure Totem can be used: it puts artifact spots around you.",
+            "#592 Items on the ground no longer slow down the Old 3DS while you pick them up."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.270",
+          "tag": "v0.1.270",
+          "publishedAt": "2026-12-21T13:02:46Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.270",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#595 Saves load again. 0.1.269 sent existing farms to the new farm screen; nothing was lost, and saves made…",
+            "#595 Las partidas vuelven a cargar. La 0.1.269 mandaba las granjas existentes a la pantalla de granja nueva…",
+            "#595 Os jogos salvos voltam a carregar. A 0.1.269 levava as fazendas existentes para a tela de fazenda nova…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.269",
@@ -669,54 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.267",
-          "tag": "v0.1.267",
-          "publishedAt": "2026-12-20T23:43:47Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.267",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#587 Tiger Slime Eggs go into the Slime Hutch's incubator, and a tiger slime hatches.",
-            "#587 The volcano's barrels no longer drop Qi Gems or Tiger Slime Eggs; their rare drops are the Island and…",
-            "#587 Los huevos de slime tigre entran en la incubadora del criadero de slimes y nace un slime tigre."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.266",
-          "tag": "v0.1.266",
-          "publishedAt": "2026-12-20T21:59:35Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.266",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#588 You can have up to 128 chests (the limit was 32, and placing one more said \"There are too many chests…",
-            "#588 Se pueden tener hasta 128 cofres (el límite era 32, y al colocar uno más decía \"Ya hay demasiados…",
-            "#588 Agora dá para ter até 128 baús (o limite era 32, e ao colocar mais um aparecia \"Já há baús demais\")."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.265",
-          "tag": "v0.1.265",
-          "publishedAt": "2026-12-20T21:03:41Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.265",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#587 The wells at the volcano's entrance and on floor 5 have water again and fill the watering can.",
-            "#587 The volcano's chests (and the Caldera's) are drawn with their lid.",
-            "#587 Time no longer passes while you place, move or paint a building."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4040,
+      "stars": 4041,
       "releases": [
         {
           "kind": "commit",
@@ -860,8 +860,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 321,
+      "stars": 324,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.72.0",
+          "tag": "v0.72.0",
+          "publishedAt": "2026-12-21T13:12:02Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.72.0",
+          "title": "pokeldn v0.72.0",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Bad Apple!! in FireRed and LeafGreen: a new Mystery Gift preset streams the full 3m39s Bad Apple!!",
+            "Talking to Mom opens a Pallet Town Cutout overlay where Mom's house stays live underneath the moving",
+            "tools/frlg/badapple.py and --bad-apple [PAYLOAD] also support building and streaming custom higher-res"
+          ],
+          "author": "github-actions[bot]",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.71.1",
@@ -922,22 +938,6 @@ window.REPO_PULSE_UPDATES = {
             "Sword/Shield trades: the board's screen shows the offered Pokemon as soon as the session starts,",
             "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder.",
             "macOS: the app is unsigned, so the first launch is blocked. Open it once and close the warning,"
-          ],
-          "author": "github-actions[bot]",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.70.2",
-          "tag": "v0.70.2",
-          "publishedAt": "2026-12-13T16:58:53Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.70.2",
-          "title": "pokeldn v0.70.2",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Trade queues: removed the 6-Pokemon session limit across all games (trades, simulated Mystery Gifts,",
-            "UI fixes: fixed the missing icon on New token in Settings and fixed crushed dropdown chevrons",
-            "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder."
           ],
           "author": "github-actions[bot]",
           "prerelease": false
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9806,
+      "stars": 9811,
       "releases": [
         {
           "kind": "commit",
@@ -1346,11 +1346,11 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "commit",
-          "version": "c85a891",
-          "tag": "c85a891d36ac0f43fc1e6a956c42c1e592f6b74f",
-          "publishedAt": "2026-12-21T10:48:32Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/c85a891d36ac0f43fc1e6a956c42c1e592f6b74f",
-          "title": "feat: 支持战斗面板 Lua 扩展调用依赖方法并隔离错误",
+          "version": "f2d330f",
+          "tag": "f2d330fc11342c74f51612268ccbd498672a0aaf",
+          "publishedAt": "2026-12-21T11:56:27Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/f2d330fc11342c74f51612268ccbd498672a0aaf",
+          "title": "feat: GBA 与四代封面共用全幅透明碎箔，静止时保留原图",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1358,11 +1358,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "ca9265f",
-          "tag": "ca9265ffbfd764c33d6e8cf63c8bc654f79fa4a2",
-          "publishedAt": "2026-12-21T10:43:54Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/ca9265ffbfd764c33d6e8cf63c8bc654f79fa4a2",
-          "title": "feat: 接入白金与心金魂银战斗面板游戏统计",
+          "version": "0ee535a",
+          "tag": "0ee535a30d12b4a4d76b6dbaa50fa39da4ebf35d",
+          "publishedAt": "2026-12-21T11:51:02Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/0ee535a30d12b4a4d76b6dbaa50fa39da4ebf35d",
+          "title": "feat: 绿宝石封面增加分区碎箔反光，移除悬停缩放和倾斜",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1370,11 +1370,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "b0104fa",
-          "tag": "b0104fabf74648143bf15cdb192c81f33cfcd639",
-          "publishedAt": "2026-12-21T10:38:38Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/b0104fabf74648143bf15cdb192c81f33cfcd639",
-          "title": "fix: 修正圆形竞技场取名阶段的表里 ID 判断并自动试按校准",
+          "version": "8c5c7ff",
+          "tag": "8c5c7ff5400d1c2d4a21235a608be6f853d2e9dd",
+          "publishedAt": "2026-12-21T11:43:09Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/8c5c7ff5400d1c2d4a21235a608be6f853d2e9dd",
+          "title": "feat: 同步 GBA 单双打临时属性并核对换人 PID",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1382,11 +1382,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "b140f0f",
-          "tag": "b140f0f1bec35b6b138690caa2a658a1531e0de4",
-          "publishedAt": "2026-12-21T10:38:38Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/b140f0f1bec35b6b138690caa2a658a1531e0de4",
-          "title": "fix: 让吸附的队伍和计算窗口随模拟器收起恢复",
+          "version": "2283199",
+          "tag": "22831996289fd3cb824324af7f8d8012971839fe",
+          "publishedAt": "2026-12-21T11:37:48Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/22831996289fd3cb824324af7f8d8012971839fe",
+          "title": "fix: 读取五代战斗临时属性与异常状态，补齐多人对战对手",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1394,11 +1394,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "b8610dd",
-          "tag": "b8610dd696826384c09d93cedaf286419c5c7259",
-          "publishedAt": "2026-12-21T10:22:40Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/b8610dd696826384c09d93cedaf286419c5c7259",
-          "title": "feat: 海豚自动驾驶原生菜单与游戏窗口比例适配",
+          "version": "86f1b2a",
+          "tag": "86f1b2a1b51640d85fdca52123c5918068538ea0",
+          "publishedAt": "2026-12-21T11:22:09Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/86f1b2a1b51640d85fdca52123c5918068538ea0",
+          "title": "feat: 核对四代出战成员并同步战斗属性、体重与招式状态",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1498,7 +1498,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 6999,
+      "stars": 7001,
       "releases": [
         {
           "kind": "release",
@@ -1664,7 +1664,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5336,
+      "stars": 5337,
       "releases": [
         {
           "kind": "release",
@@ -1824,6 +1824,18 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "plugin-zh-hans-v3.17.0",
+          "tag": "plugin-zh-hans-v3.17.0",
+          "publishedAt": "2026-12-21T21:10:06Z",
+          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.17.0",
+          "title": "Simplified Chinese language plugin 3.17.0 (pokeldn 0.72.0)",
+          "summary": "Simplified Chinese language plugin 3.17.0 for pokeldn v0.72.0 (upstream 9b8e3d59977745297ce91e499017f3d2eab4765a).",
+          "highlights": [],
+          "author": "easyworld",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "plugin-zh-hans-v3.16.1",
           "tag": "plugin-zh-hans-v3.16.1",
           "publishedAt": "2026-12-17T04:29:00Z",
@@ -1866,18 +1878,6 @@ window.REPO_PULSE_UPDATES = {
           "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.15.1",
           "title": "Simplified Chinese language plugin 3.15.1 (pokeldn 0.70.3)",
           "summary": "Simplified Chinese language plugin 3.15.1 for pokeldn v0.70.3 (upstream 40063d1e97d5391254a143a047556ec423af6781).",
-          "highlights": [],
-          "author": "easyworld",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "plugin-zh-hans-v3.15.0",
-          "tag": "plugin-zh-hans-v3.15.0",
-          "publishedAt": "2026-12-13T14:11:55Z",
-          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.15.0",
-          "title": "Simplified Chinese language plugin 3.15.0 (pokeldn 0.70.1 source tag)",
-          "summary": "Simplified Chinese language plugin 3.15.0 for the pokeldn v0.70.1 source tag (upstream 27fd8b71).",
           "highlights": [],
           "author": "easyworld",
           "prerelease": false
@@ -1996,7 +1996,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18604,
+      "stars": 18606,
       "releases": [
         {
           "kind": "release",
