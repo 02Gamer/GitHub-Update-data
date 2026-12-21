@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-21T03:52:22+08:00",
+    "updatedAt": "2026-12-21T09:00:16+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4203,
+      "stars": 4204,
       "releases": [
         {
           "kind": "release",
@@ -640,6 +640,70 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.1.268",
+          "tag": "v0.1.268",
+          "publishedAt": "2026-12-21T00:45:54Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.268",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#591 Wallpaper and flooring stay put in every room: the game had room for only 24 across the whole farm, and…",
+            "#586 If the sounds can't be converted in the background (or the game files were removed before), the game…",
+            "#591 El papel tapiz y el piso quedan en todos los cuartos: el juego tenía lugar para solo 24 en toda la…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.267",
+          "tag": "v0.1.267",
+          "publishedAt": "2026-12-20T23:43:47Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.267",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#587 Tiger Slime Eggs go into the Slime Hutch's incubator, and a tiger slime hatches.",
+            "#587 The volcano's barrels no longer drop Qi Gems or Tiger Slime Eggs; their rare drops are the Island and…",
+            "#587 Los huevos de slime tigre entran en la incubadora del criadero de slimes y nace un slime tigre."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.266",
+          "tag": "v0.1.266",
+          "publishedAt": "2026-12-20T21:59:35Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.266",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#588 You can have up to 128 chests (the limit was 32, and placing one more said \"There are too many chests…",
+            "#588 Se pueden tener hasta 128 cofres (el límite era 32, y al colocar uno más decía \"Ya hay demasiados…",
+            "#588 Agora dá para ter até 128 baús (o limite era 32, e ao colocar mais um aparecia \"Já há baús demais\")."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.265",
+          "tag": "v0.1.265",
+          "publishedAt": "2026-12-20T21:03:41Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.265",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#587 The wells at the volcano's entrance and on floor 5 have water again and fill the watering can.",
+            "#587 The volcano's chests (and the Caldera's) are drawn with their lid.",
+            "#587 Time no longer passes while you place, move or paint a building."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.1.264",
           "tag": "v0.1.264",
           "publishedAt": "2026-12-20T18:55:54Z",
@@ -653,70 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.263",
-          "tag": "v0.1.263",
-          "publishedAt": "2026-12-20T02:47:13Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.263",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.262.",
-          "highlights": [
-            "#573 After a Community Center room is restored, its Junimo runs to the hut and brings the star to the…",
-            "#573 The Junimos by the notes have their rooms' right colors.",
-            "#573 Al restaurarse una sala del Centro Comunitario, su Junimo corre a la choza y trae la estrella a la…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.262",
-          "tag": "v0.1.262",
-          "publishedAt": "2026-12-20T01:12:35Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.262",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.261.",
-          "highlights": [
-            "#573 When a Community Center room is restored, the Junimos come in the game's random colors and the farmer…",
-            "#574 When a scene starts while riding, the farmer gets off the horse, which stays where it was.",
-            "#573 Al restaurarse una sala del Centro Comunitario, los Junimos salen con los colores al azar del juego y…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.261",
-          "tag": "v0.1.261",
-          "publishedAt": "2026-12-19T22:42:19Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.261",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.260.",
-          "highlights": [
-            "#572 Holding the button after a use charges an upgraded watering can or hoe again, instead of swinging it…",
-            "#572 Mantener el botón después de usarla vuelve a cargar la regadera o la azada mejorada, en vez de un solo…",
-            "#572 Segurar o botão depois de usar carrega de novo o regador ou a enxada melhorados, em vez de um só golpe…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.260",
-          "tag": "v0.1.260",
-          "publishedAt": "2026-12-19T21:22:16Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.260",
-          "title": "",
-          "summary": "No conversion needed: same game data as 0.1.259.",
-          "highlights": [
-            "#569 Smoked fish (and jellies, wines...) fade with the other items a bundle can't take.",
-            "#570 An enchanted tool shows its enchantment under the description.",
-            "#571 The fireplace flames are drawn behind the farmer standing in front of them (Adventurer's Guild and the…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4033,
+      "stars": 4035,
       "releases": [
         {
           "kind": "commit",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9798,
+      "stars": 9799,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5523,
+      "stars": 5524,
       "releases": [
         {
           "kind": "release",
@@ -1410,7 +1410,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8867,
+      "stars": 8869,
       "releases": [
         {
           "kind": "release",
@@ -1498,7 +1498,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 6998,
+      "stars": 6999,
       "releases": [
         {
           "kind": "release",
@@ -1664,7 +1664,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5335,
+      "stars": 5336,
       "releases": [
         {
           "kind": "release",
@@ -1996,7 +1996,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18601,
+      "stars": 18602,
       "releases": [
         {
           "kind": "release",
