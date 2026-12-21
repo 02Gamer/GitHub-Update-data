@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-21T09:00:16+08:00",
+    "updatedAt": "2026-12-21T19:37:59+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -636,8 +636,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 274,
+      "stars": 275,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.269",
+          "tag": "v0.1.269",
+          "publishedAt": "2026-12-21T01:49:16Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.269",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#578 Room for 48 buildings on the farm (at 24 the Wizard and Robin said there was no room left).",
+            "#592 Two of the same ring add up, as in the original (two Iridium Bands pull items from further away and hit…",
+            "#580 The Wizard's Junimo has its ring of light again."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.268",
@@ -701,22 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.264",
-          "tag": "v0.1.264",
-          "publishedAt": "2026-12-20T18:55:54Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.264",
-          "title": "",
-          "summary": "This version converts part of the game data again on start (data 184: the menus' pieces and the textures, for the bus ride).",
-          "highlights": [
-            "#577 #581 The ConcernedApe logo screen when the game starts, with the original's startup messages by how…",
-            "#580 The farmer jumps in scenes again (the first Junimo in the Community Center, and more). The scene's…",
-            "#580 The Wizard's tower: the green smoke from the cauldron, the flames under it and in the fireplace, and…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4035,
+      "stars": 4040,
       "releases": [
         {
           "kind": "commit",
@@ -860,7 +860,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 320,
+      "stars": 321,
       "releases": [
         {
           "kind": "release",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9799,
+      "stars": 9806,
       "releases": [
         {
           "kind": "commit",
@@ -1198,8 +1198,8 @@ window.REPO_PULSE_UPDATES = {
           "title": "",
           "summary": "Release Information:",
           "highlights": [
-            "Date: 2026-12-13T13:25:13+09:00",
-            "Commit: 8ad646541e6b13fd4a51734ea7444bfd4da224be"
+            "Date: 2026-12-21T18:06:27+09:00",
+            "Commit: acf7a9d3a061c6865648e8dc6ce970ae664962fc"
           ],
           "author": "github-actions[bot]",
           "prerelease": true
@@ -1346,11 +1346,11 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "commit",
-          "version": "2c30da9",
-          "tag": "2c30da9b293bdec9a22ed00839da5db4d34c1cf4",
-          "publishedAt": "2026-12-20T14:58:49Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/2c30da9b293bdec9a22ed00839da5db4d34c1cf4",
-          "title": "feat: 五代定点按日期检索，缓存启动种子与御三家个体值并支持取消",
+          "version": "c85a891",
+          "tag": "c85a891d36ac0f43fc1e6a956c42c1e592f6b74f",
+          "publishedAt": "2026-12-21T10:48:32Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/c85a891d36ac0f43fc1e6a956c42c1e592f6b74f",
+          "title": "feat: 支持战斗面板 Lua 扩展调用依赖方法并隔离错误",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1358,11 +1358,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "7d6ace2",
-          "tag": "7d6ace290a6adc3900c2ab4ae5d1da90ad16298e",
-          "publishedAt": "2026-12-20T14:42:22Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/7d6ace290a6adc3900c2ab4ae5d1da90ad16298e",
-          "title": "feat: 五代定点支持跨日检索和五项高个体值筛选，整理 MAC 设置与异色术语",
+          "version": "ca9265f",
+          "tag": "ca9265ffbfd764c33d6e8cf63c8bc654f79fa4a2",
+          "publishedAt": "2026-12-21T10:43:54Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/ca9265ffbfd764c33d6e8cf63c8bc654f79fa4a2",
+          "title": "feat: 接入白金与心金魂银战斗面板游戏统计",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1370,11 +1370,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "4eb500c",
-          "tag": "4eb500cc9f64dc6fad8d57705e6a39defe2e292d",
-          "publishedAt": "2026-12-20T14:25:41Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/4eb500cc9f64dc6fad8d57705e6a39defe2e292d",
-          "title": "feat: 读取五代启动参数并支持自定义 melonDS 固件 MAC",
+          "version": "b0104fa",
+          "tag": "b0104fabf74648143bf15cdb192c81f33cfcd639",
+          "publishedAt": "2026-12-21T10:38:38Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/b0104fabf74648143bf15cdb192c81f33cfcd639",
+          "title": "fix: 修正圆形竞技场取名阶段的表里 ID 判断并自动试按校准",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1382,11 +1382,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "c03cbc7",
-          "tag": "c03cbc785a592d95967bb827b6727776caf3997f",
-          "publishedAt": "2026-12-20T14:11:54Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/c03cbc785a592d95967bb827b6727776caf3997f",
-          "title": "feat: 四五代定点启动前检索、按时间启动 melonDS 并联动工具窗口",
+          "version": "b140f0f",
+          "tag": "b140f0f1bec35b6b138690caa2a658a1531e0de4",
+          "publishedAt": "2026-12-21T10:38:38Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/b140f0f1bec35b6b138690caa2a658a1531e0de4",
+          "title": "fix: 让吸附的队伍和计算窗口随模拟器收起恢复",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1394,11 +1394,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "be80042",
-          "tag": "be80042734a194d996abe908d5ec0f0765bb5bc5",
-          "publishedAt": "2026-12-20T12:44:41Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/be80042734a194d996abe908d5ec0f0765bb5bc5",
-          "title": "feat: 收录日版红宝石表里 ID 等待画面和实测偏移值",
+          "version": "b8610dd",
+          "tag": "b8610dd696826384c09d93cedaf286419c5c7259",
+          "publishedAt": "2026-12-21T10:22:40Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/b8610dd696826384c09d93cedaf286419c5c7259",
+          "title": "feat: 海豚自动驾驶原生菜单与游戏窗口比例适配",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1410,7 +1410,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8869,
+      "stars": 8876,
       "releases": [
         {
           "kind": "release",
@@ -1996,7 +1996,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18602,
+      "stars": 18604,
       "releases": [
         {
           "kind": "release",
