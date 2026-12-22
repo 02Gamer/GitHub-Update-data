@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-22T06:54:13+08:00",
+    "updatedAt": "2026-12-22T19:12:16+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -640,6 +640,38 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.1.274",
+          "tag": "v0.1.274",
+          "publishedAt": "2026-12-22T02:37:12Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.274",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#605 The shipping bin's help on the Old 3DS says to hold Y (one) or X (half) while pressing A or touching…",
+            "Festival of Ice: Pam, Elliott and Willy fish during the contest, and now and then one of them catches a fish.",
+            "The Oasis's bouncer blocks the club's door: push on him and he tells you off. Reaching the door without a…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.273",
+          "tag": "v0.1.273",
+          "publishedAt": "2026-12-21T23:50:48Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.273",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#603 The Shrine of Challenge and the Skull Cavern altar show Yes and No after their question.",
+            "#604 On the horse, going from the town to the beach no longer gets stuck at the map's edge.",
+            "#603 El Santuario del Desafío y el altar de la Caverna Calavera muestran Sí y No después de su pregunta."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.1.272",
           "tag": "v0.1.272",
           "publishedAt": "2026-12-21T19:49:20Z",
@@ -685,38 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.269",
-          "tag": "v0.1.269",
-          "publishedAt": "2026-12-21T01:49:16Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.269",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#578 Room for 48 buildings on the farm (at 24 the Wizard and Robin said there was no room left).",
-            "#592 Two of the same ring add up, as in the original (two Iridium Bands pull items from further away and hit…",
-            "#580 The Wizard's Junimo has its ring of light again."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.268",
-          "tag": "v0.1.268",
-          "publishedAt": "2026-12-21T00:45:54Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.268",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#591 Wallpaper and flooring stay put in every room: the game had room for only 24 across the whole farm, and…",
-            "#586 If the sounds can't be converted in the background (or the game files were removed before), the game…",
-            "#591 El papel tapiz y el piso quedan en todos los cuartos: el juego tenía lugar para solo 24 en toda la…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4041,
+      "stars": 4043,
       "releases": [
         {
           "kind": "commit",
@@ -860,7 +860,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 324,
+      "stars": 328,
       "releases": [
         {
           "kind": "release",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9811,
+      "stars": 9817,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5524,
+      "stars": 5526,
       "releases": [
         {
           "kind": "release",
@@ -1346,11 +1346,23 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "commit",
-          "version": "f2d330f",
-          "tag": "f2d330fc11342c74f51612268ccbd498672a0aaf",
-          "publishedAt": "2026-12-21T11:56:27Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/f2d330fc11342c74f51612268ccbd498672a0aaf",
-          "title": "feat: GBA 与四代封面共用全幅透明碎箔，静止时保留原图",
+          "version": "821b118",
+          "tag": "821b118b356dd03c3a6bc74a7b48dbc9c089fc58",
+          "publishedAt": "2026-12-22T10:18:20Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/821b118b356dd03c3a6bc74a7b48dbc9c089fc58",
+          "title": "feat: 加入存档管理，完善多平台乱数流程和战斗面板",
+          "summary": "整合 GBA、NDS 和 Dolphin 的自动化与校准改动，更新等待画面、扩展交互、术语和离线测试。",
+          "highlights": [],
+          "author": "HaKu76",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "275fd6a",
+          "tag": "275fd6ae856a3138470f64d87a04b73d4cc10acd",
+          "publishedAt": "2026-12-22T05:42:17Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/275fd6ae856a3138470f64d87a04b73d4cc10acd",
+          "title": "feat: 按站位展示招式效果并保留五代双方退场后的目标导航",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1358,11 +1370,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "0ee535a",
-          "tag": "0ee535a30d12b4a4d76b6dbaa50fa39da4ebf35d",
-          "publishedAt": "2026-12-21T11:51:02Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/0ee535a30d12b4a4d76b6dbaa50fa39da4ebf35d",
-          "title": "feat: 绿宝石封面增加分区碎箔反光，移除悬停缩放和倾斜",
+          "version": "872ebf2",
+          "tag": "872ebf23671652f5fb72c7959eb9cf493cc6ffa1",
+          "publishedAt": "2026-12-22T05:24:25Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/872ebf23671652f5fb72c7959eb9cf493cc6ffa1",
+          "title": "fix: 保留五代三打空位和射程，按目标显示一击必杀基础命中率",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1370,11 +1382,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "8c5c7ff",
-          "tag": "8c5c7ff5400d1c2d4a21235a608be6f853d2e9dd",
-          "publishedAt": "2026-12-21T11:43:09Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/8c5c7ff5400d1c2d4a21235a608be6f853d2e9dd",
-          "title": "feat: 同步 GBA 单双打临时属性并核对换人 PID",
+          "version": "eee3174",
+          "tag": "eee31741ed794eec0e074b12f65e64d263351767",
+          "publishedAt": "2026-12-22T05:15:55Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/eee31741ed794eec0e074b12f65e64d263351767",
+          "title": "feat: 接入喷雾剂余量、四代计步和五代寄放屋统计",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1382,23 +1394,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "2283199",
-          "tag": "22831996289fd3cb824324af7f8d8012971839fe",
-          "publishedAt": "2026-12-21T11:37:48Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/22831996289fd3cb824324af7f8d8012971839fe",
-          "title": "fix: 读取五代战斗临时属性与异常状态，补齐多人对战对手",
-          "summary": "",
-          "highlights": [],
-          "author": "HaKu76",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "86f1b2a",
-          "tag": "86f1b2a1b51640d85fdca52123c5918068538ea0",
-          "publishedAt": "2026-12-21T11:22:09Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/86f1b2a1b51640d85fdca52123c5918068538ea0",
-          "title": "feat: 核对四代出战成员并同步战斗属性、体重与招式状态",
+          "version": "a9695d0",
+          "tag": "a9695d09580c4040af434042b1ed1e23d62dd976",
+          "publishedAt": "2026-12-22T04:35:50Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/a9695d09580c4040af434042b1ed1e23d62dd976",
+          "title": "feat: 联动四代临时状态、面板按钮和 GBA 手柄标记扩展",
           "summary": "",
           "highlights": [],
           "author": "HaKu76",
@@ -1410,7 +1410,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8876,
+      "stars": 8880,
       "releases": [
         {
           "kind": "release",
@@ -1498,7 +1498,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7001,
+      "stars": 7003,
       "releases": [
         {
           "kind": "release",
@@ -1664,7 +1664,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5337,
+      "stars": 5339,
       "releases": [
         {
           "kind": "release",
@@ -1996,7 +1996,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18606,
+      "stars": 18609,
       "releases": [
         {
           "kind": "release",
