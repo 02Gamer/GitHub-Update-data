@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-22T19:12:16+08:00",
+    "updatedAt": "2026-12-23T05:18:30+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2712,
+      "stars": 2713,
       "releases": [
         {
           "kind": "release",
@@ -280,6 +280,46 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "canary-2026-12-22-14-43",
+          "tag": "canary-2026-12-22-14-43",
+          "publishedAt": "2026-12-22T14:43:04Z",
+          "url": "https://github.com/zaksabeast/PokeReader/releases/tag/canary-2026-12-22-14-43",
+          "title": "Canary 2026-12-22 14:43",
+          "summary": "Fix only applying to specified games",
+          "highlights": [],
+          "author": "github-actions[bot]",
+          "prerelease": true
+        },
+        {
+          "kind": "release",
+          "version": "canary-2026-12-22-14-33",
+          "tag": "canary-2026-12-22-14-33",
+          "publishedAt": "2026-12-22T14:33:27Z",
+          "url": "https://github.com/zaksabeast/PokeReader/releases/tag/canary-2026-12-22-14-33",
+          "title": "Canary 2026-12-22 14:33",
+          "summary": "Fix gen 7 overlay flicker while loading (#80)",
+          "highlights": [],
+          "author": "github-actions[bot]",
+          "prerelease": true
+        },
+        {
+          "kind": "release",
+          "version": "v0.9.0",
+          "tag": "v0.9.0",
+          "publishedAt": "2026-12-22T14:22:20Z",
+          "url": "https://github.com/zaksabeast/PokeReader/releases/tag/v0.9.0",
+          "title": "0.9.0",
+          "summary": "SOS state and index in the Gen 7 SOS view (Thanks @serenagrace!)",
+          "highlights": [
+            "SOS state and index in the Gen 7 SOS view (Thanks @serenagrace!)",
+            "Egg view in Crystal, which shows the next egg as soon as its DVs are generated (Thanks @afti-githobo!)",
+            "Show whether a Dunsparce will evolve into a 2 or 3 segment Dudunsparce (Thanks @ghribacki!)"
+          ],
+          "author": "github-actions[bot]",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "canary-2026-11-15-14-28",
           "tag": "canary-2026-11-15-14-28",
           "publishedAt": "2026-11-15T14:28:40Z",
@@ -301,46 +341,6 @@ window.REPO_PULSE_UPDATES = {
           "highlights": [],
           "author": "github-actions[bot]",
           "prerelease": true
-        },
-        {
-          "kind": "release",
-          "version": "canary-2026-05-12-12-16",
-          "tag": "canary-2026-05-12-12-16",
-          "publishedAt": "2026-05-12T12:16:43Z",
-          "url": "https://github.com/zaksabeast/PokeReader/releases/tag/canary-2026-05-12-12-16",
-          "title": "Canary 2026-05-12 12:16",
-          "summary": "Fix Ultra Sun on citra",
-          "highlights": [],
-          "author": "github-actions[bot]",
-          "prerelease": true
-        },
-        {
-          "kind": "release",
-          "version": "canary-2026-05-12-00-51",
-          "tag": "canary-2026-05-12-00-51",
-          "publishedAt": "2026-05-12T00:51:53Z",
-          "url": "https://github.com/zaksabeast/PokeReader/releases/tag/canary-2026-05-12-00-51",
-          "title": "Canary 2026-05-12 00:51",
-          "summary": "Add version mismatch debug info",
-          "highlights": [],
-          "author": "github-actions[bot]",
-          "prerelease": true
-        },
-        {
-          "kind": "release",
-          "version": "0.8.0",
-          "tag": "0.8.0",
-          "publishedAt": "2025-10-10T22:00:12Z",
-          "url": "https://github.com/zaksabeast/PokeReader/releases/tag/0.8.0",
-          "title": "",
-          "summary": "Help menu with links to Discord and PokemonRNG.com",
-          "highlights": [
-            "Help menu with links to Discord and PokemonRNG.com",
-            "View all SOS Pokemon currently in memory",
-            "Set the current SOS caller and ally"
-          ],
-          "author": "github-actions[bot]",
-          "prerelease": false
         }
       ]
     },
@@ -636,8 +636,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 276,
+      "stars": 277,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.275",
+          "tag": "v0.1.275",
+          "publishedAt": "2026-12-22T16:13:51Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.275",
+          "title": "",
+          "summary": "The game converts part of its data again once after updating (a minute or two).",
+          "highlights": [
+            "#606 Villagers' later friendship recipes now come by mail too (only the first one ever arrived). The missing…",
+            "#613 The frog trinket no longer eats the slimes in a Slime Hutch, and the Magic Quiver no longer shoots them.",
+            "#614 While the health bar shows, the watering can's water bar moves to its left instead of hiding under it."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.274",
@@ -698,22 +714,6 @@ window.REPO_PULSE_UPDATES = {
             "#598 Professor Snail's last scene at the field office, with all fossils and both plant surveys done: he…",
             "#598 The Treasure Totem can be used: it puts artifact spots around you.",
             "#592 Items on the ground no longer slow down the Old 3DS while you pick them up."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.270",
-          "tag": "v0.1.270",
-          "publishedAt": "2026-12-21T13:02:46Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.270",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#595 Saves load again. 0.1.269 sent existing farms to the new farm screen; nothing was lost, and saves made…",
-            "#595 Las partidas vuelven a cargar. La 0.1.269 mandaba las granjas existentes a la pantalla de granja nueva…",
-            "#595 Os jogos salvos voltam a carregar. A 0.1.269 levava as fazendas existentes para a tela de fazenda nova…"
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
@@ -864,6 +864,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.73.0",
+          "tag": "v0.73.0",
+          "publishedAt": "2026-12-22T13:48:06Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.73.0",
+          "title": "pokeldn v0.73.0",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "DOOM in FireRed and LeafGreen: a new Mystery Gift preset sends playable DOOM (GBADoom with the",
+            "Once it is sent, save, talk to Mom in Pallet Town and answer YES to restart into DOOM. Close the game",
+            "DOOM never writes to your Pokemon save, so it cannot keep its own saves. The gift itself saves once, as"
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.72.0",
           "tag": "v0.72.0",
           "publishedAt": "2026-12-21T13:12:02Z",
@@ -922,22 +938,6 @@ window.REPO_PULSE_UPDATES = {
             "Sword/Shield Max Raids: Find by reward on the raid host's Boss card lists every boss whose den",
             "Legends Z-A and BD/SP trades: the board's screen shows the offered Pokemon as soon as the session",
             "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder."
-          ],
-          "author": "github-actions[bot]",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.70.3",
-          "tag": "v0.70.3",
-          "publishedAt": "2026-12-13T19:22:13Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.70.3",
-          "title": "pokeldn v0.70.3",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Sword/Shield trades: the board's screen shows the offered Pokemon as soon as the session starts,",
-            "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder.",
-            "macOS: the app is unsigned, so the first launch is blocked. Open it once and close the warning,"
           ],
           "author": "github-actions[bot]",
           "prerelease": false
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9817,
+      "stars": 9819,
       "releases": [
         {
           "kind": "commit",
@@ -1410,7 +1410,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8880,
+      "stars": 8887,
       "releases": [
         {
           "kind": "release",
@@ -1664,7 +1664,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5339,
+      "stars": 5340,
       "releases": [
         {
           "kind": "release",
@@ -1824,6 +1824,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "plugin-zh-hans-v3.18.0",
+          "tag": "plugin-zh-hans-v3.18.0",
+          "publishedAt": "2026-12-22T21:08:04Z",
+          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.18.0",
+          "title": "Simplified Chinese language plugin 3.18.0 (pokeldn 0.73.0)",
+          "summary": "Simplified Chinese language plugin 3.18.0 for pokeldn v0.73.0 (upstream 1915e0bcae556fd109869265f3b90aaa2a1a8492).",
+          "highlights": [
+            "Translate the FireRed and LeafGreen DOOM gift preset, transfer and resume instructions, controls and save…",
+            "Update gift help and the Chinese guide, including a note on the CLI-only Kanto 3D option. Some upstream…",
+            "All five language checks clean. 56 plugin tests and 479 upstream regression tests passed. Six skipped due to…"
+          ],
+          "author": "easyworld",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "plugin-zh-hans-v3.17.0",
           "tag": "plugin-zh-hans-v3.17.0",
           "publishedAt": "2026-12-21T21:10:06Z",
@@ -1866,18 +1882,6 @@ window.REPO_PULSE_UPDATES = {
           "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.15.2",
           "title": "Simplified Chinese language plugin 3.15.2 (pokeldn 0.70.4 source tag)",
           "summary": "Simplified Chinese language plugin 3.15.2 for pokeldn v0.70.4 (upstream source tag 814de7bd6ef948dcea8a295359402931ba91347e).",
-          "highlights": [],
-          "author": "easyworld",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "plugin-zh-hans-v3.15.1",
-          "tag": "plugin-zh-hans-v3.15.1",
-          "publishedAt": "2026-12-13T20:55:08Z",
-          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.15.1",
-          "title": "Simplified Chinese language plugin 3.15.1 (pokeldn 0.70.3)",
-          "summary": "Simplified Chinese language plugin 3.15.1 for pokeldn v0.70.3 (upstream 40063d1e97d5391254a143a047556ec423af6781).",
           "highlights": [],
           "author": "easyworld",
           "prerelease": false
@@ -1996,7 +2000,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18609,
+      "stars": 18611,
       "releases": [
         {
           "kind": "release",
