@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-23T05:18:30+08:00",
+    "updatedAt": "2026-12-23T10:00:31+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2713,
+      "stars": 2714,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,40 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 277,
+      "stars": 276,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.277",
+          "tag": "v0.1.277",
+          "publishedAt": "2026-12-23T00:59:40Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.277",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#620 The inventory page's equipment is laid out as in the original: rings and boots left of the farmer, hat…",
+            "#617 A yes or no emote holds the farmer still for a moment, so moving right after doesn't cancel it.",
+            "#620 El equipo de la página del inventario está ordenado como en el original: anillos y botas a la izquierda…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.276",
+          "tag": "v0.1.276",
+          "publishedAt": "2026-12-22T23:05:46Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.276",
+          "title": "",
+          "summary": "The game converts part of its data again once after updating (a minute or two).",
+          "highlights": [
+            "#619 Dialogue portraits are drawn at twice their size, like in the original's box, and the friendship jewel…",
+            "#617 Emotes: hold B for half a second while standing still to open the ring of eight emotes, pick one with…",
+            "#619 Los retratos del diálogo se ven al doble de tamaño, como en el cuadro del original, y la joya de…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.275",
@@ -682,38 +714,6 @@ window.REPO_PULSE_UPDATES = {
             "#603 The Shrine of Challenge and the Skull Cavern altar show Yes and No after their question.",
             "#604 On the horse, going from the town to the beach no longer gets stuck at the map's edge.",
             "#603 El Santuario del Desafío y el altar de la Caverna Calavera muestran Sí y No después de su pregunta."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.272",
-          "tag": "v0.1.272",
-          "publishedAt": "2026-12-21T19:49:20Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.272",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#593 Professor Snail's desk opens the donation menu: the skeletons' picture shows what's donated, and each…",
-            "#600 The Hopper works: it opens as a chest and loads the machine under it, when you close it and when you…",
-            "#601 The Trash Bear answers when you stand beside it."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.271",
-          "tag": "v0.1.271",
-          "publishedAt": "2026-12-21T15:37:39Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.271",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#598 Professor Snail's last scene at the field office, with all fossils and both plant surveys done: he…",
-            "#598 The Treasure Totem can be used: it puts artifact spots around you.",
-            "#592 Items on the ground no longer slow down the Old 3DS while you pick them up."
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9819,
+      "stars": 9822,
       "releases": [
         {
           "kind": "commit",
@@ -1410,7 +1410,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8887,
+      "stars": 8888,
       "releases": [
         {
           "kind": "release",
@@ -1892,7 +1892,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "bank_and_mover_offline_patch",
       "description": "luma3ds layeredfs patch for pokemon bank and mover offline using",
       "language": "C",
-      "stars": 48,
+      "stars": 49,
       "releases": [
         {
           "kind": "release",
