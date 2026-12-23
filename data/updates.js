@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-23T19:16:40+08:00",
+    "updatedAt": "2026-12-24T05:09:43+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2713,
+      "stars": 2712,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,40 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 277,
+      "stars": 278,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.281",
+          "tag": "v0.1.281",
+          "publishedAt": "2026-12-23T16:57:15Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.281",
+          "title": "",
+          "summary": "The game converts part of its data again once after updating (a minute or two).",
+          "highlights": [
+            "#621 Extra map layers drawn as in the original: the wall's edge in Sebastian's room covers the decorations…",
+            "#622 Pierre's counter strip takes its color from the game's own sprite, so recolor mods change it too.",
+            "#621 Las capas extra de los mapas se dibujan como en el original: el borde de la pared del cuarto de…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.280",
+          "tag": "v0.1.280",
+          "publishedAt": "2026-12-23T13:44:55Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.280",
+          "title": "",
+          "summary": "No data changes: no conversion after updating.",
+          "highlights": [
+            "#621 Doors inside houses open with A, not by walking into them, as in the original.",
+            "#621 Pierre's backpack no longer disappears when you stand on its row.",
+            "#621 Las puertas dentro de las casas se abren con A y no al caminar contra ellas, como en el original."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.279",
@@ -682,38 +714,6 @@ window.REPO_PULSE_UPDATES = {
             "#620 The inventory page's equipment is laid out as in the original: rings and boots left of the farmer, hat…",
             "#617 A yes or no emote holds the farmer still for a moment, so moving right after doesn't cancel it.",
             "#620 El equipo de la página del inventario está ordenado como en el original: anillos y botas a la izquierda…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.276",
-          "tag": "v0.1.276",
-          "publishedAt": "2026-12-22T23:05:46Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.276",
-          "title": "",
-          "summary": "The game converts part of its data again once after updating (a minute or two).",
-          "highlights": [
-            "#619 Dialogue portraits are drawn at twice their size, like in the original's box, and the friendship jewel…",
-            "#617 Emotes: hold B for half a second while standing still to open the ring of eight emotes, pick one with…",
-            "#619 Los retratos del diálogo se ven al doble de tamaño, como en el cuadro del original, y la joya de…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.275",
-          "tag": "v0.1.275",
-          "publishedAt": "2026-12-22T16:13:51Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.275",
-          "title": "",
-          "summary": "The game converts part of its data again once after updating (a minute or two).",
-          "highlights": [
-            "#606 Villagers' later friendship recipes now come by mail too (only the first one ever arrived). The missing…",
-            "#613 The frog trinket no longer eats the slimes in a Slime Hutch, and the Magic Quiver no longer shoots them.",
-            "#614 While the health bar shows, the watering can's water bar moves to its left instead of hiding under it."
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
@@ -864,6 +864,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.75.0",
+          "tag": "v0.75.0",
+          "publishedAt": "2026-12-23T15:35:15Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.75.0",
+          "title": "pokeldn v0.75.0",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Bad Apple!! in FireRed and LeafGreen defaults to HQ: the app's Bad Apple!! Mystery Gift preset",
+            "Sword/Shield LAN mode (Wi-Fi, no board) on non-/24 networks: LanHostTransport, hostaddress",
+            "M5Stack Atom Echo firmware (pokeldn-radio-atomecho.bin): a dedicated classic ESP32 radio build"
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.74.0",
           "tag": "v0.74.0",
           "publishedAt": "2026-12-23T08:22:31Z",
@@ -924,22 +940,6 @@ window.REPO_PULSE_UPDATES = {
             "Link Trade's Pokemon builder now shares the same gift fixes as Mystery Gift – Simulated, including"
           ],
           "author": "github-actions[bot]",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.71.0",
-          "tag": "v0.71.0",
-          "publishedAt": "2026-12-15T14:06:30Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.71.0",
-          "title": "pokeldn v0.71.0",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "The M5Stack StickS3 is supported: its 1.14-inch screen shows each trade, raid lobby and Mystery Gift",
-            "Plugins can bring their own board firmware, for another board or their own screen design (plugin API",
-            "Installing a screen or Bluetooth firmware from a file no longer ends with \"the board runs a different"
-          ],
-          "author": "Decryptu",
           "prerelease": false
         }
       ]
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9825,
+      "stars": 9826,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5527,
+      "stars": 5528,
       "releases": [
         {
           "kind": "release",
@@ -1346,6 +1346,18 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "commit",
+          "version": "7db84f9",
+          "tag": "7db84f921571ef53a914691ee5ad1410f1188eb4",
+          "publishedAt": "2026-12-23T01:44:05Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/7db84f921571ef53a914691ee5ad1410f1188eb4",
+          "title": "feat: 完善战斗面板站位读取并核验双打与三打目标",
+          "summary": "",
+          "highlights": [],
+          "author": "HaKu76",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
           "version": "821b118",
           "tag": "821b118b356dd03c3a6bc74a7b48dbc9c089fc58",
           "publishedAt": "2026-12-22T10:18:20Z",
@@ -1391,18 +1403,6 @@ window.REPO_PULSE_UPDATES = {
           "highlights": [],
           "author": "HaKu76",
           "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "a9695d0",
-          "tag": "a9695d09580c4040af434042b1ed1e23d62dd976",
-          "publishedAt": "2026-12-22T04:35:50Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/a9695d09580c4040af434042b1ed1e23d62dd976",
-          "title": "feat: 联动四代临时状态、面板按钮和 GBA 手柄标记扩展",
-          "summary": "",
-          "highlights": [],
-          "author": "HaKu76",
-          "prerelease": false
         }
       ]
     },
@@ -1410,7 +1410,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8899,
+      "stars": 8901,
       "releases": [
         {
           "kind": "release",
@@ -1498,7 +1498,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7003,
+      "stars": 7005,
       "releases": [
         {
           "kind": "release",
@@ -1664,7 +1664,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5341,
+      "stars": 5342,
       "releases": [
         {
           "kind": "release",
@@ -1824,6 +1824,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "plugin-zh-hans-v3.19.0",
+          "tag": "plugin-zh-hans-v3.19.0",
+          "publishedAt": "2026-12-23T13:16:38Z",
+          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.19.0",
+          "title": "Simplified Chinese language plugin 3.19.0 (pokeldn 0.74.0)",
+          "summary": "Simplified Chinese language plugin 3.19.0 for pokeldn v0.74.0 (upstream f33da613290cc0b14b93580dfb3c8a46469125b6).",
+          "highlights": [
+            "Translate the Kanto 3D preset, camera shortcuts and pre-send instructions for FireRed and LeafGreen. Update…",
+            "Update gift options, Emerald backup and restore help, interrupted transfer guidance and document search…",
+            "Translate controller macro validation messages, including the empty macro warning found during desktop…"
+          ],
+          "author": "easyworld",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "plugin-zh-hans-v3.18.0",
           "tag": "plugin-zh-hans-v3.18.0",
           "publishedAt": "2026-12-22T21:08:04Z",
@@ -1870,18 +1886,6 @@ window.REPO_PULSE_UPDATES = {
           "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.16.0",
           "title": "Simplified Chinese language plugin 3.16.0 (pokeldn 0.71.0)",
           "summary": "Simplified Chinese language plugin 3.16.0 for pokeldn v0.71.0 (upstream 150cb60d68a46838ef4c4458b475c1135d485481).",
-          "highlights": [],
-          "author": "easyworld",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "plugin-zh-hans-v3.15.2",
-          "tag": "plugin-zh-hans-v3.15.2",
-          "publishedAt": "2026-12-14T13:00:42Z",
-          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.15.2",
-          "title": "Simplified Chinese language plugin 3.15.2 (pokeldn 0.70.4 source tag)",
-          "summary": "Simplified Chinese language plugin 3.15.2 for pokeldn v0.70.4 (upstream source tag 814de7bd6ef948dcea8a295359402931ba91347e).",
           "highlights": [],
           "author": "easyworld",
           "prerelease": false
@@ -2000,7 +2004,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18613,
+      "stars": 18615,
       "releases": [
         {
           "kind": "release",
