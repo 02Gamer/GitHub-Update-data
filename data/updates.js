@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-23T10:00:31+08:00",
+    "updatedAt": "2026-12-23T19:16:40+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2714,
+      "stars": 2713,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,40 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 276,
+      "stars": 277,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.279",
+          "tag": "v0.1.279",
+          "publishedAt": "2026-12-23T03:03:37Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.279",
+          "title": "",
+          "summary": "No data changes: no conversion after updating.",
+          "highlights": [
+            "#619 The dialogue portrait's frame sits inside the box's border instead of over it.",
+            "#619 El marco del retrato del diálogo queda dentro del borde del cuadro en vez de encima.",
+            "#619 A moldura do retrato do diálogo fica dentro da borda da caixa em vez de por cima."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.278",
+          "tag": "v0.1.278",
+          "publishedAt": "2026-12-23T02:06:30Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.278",
+          "title": "",
+          "summary": "The game converts part of its data again once after updating (a minute or two).",
+          "highlights": [
+            "#619 The dialogue portrait sits in the original's frame and backing instead of a plain box.",
+            "#619 El retrato del diálogo está en el marco con fondo del original en vez de un recuadro común.",
+            "#619 O retrato do diálogo fica na moldura com fundo do original em vez de uma caixa simples."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.277",
@@ -685,38 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.274",
-          "tag": "v0.1.274",
-          "publishedAt": "2026-12-22T02:37:12Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.274",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#605 The shipping bin's help on the Old 3DS says to hold Y (one) or X (half) while pressing A or touching…",
-            "Festival of Ice: Pam, Elliott and Willy fish during the contest, and now and then one of them catches a fish.",
-            "The Oasis's bouncer blocks the club's door: push on him and he tells you off. Reaching the door without a…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.273",
-          "tag": "v0.1.273",
-          "publishedAt": "2026-12-21T23:50:48Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.273",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#603 The Shrine of Challenge and the Skull Cavern altar show Yes and No after their question.",
-            "#604 On the horse, going from the town to the beach no longer gets stuck at the map's edge.",
-            "#603 El Santuario del Desafío y el altar de la Caverna Calavera muestran Sí y No después de su pregunta."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4043,
+      "stars": 4046,
       "releases": [
         {
           "kind": "commit",
@@ -860,8 +860,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 328,
+      "stars": 329,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.74.0",
+          "tag": "v0.74.0",
+          "publishedAt": "2026-12-23T08:22:31Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.74.0",
+          "title": "pokeldn v0.74.0",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Kanto 3D in FireRed and LeafGreen: a new Mystery Gift preset shows any map in 3D, from the game's own",
+            "DOOM is quicker to send, about 40 minutes instead of 98, and starts from the game console in your room",
+            "A long transfer that is cut can resume more often: when a ROM such as Emerald is being streamed, the way…"
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.73.0",
@@ -924,22 +940,6 @@ window.REPO_PULSE_UPDATES = {
             "Installing a screen or Bluetooth firmware from a file no longer ends with \"the board runs a different"
           ],
           "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.70.4",
-          "tag": "v0.70.4",
-          "publishedAt": "2026-12-14T15:00:13Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.70.4",
-          "title": "pokeldn v0.70.4",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Sword/Shield Max Raids: Find by reward on the raid host's Boss card lists every boss whose den",
-            "Legends Z-A and BD/SP trades: the board's screen shows the offered Pokemon as soon as the session",
-            "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder."
-          ],
-          "author": "github-actions[bot]",
           "prerelease": false
         }
       ]
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9822,
+      "stars": 9825,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5526,
+      "stars": 5527,
       "releases": [
         {
           "kind": "release",
@@ -1410,7 +1410,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8888,
+      "stars": 8899,
       "releases": [
         {
           "kind": "release",
@@ -1664,7 +1664,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5340,
+      "stars": 5341,
       "releases": [
         {
           "kind": "release",
@@ -2000,7 +2000,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18611,
+      "stars": 18613,
       "releases": [
         {
           "kind": "release",
