@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-24T10:19:39+08:00",
+    "updatedAt": "2026-12-24T19:15:36+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4205,
+      "stars": 4206,
       "releases": [
         {
           "kind": "release",
@@ -636,7 +636,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 279,
+      "stars": 281,
       "releases": [
         {
           "kind": "release",
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4047,
+      "stars": 4049,
       "releases": [
         {
           "kind": "commit",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9826,
+      "stars": 9832,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5530,
+      "stars": 5532,
       "releases": [
         {
           "kind": "release",
@@ -1345,63 +1345,15 @@ window.REPO_PULSE_UPDATES = {
       "stars": 1,
       "releases": [
         {
-          "kind": "commit",
-          "version": "7db84f9",
-          "tag": "7db84f921571ef53a914691ee5ad1410f1188eb4",
-          "publishedAt": "2026-12-23T01:44:05Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/7db84f921571ef53a914691ee5ad1410f1188eb4",
-          "title": "feat: 完善战斗面板站位读取并核验双打与三打目标",
-          "summary": "",
+          "kind": "release",
+          "version": "v0.1",
+          "tag": "v0.1",
+          "publishedAt": "2026-12-24T06:11:37Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.1",
+          "title": "PokeRNGPilot v0.1",
+          "summary": "该项目发布了新版本 v0.1，完整变更请查看 GitHub 发布说明。",
           "highlights": [],
-          "author": "HaKu76",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "821b118",
-          "tag": "821b118b356dd03c3a6bc74a7b48dbc9c089fc58",
-          "publishedAt": "2026-12-22T10:18:20Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/821b118b356dd03c3a6bc74a7b48dbc9c089fc58",
-          "title": "feat: 加入存档管理，完善多平台乱数流程和战斗面板",
-          "summary": "整合 GBA、NDS 和 Dolphin 的自动化与校准改动，更新等待画面、扩展交互、术语和离线测试。",
-          "highlights": [],
-          "author": "HaKu76",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "275fd6a",
-          "tag": "275fd6ae856a3138470f64d87a04b73d4cc10acd",
-          "publishedAt": "2026-12-22T05:42:17Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/275fd6ae856a3138470f64d87a04b73d4cc10acd",
-          "title": "feat: 按站位展示招式效果并保留五代双方退场后的目标导航",
-          "summary": "",
-          "highlights": [],
-          "author": "HaKu76",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "872ebf2",
-          "tag": "872ebf23671652f5fb72c7959eb9cf493cc6ffa1",
-          "publishedAt": "2026-12-22T05:24:25Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/872ebf23671652f5fb72c7959eb9cf493cc6ffa1",
-          "title": "fix: 保留五代三打空位和射程，按目标显示一击必杀基础命中率",
-          "summary": "",
-          "highlights": [],
-          "author": "HaKu76",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "eee3174",
-          "tag": "eee31741ed794eec0e074b12f65e64d263351767",
-          "publishedAt": "2026-12-22T05:15:55Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/commit/eee31741ed794eec0e074b12f65e64d263351767",
-          "title": "feat: 接入喷雾剂余量、四代计步和五代寄放屋统计",
-          "summary": "",
-          "highlights": [],
-          "author": "HaKu76",
+          "author": "github-actions[bot]",
           "prerelease": false
         }
       ]
@@ -1410,7 +1362,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8902,
+      "stars": 8909,
       "releases": [
         {
           "kind": "release",
@@ -1664,7 +1616,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5342,
+      "stars": 5344,
       "releases": [
         {
           "kind": "release",
@@ -1900,7 +1852,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "bank_and_mover_offline_patch",
       "description": "luma3ds layeredfs patch for pokemon bank and mover offline using",
       "language": "C",
-      "stars": 49,
+      "stars": 50,
       "releases": [
         {
           "kind": "release",
@@ -2008,7 +1960,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18616,
+      "stars": 18615,
       "releases": [
         {
           "kind": "release",
