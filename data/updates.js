@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-24T05:09:43+08:00",
+    "updatedAt": "2026-12-24T10:19:39+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4204,
+      "stars": 4205,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,40 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 278,
+      "stars": 279,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.283",
+          "tag": "v0.1.283",
+          "publishedAt": "2026-12-24T00:21:31Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.283",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#625 Language button on the title screen (bottom right, as in the original): pick another language and the…",
+            "#623 With \"Run (B: walk)\" the farmer now always runs, however far the circle pad is pushed, as the…",
+            "This version converts the game files again once (only the interface, quick)."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.282",
+          "tag": "v0.1.282",
+          "publishedAt": "2026-12-23T22:05:18Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.282",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#627 A Slime Incubator placed in the Slime Hutch hatches its slime instead of giving the egg back.",
+            "#627 Less lag on the farm from 17:00 while the animals walk home (it was worst on the Old 3DS).",
+            "#628 An empty crab pot (no bait) can be picked up with A again."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.281",
@@ -685,38 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.278",
-          "tag": "v0.1.278",
-          "publishedAt": "2026-12-23T02:06:30Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.278",
-          "title": "",
-          "summary": "The game converts part of its data again once after updating (a minute or two).",
-          "highlights": [
-            "#619 The dialogue portrait sits in the original's frame and backing instead of a plain box.",
-            "#619 El retrato del diálogo está en el marco con fondo del original en vez de un recuadro común.",
-            "#619 O retrato do diálogo fica na moldura com fundo do original em vez de uma caixa simples."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.277",
-          "tag": "v0.1.277",
-          "publishedAt": "2026-12-23T00:59:40Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.277",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#620 The inventory page's equipment is laid out as in the original: rings and boots left of the farmer, hat…",
-            "#617 A yes or no emote holds the farmer still for a moment, so moving right after doesn't cancel it.",
-            "#620 El equipo de la página del inventario está ordenado como en el original: anillos y botas a la izquierda…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4046,
+      "stars": 4047,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5528,
+      "stars": 5530,
       "releases": [
         {
           "kind": "release",
@@ -1410,7 +1410,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8901,
+      "stars": 8902,
       "releases": [
         {
           "kind": "release",
@@ -1824,6 +1824,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "plugin-zh-hans-v3.20.0",
+          "tag": "plugin-zh-hans-v3.20.0",
+          "publishedAt": "2026-12-23T21:15:48Z",
+          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.20.0",
+          "title": "Simplified Chinese language plugin 3.20.0 (pokeldn 0.75.0)",
+          "summary": "Simplified Chinese language plugin 3.20.0 for pokeldn v0.75.0 (upstream b0961b2a85055e03c11aabd6e956b1850534fa4b).",
+          "highlights": [
+            "Update the Bad Apple!! preset and help for the new 248 KiB default, the estimated 20-minute transfer, resume…",
+            "Translate the M5Stack Atom Echo radio option and document its dedicated firmware. Update Sword and Shield…",
+            "The app displays some GTS waiting reasons directly in English. The Chinese online guide explains what they…"
+          ],
+          "author": "easyworld",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "plugin-zh-hans-v3.19.0",
           "tag": "plugin-zh-hans-v3.19.0",
           "publishedAt": "2026-12-23T13:16:38Z",
@@ -1874,18 +1890,6 @@ window.REPO_PULSE_UPDATES = {
           "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.16.1",
           "title": "Simplified Chinese language plugin 3.16.1 (pokeldn 0.71.1)",
           "summary": "Simplified Chinese language plugin 3.16.1 for pokeldn v0.71.1 (upstream 4ac3647db3a06202c61f58c00b0357cf9a68fe5f).",
-          "highlights": [],
-          "author": "easyworld",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "plugin-zh-hans-v3.16.0",
-          "tag": "plugin-zh-hans-v3.16.0",
-          "publishedAt": "2026-12-15T21:00:02Z",
-          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.16.0",
-          "title": "Simplified Chinese language plugin 3.16.0 (pokeldn 0.71.0)",
-          "summary": "Simplified Chinese language plugin 3.16.0 for pokeldn v0.71.0 (upstream 150cb60d68a46838ef4c4458b475c1135d485481).",
           "highlights": [],
           "author": "easyworld",
           "prerelease": false
@@ -2004,7 +2008,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18615,
+      "stars": 18616,
       "releases": [
         {
           "kind": "release",
