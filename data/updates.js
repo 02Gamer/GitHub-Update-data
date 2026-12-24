@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-24T19:15:36+08:00",
+    "updatedAt": "2026-12-25T05:10:55+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4206,
+      "stars": 4207,
       "releases": [
         {
           "kind": "release",
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2712,
+      "stars": 2713,
       "releases": [
         {
           "kind": "release",
@@ -504,6 +504,42 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "commit",
+          "version": "b48df40",
+          "tag": "b48df401b69b583ba9d0abbb3aff70fb04592189",
+          "publishedAt": "2026-12-24T15:53:26Z",
+          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/b48df401b69b583ba9d0abbb3aff70fb04592189",
+          "title": "Fix lint errors",
+          "summary": "",
+          "highlights": [],
+          "author": "zaksabeast",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "f1ca877",
+          "tag": "f1ca87799b7ff4f5e8bb89d866c2abebde9668b3",
+          "publishedAt": "2026-12-24T15:35:50Z",
+          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/f1ca87799b7ff4f5e8bb89d866c2abebde9668b3",
+          "title": "Add maps for Swarm RNG (Gen 4) (#511)",
+          "summary": "",
+          "highlights": [],
+          "author": "fiaskotto",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "fe8397d",
+          "tag": "fe8397da0949cf1c13c798d516600bf6812387c9",
+          "publishedAt": "2026-12-24T15:34:29Z",
+          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/fe8397da0949cf1c13c798d516600bf6812387c9",
+          "title": "Update guide data",
+          "summary": "",
+          "highlights": [],
+          "author": "zaksabeast",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
           "version": "93a00ae",
           "tag": "93a00ae0422951335836c8c860b07e4067a1c0c1",
           "publishedAt": "2026-12-20T13:14:41Z",
@@ -524,42 +560,6 @@ window.REPO_PULSE_UPDATES = {
           "summary": "",
           "highlights": [],
           "author": "zaksabeast",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "a8d6fda",
-          "tag": "a8d6fda11fea5b900c07553faa927f5289ab0e9c",
-          "publishedAt": "2026-12-19T13:26:11Z",
-          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/a8d6fda11fea5b900c07553faa927f5289ab0e9c",
-          "title": "Add standalone map for Hgss (Gen 4) (#510)",
-          "summary": "",
-          "highlights": [],
-          "author": "fiaskotto",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "31e85d7",
-          "tag": "31e85d770d3c7ee1f53ee5732ccfc87f1282ca2e",
-          "publishedAt": "2026-12-17T12:21:48Z",
-          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/31e85d770d3c7ee1f53ee5732ccfc87f1282ca2e",
-          "title": "Update vite and add start:network script",
-          "summary": "",
-          "highlights": [],
-          "author": "zaksabeast",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "79e50c2",
-          "tag": "79e50c244158b991926c119653a31f30c07ff8c8",
-          "publishedAt": "2026-12-17T13:03:18Z",
-          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/79e50c244158b991926c119653a31f30c07ff8c8",
-          "title": "Increase tone play duration to 2 seconds in chatterFilter (#508)",
-          "summary": "",
-          "highlights": [],
-          "author": "aljegan",
           "prerelease": false
         }
       ]
@@ -636,8 +636,40 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 281,
+      "stars": 282,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.285",
+          "tag": "v0.1.285",
+          "publishedAt": "2026-12-24T21:09:44Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.285",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "Co-op: a farmhand's recipes cooked, items crafted, fish caught, Collections counts, secret notes and…",
+            "Letters were lost when the mailbox had 16 or tomorrow's had 8 (Willy's Stardrop letter, recipes...). Now…",
+            "After some heart events the villager says the line the event leaves; some villagers are away for the rest of…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.284",
+          "tag": "v0.1.284",
+          "publishedAt": "2026-12-24T19:29:06Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.284",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#633 Fishing animations as in the original: charging, the cast, waiting, reeling (with the shake while A is…",
+            "#630 Penny's 14-heart event no longer crashes the console.",
+            "#636 Co-op: the guest sees the host's farm type, name and bundles."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.283",
@@ -685,38 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.280",
-          "tag": "v0.1.280",
-          "publishedAt": "2026-12-23T13:44:55Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.280",
-          "title": "",
-          "summary": "No data changes: no conversion after updating.",
-          "highlights": [
-            "#621 Doors inside houses open with A, not by walking into them, as in the original.",
-            "#621 Pierre's backpack no longer disappears when you stand on its row.",
-            "#621 Las puertas dentro de las casas se abren con A y no al caminar contra ellas, como en el original."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.279",
-          "tag": "v0.1.279",
-          "publishedAt": "2026-12-23T03:03:37Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.279",
-          "title": "",
-          "summary": "No data changes: no conversion after updating.",
-          "highlights": [
-            "#619 The dialogue portrait's frame sits inside the box's border instead of over it.",
-            "#619 El marco del retrato del diálogo queda dentro del borde del cuadro en vez de encima.",
-            "#619 A moldura do retrato do diálogo fica dentro da borda da caixa em vez de por cima."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4049,
+      "stars": 4051,
       "releases": [
         {
           "kind": "commit",
@@ -860,8 +860,40 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 329,
+      "stars": 332,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.77.0",
+          "tag": "v0.77.0",
+          "publishedAt": "2026-12-24T15:04:30Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.77.0",
+          "title": "pokeldn v0.77.0",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Scarlet/Violet Tera Raids, served battle: with the Tera Raid battle server plugin 1.0.0 (Plugins, Browse)…",
+            "For plugin authors: plugin API 1.15. A battle server can choose the moves of the Pokemon the app plays.",
+            "Documentation: the protocol pages describe how Tera Raid battles work in full, and state facts only."
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.76.0",
+          "tag": "v0.76.0",
+          "publishedAt": "2026-12-24T12:27:48Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.76.0",
+          "title": "pokeldn v0.76.0",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Linux in FireRed and LeafGreen: the app now offers Linux 7.4 with a BusyBox shell and an on-screen",
+            "Long trade queues are no longer cut off: a session closed a fixed time after Start, 15 minutes for",
+            "Scarlet/Violet trade that loads forever: after a Pokemon was offered and taken back, the console"
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.75.0",
@@ -908,38 +940,6 @@ window.REPO_PULSE_UPDATES = {
             "DOOM never writes to your Pokemon save, so it cannot keep its own saves. The gift itself saves once, as"
           ],
           "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.72.0",
-          "tag": "v0.72.0",
-          "publishedAt": "2026-12-21T13:12:02Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.72.0",
-          "title": "pokeldn v0.72.0",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Bad Apple!! in FireRed and LeafGreen: a new Mystery Gift preset streams the full 3m39s Bad Apple!!",
-            "Talking to Mom opens a Pallet Town Cutout overlay where Mom's house stays live underneath the moving",
-            "tools/frlg/badapple.py and --bad-apple [PAYLOAD] also support building and streaming custom higher-res"
-          ],
-          "author": "github-actions[bot]",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.71.1",
-          "tag": "v0.71.1",
-          "publishedAt": "2026-12-16T10:22:08Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.71.1",
-          "title": "pokeldn v0.71.1",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Event Pokemon built in Link Trade (such as shiny Zacian, shiny Zamazenta, shiny Eternatus and the",
-            "Let's Go, Pikachu!/Eevee! (13 gifts) and Brilliant Diamond/Shining Pearl (5 gifts) now also carry",
-            "Link Trade's Pokemon builder now shares the same gift fixes as Mystery Gift – Simulated, including"
-          ],
-          "author": "github-actions[bot]",
           "prerelease": false
         }
       ]
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9832,
+      "stars": 9836,
       "releases": [
         {
           "kind": "commit",
@@ -1342,7 +1342,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PokeRNGPilot",
       "description": "",
       "language": "C#",
-      "stars": 1,
+      "stars": 2,
       "releases": [
         {
           "kind": "release",
@@ -1362,7 +1362,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8909,
+      "stars": 8910,
       "releases": [
         {
           "kind": "release",
@@ -1450,7 +1450,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7005,
+      "stars": 7008,
       "releases": [
         {
           "kind": "release",
@@ -1776,6 +1776,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "plugin-zh-hans-v3.21.0",
+          "tag": "plugin-zh-hans-v3.21.0",
+          "publishedAt": "2026-12-24T13:14:56Z",
+          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.21.0",
+          "title": "Simplified Chinese language plugin 3.21.0 (pokeldn 0.76.0)",
+          "summary": "Simplified Chinese language plugin 3.21.0 for pokeldn v0.76.0 (upstream 090b403422f84158b2057c824121769396c4be9d).",
+          "highlights": [
+            "Translate the new FireRed and LeafGreen Linux 7.4 preset, BusyBox preview, on-screen keyboard controls and…",
+            "Update the guide for long trade queues and explain the Scarlet and Violet cancellation fix. Document the…",
+            "All five language checks clean. All 60 plugin tests passed. Selected upstream suites passed 766 tests with…"
+          ],
+          "author": "easyworld",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "plugin-zh-hans-v3.20.0",
           "tag": "plugin-zh-hans-v3.20.0",
           "publishedAt": "2026-12-23T21:15:48Z",
@@ -1830,18 +1846,6 @@ window.REPO_PULSE_UPDATES = {
           "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.17.0",
           "title": "Simplified Chinese language plugin 3.17.0 (pokeldn 0.72.0)",
           "summary": "Simplified Chinese language plugin 3.17.0 for pokeldn v0.72.0 (upstream 9b8e3d59977745297ce91e499017f3d2eab4765a).",
-          "highlights": [],
-          "author": "easyworld",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "plugin-zh-hans-v3.16.1",
-          "tag": "plugin-zh-hans-v3.16.1",
-          "publishedAt": "2026-12-17T04:29:00Z",
-          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.16.1",
-          "title": "Simplified Chinese language plugin 3.16.1 (pokeldn 0.71.1)",
-          "summary": "Simplified Chinese language plugin 3.16.1 for pokeldn v0.71.1 (upstream 4ac3647db3a06202c61f58c00b0357cf9a68fe5f).",
           "highlights": [],
           "author": "easyworld",
           "prerelease": false
@@ -1960,7 +1964,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18615,
+      "stars": 18616,
       "releases": [
         {
           "kind": "release",
