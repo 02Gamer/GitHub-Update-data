@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-25T10:16:50+08:00",
+    "updatedAt": "2026-12-25T19:25:10+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4053,
+      "stars": 4058,
       "releases": [
         {
           "kind": "commit",
@@ -860,7 +860,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 332,
+      "stars": 333,
       "releases": [
         {
           "kind": "release",
@@ -1119,8 +1119,20 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9836,
+      "stars": 9839,
       "releases": [
+        {
+          "kind": "commit",
+          "version": "7030231",
+          "tag": "7030231b189462457c8e2e45b11dd1e89d4fc9aa",
+          "publishedAt": "2026-12-25T08:37:28Z",
+          "url": "https://github.com/Finb/Bark/commit/7030231b189462457c8e2e45b11dd1e89d4fc9aa",
+          "title": "fix: avoid handling notification response twice on cold launch",
+          "summary": "fix #398",
+          "highlights": [],
+          "author": "Finb",
+          "prerelease": false
+        },
         {
           "kind": "commit",
           "version": "6b1ef7d",
@@ -1168,18 +1180,6 @@ window.REPO_PULSE_UPDATES = {
           "highlights": [],
           "author": "Finb",
           "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "cd42e32",
-          "tag": "cd42e32240a71f7199e18fe8f546f70e63c1ba2b",
-          "publishedAt": "2026-12-07T02:43:55Z",
-          "url": "https://github.com/Finb/Bark/commit/cd42e32240a71f7199e18fe8f546f70e63c1ba2b",
-          "title": "修改导入铃声文案",
-          "summary": "",
-          "highlights": [],
-          "author": "Finb",
-          "prerelease": false
         }
       ]
     },
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5532,
+      "stars": 5533,
       "releases": [
         {
           "kind": "release",
@@ -1362,7 +1362,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8911,
+      "stars": 8917,
       "releases": [
         {
           "kind": "release",
@@ -1450,7 +1450,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7009,
+      "stars": 7010,
       "releases": [
         {
           "kind": "release",
@@ -1616,7 +1616,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5346,
+      "stars": 5349,
       "releases": [
         {
           "kind": "release",
@@ -1964,7 +1964,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18616,
+      "stars": 18617,
       "releases": [
         {
           "kind": "release",
