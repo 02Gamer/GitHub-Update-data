@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-25T19:25:10+08:00",
+    "updatedAt": "2026-12-26T05:11:42+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -640,6 +640,38 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.1.288",
+          "tag": "v0.1.288",
+          "publishedAt": "2026-12-25T20:07:30Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.288",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#644 Co-op: a farmhand can sleep in their own cabin's bed.",
+            "#643 Co-op: a farmhand who reconnects keeps separate wallets and their own money; their backpack is kept up…",
+            "#644 Co-op: el invitado puede dormir en la cama de su cabaña."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.287",
+          "tag": "v0.1.287",
+          "publishedAt": "2026-12-25T18:19:21Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.287",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#641 Villagers' animations play whole: Sebastian's smoking and 21 others were cut short.",
+            "#640 Co-op: a farmhand's machine-made items (targeted bait, wines, dyed clothes, forged tools) no longer…",
+            "#639 Crab pots: the lid opens and closes when baited or emptied, and the baited and full pots show their own…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.1.286",
           "tag": "v0.1.286",
           "publishedAt": "2026-12-24T22:54:27Z",
@@ -685,38 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.283",
-          "tag": "v0.1.283",
-          "publishedAt": "2026-12-24T00:21:31Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.283",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#625 Language button on the title screen (bottom right, as in the original): pick another language and the…",
-            "#623 With \"Run (B: walk)\" the farmer now always runs, however far the circle pad is pushed, as the…",
-            "This version converts the game files again once (only the interface, quick)."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.282",
-          "tag": "v0.1.282",
-          "publishedAt": "2026-12-23T22:05:18Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.282",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#627 A Slime Incubator placed in the Slime Hutch hatches its slime instead of giving the egg back.",
-            "#627 Less lag on the farm from 17:00 while the animals walk home (it was worst on the Old 3DS).",
-            "#628 An empty crab pot (no bait) can be picked up with A again."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4058,
+      "stars": 4057,
       "releases": [
         {
           "kind": "commit",
@@ -860,8 +860,40 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 333,
+      "stars": 334,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.78.1",
+          "tag": "v0.78.1",
+          "publishedAt": "2026-12-25T15:38:18Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.78.1",
+          "title": "pokeldn v0.78.1",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Mods page: every mod icon is now a pixel cartridge in the mod's color.",
+            "Board updates: the Session panel on Games says when a firmware update is ready for your board.",
+            "Installing firmware: the progress stays on one line instead of filling the log."
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.78.0",
+          "tag": "v0.78.0",
+          "publishedAt": "2026-12-25T11:45:47Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.78.0",
+          "title": "pokeldn v0.78.0",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "FireRed and LeafGreen mods: a new Mods page sends programs that run inside the game. DOOM, Linux, Kanto 3D",
+            "Roaming Pokemon: wild Pokemon walk about in the grass, caves and water; walk into one to battle it.",
+            "Minecraft: mine, craft and build on the map."
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.77.0",
@@ -906,38 +938,6 @@ window.REPO_PULSE_UPDATES = {
             "Bad Apple!! in FireRed and LeafGreen defaults to HQ: the app's Bad Apple!! Mystery Gift preset",
             "Sword/Shield LAN mode (Wi-Fi, no board) on non-/24 networks: LanHostTransport, hostaddress",
             "M5Stack Atom Echo firmware (pokeldn-radio-atomecho.bin): a dedicated classic ESP32 radio build"
-          ],
-          "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.74.0",
-          "tag": "v0.74.0",
-          "publishedAt": "2026-12-23T08:22:31Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.74.0",
-          "title": "pokeldn v0.74.0",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Kanto 3D in FireRed and LeafGreen: a new Mystery Gift preset shows any map in 3D, from the game's own",
-            "DOOM is quicker to send, about 40 minutes instead of 98, and starts from the game console in your room",
-            "A long transfer that is cut can resume more often: when a ROM such as Emerald is being streamed, the way…"
-          ],
-          "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.73.0",
-          "tag": "v0.73.0",
-          "publishedAt": "2026-12-22T13:48:06Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.73.0",
-          "title": "pokeldn v0.73.0",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "DOOM in FireRed and LeafGreen: a new Mystery Gift preset sends playable DOOM (GBADoom with the",
-            "Once it is sent, save, talk to Mom in Pallet Town and answer YES to restart into DOOM. Close the game",
-            "DOOM never writes to your Pokemon save, so it cannot keep its own saves. The gift itself saves once, as"
           ],
           "author": "Decryptu",
           "prerelease": false
@@ -1362,7 +1362,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8917,
+      "stars": 8922,
       "releases": [
         {
           "kind": "release",
@@ -1964,7 +1964,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18617,
+      "stars": 18619,
       "releases": [
         {
           "kind": "release",
