@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-25T05:10:55+08:00",
+    "updatedAt": "2026-12-25T10:16:50+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -636,8 +636,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 282,
+      "stars": 283,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.286",
+          "tag": "v0.1.286",
+          "publishedAt": "2026-12-24T22:54:27Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.286",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "Co-op: the Town Key, Club Card, Special Charm, Magic Ink, Dark Talisman and Magnifying Glass belong to the…",
+            "Events that need a letter wait until it has been read, not just sent.",
+            "Friendship from events follows the usual limits and bonuses."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.285",
@@ -701,22 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.281",
-          "tag": "v0.1.281",
-          "publishedAt": "2026-12-23T16:57:15Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.281",
-          "title": "",
-          "summary": "The game converts part of its data again once after updating (a minute or two).",
-          "highlights": [
-            "#621 Extra map layers drawn as in the original: the wall's edge in Sebastian's room covers the decorations…",
-            "#622 Pierre's counter strip takes its color from the game's own sprite, so recolor mods change it too.",
-            "#621 Las capas extra de los mapas se dibujan como en el original: el borde de la pared del cuarto de…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4051,
+      "stars": 4053,
       "releases": [
         {
           "kind": "commit",
@@ -1342,7 +1342,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PokeRNGPilot",
       "description": "",
       "language": "C#",
-      "stars": 2,
+      "stars": 3,
       "releases": [
         {
           "kind": "release",
@@ -1362,7 +1362,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8910,
+      "stars": 8911,
       "releases": [
         {
           "kind": "release",
@@ -1450,7 +1450,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7008,
+      "stars": 7009,
       "releases": [
         {
           "kind": "release",
@@ -1616,7 +1616,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5344,
+      "stars": 5346,
       "releases": [
         {
           "kind": "release",
