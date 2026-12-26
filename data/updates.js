@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-26T05:11:42+08:00",
+    "updatedAt": "2026-12-26T10:07:05+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2713,
+      "stars": 2714,
       "releases": [
         {
           "kind": "release",
@@ -640,6 +640,54 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.1.291",
+          "tag": "v0.1.291",
+          "publishedAt": "2026-12-26T01:39:22Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.291",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#645 The Reaching enchantment's extra charge on the hoe and watering can now covers the 5x5 square, as in…",
+            "#645 La carga extra del encantamiento Reaching en la azada y la regadera ahora cubre el cuadrado de 5x5…",
+            "#645 A carga extra do encantamento Alcance na enxada e no regador agora cobre o quadrado 5x5, como no…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.290",
+          "tag": "v0.1.290",
+          "publishedAt": "2026-12-26T00:28:08Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.290",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#643 Co-op: when the connection drops, the farmhand can reconnect to the same farm (A) instead of the game…",
+            "#643 Co-op with separate wallets: what a farmhand put in the shipping bin is no longer lost if they…",
+            "#643 Co-op: cuando se corta la conexión, el invitado puede reconectarse a la misma granja (A) en vez de que…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.289",
+          "tag": "v0.1.289",
+          "publishedAt": "2026-12-25T22:38:43Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.289",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#640 #644 Co-op: the cabin's porch can be walked on again, so its door can be reached and entered. A…",
+            "#640 #644 Co-op: el porche de la cabaña se puede pisar de nuevo, así que se llega a la puerta y se entra. No…",
+            "#640 #644 Co-op: a varanda da cabana pode ser pisada de novo, então dá para chegar à porta e entrar. Não é…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.1.288",
           "tag": "v0.1.288",
           "publishedAt": "2026-12-25T20:07:30Z",
@@ -669,54 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.286",
-          "tag": "v0.1.286",
-          "publishedAt": "2026-12-24T22:54:27Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.286",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "Co-op: the Town Key, Club Card, Special Charm, Magic Ink, Dark Talisman and Magnifying Glass belong to the…",
-            "Events that need a letter wait until it has been read, not just sent.",
-            "Friendship from events follows the usual limits and bonuses."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.285",
-          "tag": "v0.1.285",
-          "publishedAt": "2026-12-24T21:09:44Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.285",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "Co-op: a farmhand's recipes cooked, items crafted, fish caught, Collections counts, secret notes and…",
-            "Letters were lost when the mailbox had 16 or tomorrow's had 8 (Willy's Stardrop letter, recipes...). Now…",
-            "After some heart events the villager says the line the event leaves; some villagers are away for the rest of…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.284",
-          "tag": "v0.1.284",
-          "publishedAt": "2026-12-24T19:29:06Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.284",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#633 Fishing animations as in the original: charging, the cast, waiting, reeling (with the shake while A is…",
-            "#630 Penny's 14-heart event no longer crashes the console.",
-            "#636 Co-op: the guest sees the host's farm type, name and bundles."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4057,
+      "stars": 4059,
       "releases": [
         {
           "kind": "commit",
@@ -864,6 +864,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.78.2",
+          "tag": "v0.78.2",
+          "publishedAt": "2026-12-25T22:59:53Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.78.2",
+          "title": "pokeldn v0.78.2",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Plugins on Windows now displays the USB Wi-Fi adapter picker correctly. In narrow windows,",
+            "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder.",
+            "macOS: the app is unsigned, so the first launch is blocked. Open it once and close the warning,"
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.78.1",
           "tag": "v0.78.1",
           "publishedAt": "2026-12-25T15:38:18Z",
@@ -922,22 +938,6 @@ window.REPO_PULSE_UPDATES = {
             "Linux in FireRed and LeafGreen: the app now offers Linux 7.4 with a BusyBox shell and an on-screen",
             "Long trade queues are no longer cut off: a session closed a fixed time after Start, 15 minutes for",
             "Scarlet/Violet trade that loads forever: after a Pokemon was offered and taken back, the console"
-          ],
-          "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.75.0",
-          "tag": "v0.75.0",
-          "publishedAt": "2026-12-23T15:35:15Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.75.0",
-          "title": "pokeldn v0.75.0",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Bad Apple!! in FireRed and LeafGreen defaults to HQ: the app's Bad Apple!! Mystery Gift preset",
-            "Sword/Shield LAN mode (Wi-Fi, no board) on non-/24 networks: LanHostTransport, hostaddress",
-            "M5Stack Atom Echo firmware (pokeldn-radio-atomecho.bin): a dedicated classic ESP32 radio build"
           ],
           "author": "Decryptu",
           "prerelease": false
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9839,
+      "stars": 9840,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5533,
+      "stars": 5534,
       "releases": [
         {
           "kind": "release",
@@ -1362,7 +1362,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8922,
+      "stars": 8925,
       "releases": [
         {
           "kind": "release",
@@ -1450,7 +1450,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7010,
+      "stars": 7011,
       "releases": [
         {
           "kind": "release",
@@ -1964,7 +1964,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18619,
+      "stars": 18621,
       "releases": [
         {
           "kind": "release",
