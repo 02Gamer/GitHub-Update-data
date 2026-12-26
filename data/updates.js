@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-26T18:52:40+08:00",
+    "updatedAt": "2026-12-27T03:59:16+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4207,
+      "stars": 4208,
       "releases": [
         {
           "kind": "release",
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2714,
+      "stars": 2715,
       "releases": [
         {
           "kind": "release",
@@ -504,6 +504,42 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "commit",
+          "version": "3db0278",
+          "tag": "3db0278d00421e94a07cfad5af3ff4aff157d54d",
+          "publishedAt": "2026-12-26T15:28:07Z",
+          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/3db0278d00421e94a07cfad5af3ff4aff157d54d",
+          "title": "DPPt Starters: account for moving NPCs in Platinum (#512)",
+          "summary": "",
+          "highlights": [],
+          "author": "ShinySylveon04",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "a711b98",
+          "tag": "a711b9845636ccbc877f9393cc9d3cda68a3197b",
+          "publishedAt": "2026-12-26T15:13:12Z",
+          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/a711b9845636ccbc877f9393cc9d3cda68a3197b",
+          "title": "Find seeds with Chatot",
+          "summary": "",
+          "highlights": [],
+          "author": "zaksabeast",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "792a519",
+          "tag": "792a51923a5d024b869f2d6bb821b05aa98eec90",
+          "publishedAt": "2026-12-26T14:54:40Z",
+          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/792a51923a5d024b869f2d6bb821b05aa98eec90",
+          "title": "Add friendship checker seed method",
+          "summary": "",
+          "highlights": [],
+          "author": "zaksabeast",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
           "version": "b48df40",
           "tag": "b48df401b69b583ba9d0abbb3aff70fb04592189",
           "publishedAt": "2026-12-24T15:53:26Z",
@@ -524,42 +560,6 @@ window.REPO_PULSE_UPDATES = {
           "summary": "",
           "highlights": [],
           "author": "fiaskotto",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "fe8397d",
-          "tag": "fe8397da0949cf1c13c798d516600bf6812387c9",
-          "publishedAt": "2026-12-24T15:34:29Z",
-          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/fe8397da0949cf1c13c798d516600bf6812387c9",
-          "title": "Update guide data",
-          "summary": "",
-          "highlights": [],
-          "author": "zaksabeast",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "93a00ae",
-          "tag": "93a00ae0422951335836c8c860b07e4067a1c0c1",
-          "publishedAt": "2026-12-20T13:14:41Z",
-          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/93a00ae0422951335836c8c860b07e4067a1c0c1",
-          "title": "Emerald held egg: account for live battery in PokeNav calls (#507)",
-          "summary": "",
-          "highlights": [],
-          "author": "ShinySylveon04",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "af8c88a",
-          "tag": "af8c88ac6095ac3861c84b774d5dd3c2aad8e39d",
-          "publishedAt": "2026-12-19T13:00:07Z",
-          "url": "https://github.com/zaksabeast/PokemonRNGGuides/commit/af8c88ac6095ac3861c84b774d5dd3c2aad8e39d",
-          "title": "Fix map marker anchoring",
-          "summary": "",
-          "highlights": [],
-          "author": "zaksabeast",
           "prerelease": false
         }
       ]
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4061,
+      "stars": 4064,
       "releases": [
         {
           "kind": "commit",
@@ -860,8 +860,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 335,
+      "stars": 338,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.80.0",
+          "tag": "v0.80.0",
+          "publishedAt": "2026-12-26T11:44:03Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.80.0",
+          "title": "pokeldn v0.80.0",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Safer plugins: a running plugin can no longer change another plugin, add files that start with your",
+            "Plugin sources: a plugin from the built-in source installs only if its author's key signed it.",
+            "Safer mods: a FireRed/LeafGreen mod that seems to write to the save memory itself shows a red warning, and an"
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.79.1",
@@ -922,22 +938,6 @@ window.REPO_PULSE_UPDATES = {
             "FireRed and LeafGreen mods: a new Mods page sends programs that run inside the game. DOOM, Linux, Kanto 3D",
             "Roaming Pokemon: wild Pokemon walk about in the grass, caves and water; walk into one to battle it.",
             "Minecraft: mine, craft and build on the map."
-          ],
-          "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.77.0",
-          "tag": "v0.77.0",
-          "publishedAt": "2026-12-24T15:04:30Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.77.0",
-          "title": "pokeldn v0.77.0",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Scarlet/Violet Tera Raids, served battle: with the Tera Raid battle server plugin 1.0.0 (Plugins, Browse)…",
-            "For plugin authors: plugin API 1.15. A battle server can choose the moves of the Pokemon the app plays.",
-            "Documentation: the protocol pages describe how Tera Raid battles work in full, and state facts only."
           ],
           "author": "Decryptu",
           "prerelease": false
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9841,
+      "stars": 9842,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5534,
+      "stars": 5535,
       "releases": [
         {
           "kind": "release",
@@ -1366,7 +1366,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8925,
+      "stars": 8928,
       "releases": [
         {
           "kind": "release",
@@ -1968,7 +1968,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18624,
+      "stars": 18627,
       "releases": [
         {
           "kind": "release",
