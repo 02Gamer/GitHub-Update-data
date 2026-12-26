@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-26T10:07:05+08:00",
+    "updatedAt": "2026-12-26T18:52:40+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4059,
+      "stars": 4061,
       "releases": [
         {
           "kind": "commit",
@@ -860,8 +860,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 334,
+      "stars": 335,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.79.1",
+          "tag": "v0.79.1",
+          "publishedAt": "2026-12-26T08:36:24Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.79.1",
+          "title": "pokeldn v0.79.1",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Ruby and Sapphire Switch build and save restore: tools/rse/rubyswitchbuild.py and",
+            "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder.",
+            "macOS: the app is unsigned, so the first launch is blocked. Open it once and close the warning,"
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.78.2",
@@ -922,22 +938,6 @@ window.REPO_PULSE_UPDATES = {
             "Scarlet/Violet Tera Raids, served battle: with the Tera Raid battle server plugin 1.0.0 (Plugins, Browse)…",
             "For plugin authors: plugin API 1.15. A battle server can choose the moves of the Pokemon the app plays.",
             "Documentation: the protocol pages describe how Tera Raid battles work in full, and state facts only."
-          ],
-          "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.76.0",
-          "tag": "v0.76.0",
-          "publishedAt": "2026-12-24T12:27:48Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.76.0",
-          "title": "pokeldn v0.76.0",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Linux in FireRed and LeafGreen: the app now offers Linux 7.4 with a BusyBox shell and an on-screen",
-            "Long trade queues are no longer cut off: a session closed a fixed time after Start, 15 minutes for",
-            "Scarlet/Violet trade that loads forever: after a Pokemon was offered and taken back, the console"
           ],
           "author": "Decryptu",
           "prerelease": false
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9840,
+      "stars": 9841,
       "releases": [
         {
           "kind": "commit",
@@ -1342,7 +1342,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PokeRNGPilot",
       "description": "",
       "language": "C#",
-      "stars": 3,
+      "stars": 4,
       "releases": [
         {
           "kind": "release",
@@ -1351,8 +1351,12 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-12-24T06:11:37Z",
           "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.1",
           "title": "PokeRNGPilot v0.1",
-          "summary": "该项目发布了新版本 v0.1，完整变更请查看 GitHub 发布说明。",
-          "highlights": [],
+          "summary": "下载 PokeRNGPilot-v0.1-Windows-x64.zip，完整解压后运行 PokeRNGPilot.exe，添加自己的 ROM 即可。压缩包已包含模拟器。",
+          "highlights": [
+            "GBA、NDS 支持 TID/SID、定点、野生、孵化和捕捉乱数。",
+            "红宝石、蓝宝石可以用 TID/SID 反查启动日期。红蓝绿宝石还支持宝可病毒乱数和丑丑鱼钓点查询。",
+            "圆形竞技场和 XD 暗之旋风支持 TID/SID、定点乱数和暗影队伍查询。XD 的 Poké Spot 仍需手动投食。"
+          ],
           "author": "github-actions[bot]",
           "prerelease": false
         }
@@ -1450,7 +1454,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7011,
+      "stars": 7013,
       "releases": [
         {
           "kind": "release",
@@ -1616,7 +1620,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5349,
+      "stars": 5350,
       "releases": [
         {
           "kind": "release",
@@ -1964,7 +1968,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18621,
+      "stars": 18624,
       "releases": [
         {
           "kind": "release",
