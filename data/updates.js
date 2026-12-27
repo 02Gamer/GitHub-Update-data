@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-27T09:17:17+08:00",
+    "updatedAt": "2026-12-27T19:00:32+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -640,6 +640,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.1.294",
+          "tag": "v0.1.294",
+          "publishedAt": "2026-12-27T05:14:17Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.294",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#647 Co-op: a mine floor stays as it was while the other farmer is on it or deeper, as in the original (same…",
+            "#647 Co-op: the farmhand can use the minecarts the day after the boiler room is done (they stayed out of…",
+            "#647 Co-op: Willy's boat parts and Joja purchases made by the farmhand are no longer lost."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.1.293",
           "tag": "v0.1.293",
           "publishedAt": "2026-12-26T23:28:48Z",
@@ -701,22 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.289",
-          "tag": "v0.1.289",
-          "publishedAt": "2026-12-25T22:38:43Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.289",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#640 #644 Co-op: the cabin's porch can be walked on again, so its door can be reached and entered. A…",
-            "#640 #644 Co-op: el porche de la cabaña se puede pisar de nuevo, así que se llega a la puerta y se entra. No…",
-            "#640 #644 Co-op: a varanda da cabana pode ser pisada de novo, então dá para chegar à porta e entrar. Não é…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4064,
+      "stars": 4069,
       "releases": [
         {
           "kind": "commit",
@@ -860,8 +860,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 338,
+      "stars": 339,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.82.0",
+          "tag": "v0.82.0",
+          "publishedAt": "2026-12-27T08:06:52Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.82.0",
+          "title": "pokeldn v0.82.0",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Shiny chain, an option of the Roaming Pokemon and Quality of Life mods: beat or catch the same species again…",
+            "No wild Pokemon, an option of the Kanto 3D and Minecraft mods: nothing attacks while you look around or build.",
+            "Roaming Pokemon and Kanto 3D no longer switch off the small mods sent before them, such as Nuzlocke or…"
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.81.1",
@@ -920,22 +936,6 @@ window.REPO_PULSE_UPDATES = {
           "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
           "highlights": [
             "Ruby and Sapphire Switch build and save restore: tools/rse/rubyswitchbuild.py and",
-            "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder.",
-            "macOS: the app is unsigned, so the first launch is blocked. Open it once and close the warning,"
-          ],
-          "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.78.2",
-          "tag": "v0.78.2",
-          "publishedAt": "2026-12-25T22:59:53Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.78.2",
-          "title": "pokeldn v0.78.2",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Plugins on Windows now displays the USB Wi-Fi adapter picker correctly. In narrow windows,",
             "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder.",
             "macOS: the app is unsigned, so the first launch is blocked. Open it once and close the warning,"
           ],
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9845,
+      "stars": 9846,
       "releases": [
         {
           "kind": "commit",
@@ -1366,7 +1366,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8931,
+      "stars": 8933,
       "releases": [
         {
           "kind": "release",
@@ -1454,7 +1454,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7013,
+      "stars": 7015,
       "releases": [
         {
           "kind": "release",
@@ -1968,7 +1968,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18627,
+      "stars": 18628,
       "releases": [
         {
           "kind": "release",
