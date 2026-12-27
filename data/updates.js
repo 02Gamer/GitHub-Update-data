@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-27T19:00:32+08:00",
+    "updatedAt": "2026-12-28T04:28:48+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -636,8 +636,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 284,
+      "stars": 283,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.295",
+          "tag": "v0.1.295",
+          "publishedAt": "2026-12-27T18:46:03Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.295",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#647 Birdie's portrait shows in her dialogue, and her photograph is given once.",
+            "#650 Giant Powdermelon and giant Qi Fruit drawn as in the original.",
+            "#651 The Preserves Jar makes Caviar only from Sturgeon roe (not from Sturgeon bait)."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.294",
@@ -701,22 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.290",
-          "tag": "v0.1.290",
-          "publishedAt": "2026-12-26T00:28:08Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.290",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#643 Co-op: when the connection drops, the farmhand can reconnect to the same farm (A) instead of the game…",
-            "#643 Co-op with separate wallets: what a farmhand put in the shipping bin is no longer lost if they…",
-            "#643 Co-op: cuando se corta la conexión, el invitado puede reconectarse a la misma granja (A) en vez de que…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4069,
+      "stars": 4071,
       "releases": [
         {
           "kind": "commit",
@@ -860,7 +860,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 339,
+      "stars": 342,
       "releases": [
         {
           "kind": "release",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9846,
+      "stars": 9848,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5536,
+      "stars": 5539,
       "releases": [
         {
           "kind": "release",
@@ -1342,7 +1342,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PokeRNGPilot",
       "description": "",
       "language": "C#",
-      "stars": 5,
+      "stars": 6,
       "releases": [
         {
           "kind": "release",
@@ -1366,7 +1366,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8933,
+      "stars": 8936,
       "releases": [
         {
           "kind": "release",
@@ -1454,7 +1454,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7015,
+      "stars": 7017,
       "releases": [
         {
           "kind": "release",
@@ -1620,7 +1620,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5350,
+      "stars": 5351,
       "releases": [
         {
           "kind": "release",
@@ -1968,7 +1968,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18628,
+      "stars": 18631,
       "releases": [
         {
           "kind": "release",
