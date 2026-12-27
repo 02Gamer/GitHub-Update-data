@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-27T03:59:16+08:00",
+    "updatedAt": "2026-12-27T09:17:17+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -636,8 +636,40 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 283,
+      "stars": 284,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.293",
+          "tag": "v0.1.293",
+          "publishedAt": "2026-12-26T23:28:48Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.293",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#648 Twenty save slots (the list scrolls), each showing the farmer as dressed and the time played, as in the…",
+            "#648 A music button on the title screen (bottom left) mutes the music or turns it back on, as in the original.",
+            "#646 Co-op: you see the other farmer's rod, line, bobber and catch while they fish."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.292",
+          "tag": "v0.1.292",
+          "publishedAt": "2026-12-26T21:37:22Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.292",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#647 Willy's boat: the hull and the anchor answer A from the tile below or beside, as in the original.",
+            "#647 Fish ponds now take a sign: the Sign of the Vessel or any sign dropped in, shown with the fish and its…",
+            "#647 A placed Sewing Machine opens tailoring, and boots can take another pair's stats (look of the first…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.291",
@@ -682,38 +714,6 @@ window.REPO_PULSE_UPDATES = {
             "#640 #644 Co-op: the cabin's porch can be walked on again, so its door can be reached and entered. A…",
             "#640 #644 Co-op: el porche de la cabaña se puede pisar de nuevo, así que se llega a la puerta y se entra. No…",
             "#640 #644 Co-op: a varanda da cabana pode ser pisada de novo, então dá para chegar à porta e entrar. Não é…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.288",
-          "tag": "v0.1.288",
-          "publishedAt": "2026-12-25T20:07:30Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.288",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#644 Co-op: a farmhand can sleep in their own cabin's bed.",
-            "#643 Co-op: a farmhand who reconnects keeps separate wallets and their own money; their backpack is kept up…",
-            "#644 Co-op: el invitado puede dormir en la cama de su cabaña."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.287",
-          "tag": "v0.1.287",
-          "publishedAt": "2026-12-25T18:19:21Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.287",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#641 Villagers' animations play whole: Sebastian's smoking and 21 others were cut short.",
-            "#640 Co-op: a farmhand's machine-made items (targeted bait, wines, dyed clothes, forged tools) no longer…",
-            "#639 Crab pots: the lid opens and closes when baited or emptied, and the baited and full pots show their own…"
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
@@ -864,6 +864,38 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.81.1",
+          "tag": "v0.81.1",
+          "publishedAt": "2026-12-26T21:22:38Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.81.1",
+          "title": "pokeldn v0.81.1",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Scrolling on Windows, macOS and Linux: when a box reaches its top or bottom, the same swipe or wheel turn…",
+            "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder.",
+            "macOS: the app is unsigned, so the first launch is blocked. Open it once and close the warning,"
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.81.0",
+          "tag": "v0.81.0",
+          "publishedAt": "2026-12-26T20:12:20Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.81.0",
+          "title": "pokeldn v0.81.0",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Sending mods is fixed: small FireRed/LeafGreen mods, such as Nuzlocke, Randomizer and Quality of Life, and",
+            "Survivors, a new mod for FireRed and LeafGreen: your first Pokemon holds out for ten minutes against waves of",
+            "Mods page: Minecraft, Roaming Pokemon and Linux have pictures, and DOOM a second one."
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.80.0",
           "tag": "v0.80.0",
           "publishedAt": "2026-12-26T11:44:03Z",
@@ -906,38 +938,6 @@ window.REPO_PULSE_UPDATES = {
             "Plugins on Windows now displays the USB Wi-Fi adapter picker correctly. In narrow windows,",
             "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder.",
             "macOS: the app is unsigned, so the first launch is blocked. Open it once and close the warning,"
-          ],
-          "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.78.1",
-          "tag": "v0.78.1",
-          "publishedAt": "2026-12-25T15:38:18Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.78.1",
-          "title": "pokeldn v0.78.1",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Mods page: every mod icon is now a pixel cartridge in the mod's color.",
-            "Board updates: the Session panel on Games says when a firmware update is ready for your board.",
-            "Installing firmware: the progress stays on one line instead of filling the log."
-          ],
-          "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.78.0",
-          "tag": "v0.78.0",
-          "publishedAt": "2026-12-25T11:45:47Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.78.0",
-          "title": "pokeldn v0.78.0",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "FireRed and LeafGreen mods: a new Mods page sends programs that run inside the game. DOOM, Linux, Kanto 3D",
-            "Roaming Pokemon: wild Pokemon walk about in the grass, caves and water; walk into one to battle it.",
-            "Minecraft: mine, craft and build on the map."
           ],
           "author": "Decryptu",
           "prerelease": false
@@ -1036,7 +1036,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PokeFinder",
       "description": "Cross platform Pokémon RNG tool",
       "language": "C++",
-      "stars": 496,
+      "stars": 497,
       "releases": [
         {
           "kind": "release",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9842,
+      "stars": 9845,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5535,
+      "stars": 5536,
       "releases": [
         {
           "kind": "release",
@@ -1342,7 +1342,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PokeRNGPilot",
       "description": "",
       "language": "C#",
-      "stars": 4,
+      "stars": 5,
       "releases": [
         {
           "kind": "release",
@@ -1366,7 +1366,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8928,
+      "stars": 8931,
       "releases": [
         {
           "kind": "release",
