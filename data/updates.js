@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-28T04:28:48+08:00",
+    "updatedAt": "2026-12-28T09:59:11+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4208,
+      "stars": 4210,
       "releases": [
         {
           "kind": "release",
@@ -640,6 +640,38 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.1.297",
+          "tag": "v0.1.297",
+          "publishedAt": "2026-12-28T00:33:42Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.297",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#657 Reading a book plays the original animation: arms up, the book over the head and the rainbow stars at…",
+            "#658 The spouse stands next to you at the Dance of the Moonlight Jellies.",
+            "#658 Villagers stop and face you for a while when you talk to them; one blocked by you waits, shows an emote…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.296",
+          "tag": "v0.1.296",
+          "publishedAt": "2026-12-27T20:28:55Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.296",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#656 The slingshot now uses ammo attached to it, as in the original: drop stones, ore, coal, explosive ammo…",
+            "#656 Co-op: animals bought by the farmhand are no longer lost (they were charged and gone the next day).",
+            "#656 Co-op: buildings built or upgraded by the farmhand reach the host and stay."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.1.295",
           "tag": "v0.1.295",
           "publishedAt": "2026-12-27T18:46:03Z",
@@ -682,38 +714,6 @@ window.REPO_PULSE_UPDATES = {
             "#648 Twenty save slots (the list scrolls), each showing the farmer as dressed and the time played, as in the…",
             "#648 A music button on the title screen (bottom left) mutes the music or turns it back on, as in the original.",
             "#646 Co-op: you see the other farmer's rod, line, bobber and catch while they fish."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.292",
-          "tag": "v0.1.292",
-          "publishedAt": "2026-12-26T21:37:22Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.292",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#647 Willy's boat: the hull and the anchor answer A from the tile below or beside, as in the original.",
-            "#647 Fish ponds now take a sign: the Sign of the Vessel or any sign dropped in, shown with the fish and its…",
-            "#647 A placed Sewing Machine opens tailoring, and boots can take another pair's stats (look of the first…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.291",
-          "tag": "v0.1.291",
-          "publishedAt": "2026-12-26T01:39:22Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.291",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#645 The Reaching enchantment's extra charge on the hoe and watering can now covers the 5x5 square, as in…",
-            "#645 La carga extra del encantamiento Reaching en la azada y la regadera ahora cubre el cuadrado de 5x5…",
-            "#645 A carga extra do encantamento Alcance na enxada e no regador agora cobre o quadrado 5x5, como no…"
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
@@ -860,7 +860,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 342,
+      "stars": 344,
       "releases": [
         {
           "kind": "release",
@@ -1119,8 +1119,32 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9848,
+      "stars": 9850,
       "releases": [
+        {
+          "kind": "commit",
+          "version": "e050be4",
+          "tag": "e050be4b4a8efdabaefdc74c48152f262be585ca",
+          "publishedAt": "2026-12-28T00:39:58Z",
+          "url": "https://github.com/Finb/Bark/commit/e050be4b4a8efdabaefdc74c48152f262be585ca",
+          "title": "add Traditional Chinese (zh-Hant) localization (#400)",
+          "summary": "",
+          "highlights": [],
+          "author": "Hermeslien",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "b0545e8",
+          "tag": "b0545e8f42fa8a1155ab83d211e5cc05de721fc9",
+          "publishedAt": "2026-12-28T00:39:05Z",
+          "url": "https://github.com/Finb/Bark/commit/b0545e8f42fa8a1155ab83d211e5cc05de721fc9",
+          "title": "Add Vietnamese localization for Bark (#403)",
+          "summary": "",
+          "highlights": [],
+          "author": "nguyenhuy158",
+          "prerelease": false
+        },
         {
           "kind": "commit",
           "version": "7030231",
@@ -1152,30 +1176,6 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-12-15T08:38:03Z",
           "url": "https://github.com/Finb/Bark/commit/7c18dffafa356b631d617b7304b2f10d7e5471d8",
           "title": "add group pinning support",
-          "summary": "",
-          "highlights": [],
-          "author": "Finb",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "4fbac54",
-          "tag": "4fbac547ba1a537557955ee950d250c48154c34d",
-          "publishedAt": "2026-12-09T07:35:36Z",
-          "url": "https://github.com/Finb/Bark/commit/4fbac547ba1a537557955ee950d250c48154c34d",
-          "title": "移除不必要的依赖",
-          "summary": "",
-          "highlights": [],
-          "author": "Finb",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "ce75ef0",
-          "tag": "ce75ef0ed6922c998e9de6a5791f4a246e38a77c",
-          "publishedAt": "2026-12-09T07:17:57Z",
-          "url": "https://github.com/Finb/Bark/commit/ce75ef0ed6922c998e9de6a5791f4a246e38a77c",
-          "title": "升级依赖",
           "summary": "",
           "highlights": [],
           "author": "Finb",
@@ -1366,7 +1366,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8936,
+      "stars": 8939,
       "releases": [
         {
           "kind": "release",
@@ -1454,7 +1454,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7017,
+      "stars": 7019,
       "releases": [
         {
           "kind": "release",
