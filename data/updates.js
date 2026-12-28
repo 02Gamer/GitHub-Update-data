@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-28T09:59:11+08:00",
+    "updatedAt": "2026-12-28T20:54:04+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -636,7 +636,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 283,
+      "stars": 284,
       "releases": [
         {
           "kind": "release",
@@ -724,15 +724,15 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4071,
+      "stars": 4075,
       "releases": [
         {
           "kind": "commit",
-          "version": "a9f0879",
-          "tag": "a9f0879791e895b24bf1f8baca0b8ae1cca4fac9",
-          "publishedAt": "2026-12-02T12:21:54Z",
-          "url": "https://github.com/mtvpls/MoonTVPlus/commit/a9f0879791e895b24bf1f8baca0b8ae1cca4fac9",
-          "title": "227.2.0",
+          "version": "053928e",
+          "tag": "053928e83d1b33bb0c3ffd988258131bf8a0d252",
+          "publishedAt": "2026-12-28T12:12:49Z",
+          "url": "https://github.com/mtvpls/MoonTVPlus/commit/053928e83d1b33bb0c3ffd988258131bf8a0d252",
+          "title": "v228",
           "summary": "",
           "highlights": [],
           "author": "mtvpls",
@@ -740,11 +740,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "af00f15",
-          "tag": "af00f15886b409e6818b61c17e76e3764a032013",
-          "publishedAt": "2026-12-02T12:11:51Z",
-          "url": "https://github.com/mtvpls/MoonTVPlus/commit/af00f15886b409e6818b61c17e76e3764a032013",
-          "title": "修复bangumi-proxy.worker.js过早加载",
+          "version": "88255bc",
+          "tag": "88255bcec0f5e759183239e99e4a03473bc07030",
+          "publishedAt": "2026-12-28T08:28:06Z",
+          "url": "https://github.com/mtvpls/MoonTVPlus/commit/88255bcec0f5e759183239e99e4a03473bc07030",
+          "title": "调整登录注册页面元素间距",
           "summary": "",
           "highlights": [],
           "author": "mtvpls",
@@ -752,11 +752,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "f77f366",
-          "tag": "f77f366d9520f06fa14238bcba597e91f1518708",
-          "publishedAt": "2026-12-02T09:02:57Z",
-          "url": "https://github.com/mtvpls/MoonTVPlus/commit/f77f366d9520f06fa14238bcba597e91f1518708",
-          "title": "时刻表数据源增加自动",
+          "version": "92bb67f",
+          "tag": "92bb67ffb1c8625b08329a889e7286f8f49b6d4f",
+          "publishedAt": "2026-12-25T14:22:56Z",
+          "url": "https://github.com/mtvpls/MoonTVPlus/commit/92bb67ffb1c8625b08329a889e7286f8f49b6d4f",
+          "title": "增加只搜tvbox",
           "summary": "",
           "highlights": [],
           "author": "mtvpls",
@@ -764,11 +764,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "1b59c0e",
-          "tag": "1b59c0ec1be91c0ac75b45dfafb97d45cdad2de8",
-          "publishedAt": "2026-12-02T08:32:49Z",
-          "url": "https://github.com/mtvpls/MoonTVPlus/commit/1b59c0ec1be91c0ac75b45dfafb97d45cdad2de8",
-          "title": "新增两个时刻表数据源",
+          "version": "0f5ca47",
+          "tag": "0f5ca47547eb66aad73e6a526b16119d35c89104",
+          "publishedAt": "2026-12-18T17:00:32Z",
+          "url": "https://github.com/mtvpls/MoonTVPlus/commit/0f5ca47547eb66aad73e6a526b16119d35c89104",
+          "title": "恢复turso-migrate工作流以备其他部署方式使用",
           "summary": "",
           "highlights": [],
           "author": "mtvpls",
@@ -776,11 +776,11 @@ window.REPO_PULSE_UPDATES = {
         },
         {
           "kind": "commit",
-          "version": "0be3fd8",
-          "tag": "0be3fd8afad9bc561cd1de4b8b60d7be64b50609",
-          "publishedAt": "2026-11-28T02:52:08Z",
-          "url": "https://github.com/mtvpls/MoonTVPlus/commit/0be3fd8afad9bc561cd1de4b8b60d7be64b50609",
-          "title": "tvbox桥接源关闭时移除视频源和直播源",
+          "version": "d0cdac9",
+          "tag": "d0cdac931df72ef3b966c0b3091937403df9fa92",
+          "publishedAt": "2026-12-18T14:39:45Z",
+          "url": "https://github.com/mtvpls/MoonTVPlus/commit/d0cdac931df72ef3b966c0b3091937403df9fa92",
+          "title": "修复搜索结果传递问题",
           "summary": "",
           "highlights": [],
           "author": "mtvpls",
@@ -860,7 +860,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 344,
+      "stars": 347,
       "releases": [
         {
           "kind": "release",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5539,
+      "stars": 5540,
       "releases": [
         {
           "kind": "release",
@@ -1346,6 +1346,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.2",
+          "tag": "v0.2",
+          "publishedAt": "2026-12-28T02:14:20Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.2",
+          "title": "PokeRNGPilot v0.2",
+          "summary": "下载 PokeRNGPilot-v0.2-Windows-x64.zip，解压到新目录后运行 PokeRNGPilot.exe。升级前请备份原目录中的 ROM 和存档。",
+          "highlights": [
+            "GBA 和 NDS 战斗面板已接入。可以在战斗中切换队员和对手，查看招式打击面、属性相性、天气及场上状态，从图鉴反查招式、特性、道路和训练家队伍。",
+            "圆形竞技场和 XD 暗之旋风新增训练家、再战队伍及暗影招式资料。第六、七世代补充了当前位置、队伍和游戏统计。",
+            "韩版黑、白、黑 2、白 2 暂不读取天气、重力及空间效果。队伍和对手仍可查看。"
+          ],
+          "author": "github-actions[bot]",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.1",
           "tag": "v0.1",
           "publishedAt": "2026-12-24T06:11:37Z",
@@ -1366,7 +1382,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8939,
+      "stars": 8942,
       "releases": [
         {
           "kind": "release",
@@ -1620,7 +1636,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5351,
+      "stars": 5355,
       "releases": [
         {
           "kind": "release",
@@ -1780,6 +1796,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "plugin-zh-hans-v3.22.0",
+          "tag": "plugin-zh-hans-v3.22.0",
+          "publishedAt": "2026-12-28T10:05:01Z",
+          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.22.0",
+          "title": "Simplified Chinese language plugin 3.22.0 (pokeldn 0.82.0)",
+          "summary": "Simplified Chinese language plugin 3.22.0 for pokeldn v0.82.0 (upstream 29cc0f18933ebdfd813569d549f60cb5add45233).",
+          "highlights": [
+            "Update the pack from v0.76.0 through v0.82.0. Translate shiny chains, wild encounter toggles, mod…",
+            "Update FireRed and LeafGreen mod, save and controller guides, Windows adapter and firmware prompts, and…",
+            "Title — Tera Raid (served battle)"
+          ],
+          "author": "easyworld",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "plugin-zh-hans-v3.21.0",
           "tag": "plugin-zh-hans-v3.21.0",
           "publishedAt": "2026-12-24T13:14:56Z",
@@ -1839,18 +1871,6 @@ window.REPO_PULSE_UPDATES = {
             "Update gift help and the Chinese guide, including a note on the CLI-only Kanto 3D option. Some upstream…",
             "All five language checks clean. 56 plugin tests and 479 upstream regression tests passed. Six skipped due to…"
           ],
-          "author": "easyworld",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "plugin-zh-hans-v3.17.0",
-          "tag": "plugin-zh-hans-v3.17.0",
-          "publishedAt": "2026-12-21T21:10:06Z",
-          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.17.0",
-          "title": "Simplified Chinese language plugin 3.17.0 (pokeldn 0.72.0)",
-          "summary": "Simplified Chinese language plugin 3.17.0 for pokeldn v0.72.0 (upstream 9b8e3d59977745297ce91e499017f3d2eab4765a).",
-          "highlights": [],
           "author": "easyworld",
           "prerelease": false
         }
@@ -1968,7 +1988,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18631,
+      "stars": 18634,
       "releases": [
         {
           "kind": "release",
