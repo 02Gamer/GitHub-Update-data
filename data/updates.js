@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-28T20:54:04+08:00",
+    "updatedAt": "2026-12-29T08:33:48+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4210,
+      "stars": 4209,
       "releases": [
         {
           "kind": "release",
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2715,
+      "stars": 2716,
       "releases": [
         {
           "kind": "release",
@@ -568,7 +568,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Ribbons.Guide",
       "description": "Keep track of your Pokémon's Ribbons!",
       "language": "JavaScript",
-      "stars": 38,
+      "stars": 39,
       "releases": [
         {
           "kind": "commit",
@@ -636,8 +636,56 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 284,
+      "stars": 286,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.300",
+          "tag": "v0.1.300",
+          "publishedAt": "2026-12-28T23:54:18Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.300",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#666 Letters no longer show their title at the top (\"From Dad 3\"), as in the original.",
+            "#666 Las cartas ya no muestran su título arriba (\"From Dad 3\"), como en el original.",
+            "#666 As cartas não mostram mais o título no topo (\"From Dad 3\"), como no original."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.299",
+          "tag": "v0.1.299",
+          "publishedAt": "2026-12-28T19:29:28Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.299",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#662 Old 3DS: the game no longer freezes or slows down changing maps after the Summit scene.",
+            "#662 Old 3DS: el juego ya no se congela ni se pone lento al cambiar de mapa después de la escena de la cima.",
+            "#662 Old 3DS: o jogo não trava nem fica lento ao trocar de mapa depois da cena do cume."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.298",
+          "tag": "v0.1.298",
+          "publishedAt": "2026-12-28T18:02:50Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.298",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#659 Casting plays the rod's whole swing, and the bobber flies out at the end of it.",
+            "#659 Pulling the line in with nothing on it raises the rod, and the bobber flies back to you.",
+            "#659 Reeling facing left: the hat stays on the head."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.297",
@@ -669,54 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.295",
-          "tag": "v0.1.295",
-          "publishedAt": "2026-12-27T18:46:03Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.295",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#647 Birdie's portrait shows in her dialogue, and her photograph is given once.",
-            "#650 Giant Powdermelon and giant Qi Fruit drawn as in the original.",
-            "#651 The Preserves Jar makes Caviar only from Sturgeon roe (not from Sturgeon bait)."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.294",
-          "tag": "v0.1.294",
-          "publishedAt": "2026-12-27T05:14:17Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.294",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#647 Co-op: a mine floor stays as it was while the other farmer is on it or deeper, as in the original (same…",
-            "#647 Co-op: the farmhand can use the minecarts the day after the boiler room is done (they stayed out of…",
-            "#647 Co-op: Willy's boat parts and Joja purchases made by the farmhand are no longer lost."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.293",
-          "tag": "v0.1.293",
-          "publishedAt": "2026-12-26T23:28:48Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.293",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#648 Twenty save slots (the list scrolls), each showing the farmer as dressed and the time played, as in the…",
-            "#648 A music button on the title screen (bottom left) mutes the music or turns it back on, as in the original.",
-            "#646 Co-op: you see the other farmer's rod, line, bobber and catch while they fish."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4075,
+      "stars": 4076,
       "releases": [
         {
           "kind": "commit",
@@ -860,8 +860,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 347,
+      "stars": 348,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.83.0",
+          "tag": "v0.83.0",
+          "publishedAt": "2026-12-28T16:11:35Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.83.0",
+          "title": "pokeldn v0.83.0",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Archipelago multiworld for FireRed and LeafGreen (bin/frlgaphost.py): a resident mod, RFU/LDN bridge,",
+            "Form sprites in Pokemon previews: regional and alternate forms now resolve to the right sprites in the app",
+            "Localized plugins: plugin tool names, summaries, and console steps are translated when registered."
+          ],
+          "author": "github-actions[bot]",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.82.0",
@@ -922,22 +938,6 @@ window.REPO_PULSE_UPDATES = {
             "Safer plugins: a running plugin can no longer change another plugin, add files that start with your",
             "Plugin sources: a plugin from the built-in source installs only if its author's key signed it.",
             "Safer mods: a FireRed/LeafGreen mod that seems to write to the save memory itself shows a red warning, and an"
-          ],
-          "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.79.1",
-          "tag": "v0.79.1",
-          "publishedAt": "2026-12-26T08:36:24Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.79.1",
-          "title": "pokeldn v0.79.1",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Ruby and Sapphire Switch build and save restore: tools/rse/rubyswitchbuild.py and",
-            "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder.",
-            "macOS: the app is unsigned, so the first launch is blocked. Open it once and close the warning,"
           ],
           "author": "Decryptu",
           "prerelease": false
@@ -1036,7 +1036,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PokeFinder",
       "description": "Cross platform Pokémon RNG tool",
       "language": "C++",
-      "stars": 497,
+      "stars": 498,
       "releases": [
         {
           "kind": "release",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9850,
+      "stars": 9851,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5540,
+      "stars": 5542,
       "releases": [
         {
           "kind": "release",
@@ -1382,7 +1382,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8942,
+      "stars": 8945,
       "releases": [
         {
           "kind": "release",
@@ -1470,7 +1470,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7019,
+      "stars": 7021,
       "releases": [
         {
           "kind": "release",
@@ -1796,6 +1796,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "plugin-zh-hans-v3.23.0",
+          "tag": "plugin-zh-hans-v3.23.0",
+          "publishedAt": "2026-12-28T21:29:53Z",
+          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.23.0",
+          "title": "Simplified Chinese language plugin 3.23.0 (pokeldn 0.83.0)",
+          "summary": "Simplified Chinese language plugin 3.23.0 for pokeldn v0.83.0 (upstream 980c2a3b38f5b5959875610bfc0e7ca3b87d7178).",
+          "highlights": [
+            "Translate the Archipelago multiworld mod description, controls, 13 settings and in-app guide for FireRed and…",
+            "Document form previews. The new upstream plugin translation support now displays the existing Chinese title…",
+            "All five language checks clean. All 66 plugin tests passed. Selected upstream tests had 951 passes and 39…"
+          ],
+          "author": "easyworld",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "plugin-zh-hans-v3.22.0",
           "tag": "plugin-zh-hans-v3.22.0",
           "publishedAt": "2026-12-28T10:05:01Z",
@@ -1857,22 +1873,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "easyworld",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "plugin-zh-hans-v3.18.0",
-          "tag": "plugin-zh-hans-v3.18.0",
-          "publishedAt": "2026-12-22T21:08:04Z",
-          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.18.0",
-          "title": "Simplified Chinese language plugin 3.18.0 (pokeldn 0.73.0)",
-          "summary": "Simplified Chinese language plugin 3.18.0 for pokeldn v0.73.0 (upstream 1915e0bcae556fd109869265f3b90aaa2a1a8492).",
-          "highlights": [
-            "Translate the FireRed and LeafGreen DOOM gift preset, transfer and resume instructions, controls and save…",
-            "Update gift help and the Chinese guide, including a note on the CLI-only Kanto 3D option. Some upstream…",
-            "All five language checks clean. 56 plugin tests and 479 upstream regression tests passed. Six skipped due to…"
-          ],
-          "author": "easyworld",
-          "prerelease": false
         }
       ]
     },
@@ -1880,7 +1880,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "bank_and_mover_offline_patch",
       "description": "luma3ds layeredfs patch for pokemon bank and mover offline using",
       "language": "C",
-      "stars": 50,
+      "stars": 51,
       "releases": [
         {
           "kind": "release",
@@ -1988,7 +1988,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18634,
+      "stars": 18636,
       "releases": [
         {
           "kind": "release",
