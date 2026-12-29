@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-29T20:09:25+08:00",
+    "updatedAt": "2026-12-30T06:04:59+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4210,
+      "stars": 4211,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 287,
+      "stars": 288,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.301",
+          "tag": "v0.1.301",
+          "publishedAt": "2026-12-29T17:28:47Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.301",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#670 Saplings (tea and fruit trees) can be planted with Y too, as with A.",
+            "#669 The Community Center's Junimo walks smoothly and faces where it goes, carries a completed bundle's box…",
+            "#668 When you're several versions behind, the update notice lists what each one brought."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.300",
@@ -701,22 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.296",
-          "tag": "v0.1.296",
-          "publishedAt": "2026-12-27T20:28:55Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.296",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#656 The slingshot now uses ammo attached to it, as in the original: drop stones, ore, coal, explosive ammo…",
-            "#656 Co-op: animals bought by the farmhand are no longer lost (they were charged and gone the next day).",
-            "#656 Co-op: buildings built or upgraded by the farmhand reach the host and stay."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4078,
+      "stars": 4081,
       "releases": [
         {
           "kind": "commit",
@@ -860,8 +860,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 349,
+      "stars": 350,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.83.1",
+          "tag": "v0.83.1",
+          "publishedAt": "2026-12-29T20:06:31Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.83.1",
+          "title": "pokeldn v0.83.1",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "CH340 boards on macOS: Automatic serial speed now keeps 115200 baud on WCH CH340 USB-to-UART",
+            "Serial speed settings: Settings -> Advanced -> Serial speed now offers Automatic (default),",
+            "Clearer baud-switch errors: when a manual speed switch fails to reconnect, the app reports the"
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.83.0",
@@ -922,22 +938,6 @@ window.REPO_PULSE_UPDATES = {
             "Sending mods is fixed: small FireRed/LeafGreen mods, such as Nuzlocke, Randomizer and Quality of Life, and",
             "Survivors, a new mod for FireRed and LeafGreen: your first Pokemon holds out for ten minutes against waves of",
             "Mods page: Minecraft, Roaming Pokemon and Linux have pictures, and DOOM a second one."
-          ],
-          "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.80.0",
-          "tag": "v0.80.0",
-          "publishedAt": "2026-12-26T11:44:03Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.80.0",
-          "title": "pokeldn v0.80.0",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Safer plugins: a running plugin can no longer change another plugin, add files that start with your",
-            "Plugin sources: a plugin from the built-in source installs only if its author's key signed it.",
-            "Safer mods: a FireRed/LeafGreen mod that seems to write to the save memory itself shows a red warning, and an"
           ],
           "author": "Decryptu",
           "prerelease": false
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9852,
+      "stars": 9855,
       "releases": [
         {
           "kind": "commit",
@@ -1346,16 +1346,32 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.3",
+          "tag": "v0.3",
+          "publishedAt": "2026-12-29T17:42:17Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.3",
+          "title": "PokeRNGPilot v0.3",
+          "summary": "GBA 和 NGC 读取游戏时默认暂停，可在设置中关闭。",
+          "highlights": [
+            "GBA 和 NGC 读取游戏时默认暂停，可在设置中关闭。",
+            "速查按世代、游戏和语言筛选，内置超过 1200 张等待画面。",
+            "修复部分带实时时钟数据的 GBA 存档无法自动识别的问题。"
+          ],
+          "author": "github-actions[bot]",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.2",
           "tag": "v0.2",
           "publishedAt": "2026-12-28T02:14:20Z",
           "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.2",
           "title": "PokeRNGPilot v0.2",
-          "summary": "下载 PokeRNGPilot-v0.2-Windows-x64.zip，解压到新目录后运行 PokeRNGPilot.exe。升级前请备份原目录中的 ROM 和存档。",
+          "summary": "韩版黑、白、黑 2、白 2 暂不支持读取天气、重力及空间效果。",
           "highlights": [
-            "GBA 和 NDS 战斗面板已接入。可以在战斗中切换队员和对手，查看招式打击面、属性相性、天气及场上状态，从图鉴反查招式、特性、道路和训练家队伍。",
-            "圆形竞技场和 XD 暗之旋风新增训练家、再战队伍及暗影招式资料。第六、七世代补充了当前位置、队伍和游戏统计。",
-            "韩版黑、白、黑 2、白 2 暂不读取天气、重力及空间效果。队伍和对手仍可查看。"
+            "GBA、NDS 接入战斗面板，可查看招式打击面、属性相性、天气和场上状态。",
+            "圆形竞技场和 XD 暗之旋风新增训练家、再战队伍和暗影招式资料。",
+            "钻石、珍珠支持投球前自动过帧。第六、七世代新增 3DSTimeFinder 定点检索试用。"
           ],
           "author": "github-actions[bot]",
           "prerelease": false
@@ -1367,11 +1383,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-12-24T06:11:37Z",
           "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.1",
           "title": "PokeRNGPilot v0.1",
-          "summary": "下载 PokeRNGPilot-v0.1-Windows-x64.zip，完整解压后运行 PokeRNGPilot.exe，添加自己的 ROM 即可。压缩包已包含模拟器。",
+          "summary": "GBA、NDS 支持 TID/SID、定点、野生、孵化和捕捉乱数。",
           "highlights": [
             "GBA、NDS 支持 TID/SID、定点、野生、孵化和捕捉乱数。",
-            "红宝石、蓝宝石可以用 TID/SID 反查启动日期。红蓝绿宝石还支持宝可病毒乱数和丑丑鱼钓点查询。",
-            "圆形竞技场和 XD 暗之旋风支持 TID/SID、定点乱数和暗影队伍查询。XD 的 Poké Spot 仍需手动投食。"
+            "红宝石、蓝宝石支持用 TID/SID 反查启动日期。红宝石、蓝宝石和绿宝石支持宝可病毒乱数及丑丑鱼钓点查询。",
+            "圆形竞技场和 XD 暗之旋风支持 TID/SID、定点乱数及暗影队伍查询。XD 的 Poké Spot 需手动投食。"
           ],
           "author": "github-actions[bot]",
           "prerelease": false
@@ -1382,7 +1398,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8952,
+      "stars": 8954,
       "releases": [
         {
           "kind": "release",
@@ -1470,7 +1486,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7022,
+      "stars": 7026,
       "releases": [
         {
           "kind": "release",
@@ -1636,7 +1652,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5356,
+      "stars": 5357,
       "releases": [
         {
           "kind": "release",
@@ -1796,6 +1812,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "plugin-zh-hans-v3.23.1",
+          "tag": "plugin-zh-hans-v3.23.1",
+          "publishedAt": "2026-12-29T21:33:07Z",
+          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.23.1",
+          "title": "Simplified Chinese language plugin 3.23.1 (pokeldn 0.83.1)",
+          "summary": "Simplified Chinese language plugin 3.23.1 for pokeldn v0.83.1 (upstream c1a45290b7be4a413f75cc198d93bb1e73b1518e).",
+          "highlights": [
+            "Update the serial speed menu and help in Advanced settings. Automatic normally uses 921600 and keeps 115200…",
+            "Translate the recovery message for a failed speed switch and update the setup and hardware guides. Add a…",
+            "All five language checks clean. All 67 plugin tests passed. Selected upstream Windows suites passed 756…"
+          ],
+          "author": "easyworld",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "plugin-zh-hans-v3.23.0",
           "tag": "plugin-zh-hans-v3.23.0",
           "publishedAt": "2026-12-28T21:29:53Z",
@@ -1854,22 +1886,6 @@ window.REPO_PULSE_UPDATES = {
             "Update the Bad Apple!! preset and help for the new 248 KiB default, the estimated 20-minute transfer, resume…",
             "Translate the M5Stack Atom Echo radio option and document its dedicated firmware. Update Sword and Shield…",
             "The app displays some GTS waiting reasons directly in English. The Chinese online guide explains what they…"
-          ],
-          "author": "easyworld",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "plugin-zh-hans-v3.19.0",
-          "tag": "plugin-zh-hans-v3.19.0",
-          "publishedAt": "2026-12-23T13:16:38Z",
-          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.19.0",
-          "title": "Simplified Chinese language plugin 3.19.0 (pokeldn 0.74.0)",
-          "summary": "Simplified Chinese language plugin 3.19.0 for pokeldn v0.74.0 (upstream f33da613290cc0b14b93580dfb3c8a46469125b6).",
-          "highlights": [
-            "Translate the Kanto 3D preset, camera shortcuts and pre-send instructions for FireRed and LeafGreen. Update…",
-            "Update gift options, Emerald backup and restore help, interrupted transfer guidance and document search…",
-            "Translate controller macro validation messages, including the empty macro warning found during desktop…"
           ],
           "author": "easyworld",
           "prerelease": false
@@ -1988,7 +2004,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18641,
+      "stars": 18643,
       "releases": [
         {
           "kind": "release",
