@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-30T19:39:36+08:00",
+    "updatedAt": "2026-12-31T05:55:12+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4211,
+      "stars": 4213,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,40 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 293,
+      "stars": 292,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.305",
+          "tag": "v0.1.305",
+          "publishedAt": "2026-12-30T20:29:31Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.305",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#676 House renovations: with the house upgraded twice, Robin offers Renovate. Rooms can be added, opened or…",
+            "#676 Renovaciones de la casa: con la casa mejorada dos veces, Robin ofrece Renovar. Se pueden agregar, abrir…",
+            "#676 Reformas da casa: com a casa melhorada duas vezes, Robin oferece Reformar. Dá para adicionar, abrir ou…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.304",
+          "tag": "v0.1.304",
+          "publishedAt": "2026-12-30T17:20:37Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.304",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#675 The Trout Derby's fishermen no longer vanish on an Old 3DS after leaving the Forest (they were missing…",
+            "#677 Co-op: the deepest mine floor a farmhand reaches is shared with the farm and saved, as in the original…",
+            "#667 Grass tufts are drawn on whole pixels, so they no longer flicker while the screen scrolls."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.303",
@@ -685,38 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.300",
-          "tag": "v0.1.300",
-          "publishedAt": "2026-12-28T23:54:18Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.300",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#666 Letters no longer show their title at the top (\"From Dad 3\"), as in the original.",
-            "#666 Las cartas ya no muestran su título arriba (\"From Dad 3\"), como en el original.",
-            "#666 As cartas não mostram mais o título no topo (\"From Dad 3\"), como no original."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.299",
-          "tag": "v0.1.299",
-          "publishedAt": "2026-12-28T19:29:28Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.299",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#662 Old 3DS: the game no longer freezes or slows down changing maps after the Summit scene.",
-            "#662 Old 3DS: el juego ya no se congela ni se pone lento al cambiar de mapa después de la escena de la cima.",
-            "#662 Old 3DS: o jogo não trava nem fica lento ao trocar de mapa depois da cena do cume."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4084,
+      "stars": 4085,
       "releases": [
         {
           "kind": "commit",
@@ -860,7 +860,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 353,
+      "stars": 354,
       "releases": [
         {
           "kind": "release",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9859,
+      "stars": 9863,
       "releases": [
         {
           "kind": "commit",
@@ -1346,6 +1346,21 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.4",
+          "tag": "v0.4",
+          "publishedAt": "2026-12-30T14:03:36Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.4",
+          "title": "PokeRNGPilot v0.4",
+          "summary": "日版绿宝石本轮 38 项自动驾驶通过实测，涵盖定点、游走和绘画路线。",
+          "highlights": [
+            "日版绿宝石本轮 38 项自动驾驶通过实测，涵盖定点、游走和绘画路线。",
+            "对战记录迁至软件目录下的 records 文件夹，首次启动时自动导入旧记录。"
+          ],
+          "author": "github-actions[bot]",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.3",
           "tag": "v0.3",
           "publishedAt": "2026-12-29T17:42:17Z",
@@ -1398,7 +1413,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8964,
+      "stars": 8965,
       "releases": [
         {
           "kind": "release",
@@ -1486,7 +1501,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7025,
+      "stars": 7026,
       "releases": [
         {
           "kind": "release",
@@ -1652,7 +1667,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5358,
+      "stars": 5364,
       "releases": [
         {
           "kind": "release",
@@ -1808,7 +1823,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "pokeldn 简体中文本地化分支，提供中文桌面界面与文档。通过 ESP32 与真实 Nintendo Switch 上的宝可梦游戏进行本地无线通信（LDN/Pia），支持《火红／叶绿》《Let's Go! 皮卡丘／伊布》《剑／盾》《晶灿钻石／明亮珍珠》《传说 阿尔宙斯》《朱／紫》和《传说 Z-A》的宝可梦交换，以及《火红／叶绿》和《剑／盾》的神秘礼物分发。",
       "language": "Python",
-      "stars": 10,
+      "stars": 11,
       "releases": [
         {
           "kind": "release",
@@ -2004,7 +2019,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18647,
+      "stars": 18648,
       "releases": [
         {
           "kind": "release",
