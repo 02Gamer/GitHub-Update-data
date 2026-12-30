@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-30T06:04:59+08:00",
+    "updatedAt": "2026-12-30T19:39:36+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2717,
+      "stars": 2719,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,40 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 288,
+      "stars": 293,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.303",
+          "tag": "v0.1.303",
+          "publishedAt": "2026-12-29T23:19:17Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.303",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#671 While reeling a fish in, the rod is held bent in the hands as in the original, not stretched out from…",
+            "#671 Al recoger un pez, la caña se ve doblada en las manos como en el original, no estirada lejos del…",
+            "#671 Ao puxar um peixe, a vara aparece curvada nas mãos como no original, não esticada longe do fazendeiro…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
+          "version": "v0.1.302",
+          "tag": "v0.1.302",
+          "publishedAt": "2026-12-29T22:11:32Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.302",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#674 Co-op: a farmhand's crafting recipes are all there after joining again.",
+            "#673 A Junimo Hut built when every chest was taken gets its chest back when the game loads: it opens and…",
+            "#674 Co-op: las recetas de fabricación del invitado están todas al volver a entrar."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.301",
@@ -685,38 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.298",
-          "tag": "v0.1.298",
-          "publishedAt": "2026-12-28T18:02:50Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.298",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#659 Casting plays the rod's whole swing, and the bobber flies out at the end of it.",
-            "#659 Pulling the line in with nothing on it raises the rod, and the bobber flies back to you.",
-            "#659 Reeling facing left: the hat stays on the head."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.297",
-          "tag": "v0.1.297",
-          "publishedAt": "2026-12-28T00:33:42Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.297",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#657 Reading a book plays the original animation: arms up, the book over the head and the rainbow stars at…",
-            "#658 The spouse stands next to you at the Dance of the Moonlight Jellies.",
-            "#658 Villagers stop and face you for a while when you talk to them; one blocked by you waits, shows an emote…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4081,
+      "stars": 4084,
       "releases": [
         {
           "kind": "commit",
@@ -860,7 +860,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 350,
+      "stars": 353,
       "releases": [
         {
           "kind": "release",
@@ -1119,66 +1119,66 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9855,
+      "stars": 9859,
       "releases": [
         {
           "kind": "commit",
-          "version": "e050be4",
-          "tag": "e050be4b4a8efdabaefdc74c48152f262be585ca",
-          "publishedAt": "2026-12-28T00:39:58Z",
-          "url": "https://github.com/Finb/Bark/commit/e050be4b4a8efdabaefdc74c48152f262be585ca",
-          "title": "add Traditional Chinese (zh-Hant) localization (#400)",
+          "version": "6480da4",
+          "tag": "6480da4b204cafcf0d5bdaf7813f749a68e9a179",
+          "publishedAt": "2026-12-30T07:43:39Z",
+          "url": "https://github.com/Finb/Bark/commit/6480da4b204cafcf0d5bdaf7813f749a68e9a179",
+          "title": "feat: add random key generation",
+          "summary": "",
+          "highlights": [],
+          "author": "Finb",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "650faca",
+          "tag": "650faca67afa6826e892fdd144ce3a7050f0c6b3",
+          "publishedAt": "2026-12-30T06:46:46Z",
+          "url": "https://github.com/Finb/Bark/commit/650faca67afa6826e892fdd144ce3a7050f0c6b3",
+          "title": "feat: add close button to CryptoSettingController",
+          "summary": "",
+          "highlights": [],
+          "author": "Finb",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "fed6827",
+          "tag": "fed68274381764b118694752d6a8e8793cbba653",
+          "publishedAt": "2026-12-30T06:15:21Z",
+          "url": "https://github.com/Finb/Bark/commit/fed68274381764b118694752d6a8e8793cbba653",
+          "title": "fix: remove leftover INStartCallIntent declaration",
+          "summary": "",
+          "highlights": [],
+          "author": "Finb",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "6b9b824",
+          "tag": "6b9b824367832856129198c2499a75c9fe076a07",
+          "publishedAt": "2026-12-30T05:23:56Z",
+          "url": "https://github.com/Finb/Bark/commit/6b9b824367832856129198c2499a75c9fe076a07",
+          "title": "feat: add App Intents to read latest notification via Siri and Shortcuts (#405)",
+          "summary": "",
+          "highlights": [],
+          "author": "Finb",
+          "prerelease": false
+        },
+        {
+          "kind": "commit",
+          "version": "0056e6d",
+          "tag": "0056e6d8a468bc3f71bab9677f271698561c768a",
+          "publishedAt": "2026-12-30T01:40:44Z",
+          "url": "https://github.com/Finb/Bark/commit/0056e6d8a468bc3f71bab9677f271698561c768a",
+          "title": "feat: 加密設定頁新增取消按鈕 (#399)",
           "summary": "",
           "highlights": [],
           "author": "Hermeslien",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "b0545e8",
-          "tag": "b0545e8f42fa8a1155ab83d211e5cc05de721fc9",
-          "publishedAt": "2026-12-28T00:39:05Z",
-          "url": "https://github.com/Finb/Bark/commit/b0545e8f42fa8a1155ab83d211e5cc05de721fc9",
-          "title": "Add Vietnamese localization for Bark (#403)",
-          "summary": "",
-          "highlights": [],
-          "author": "nguyenhuy158",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "7030231",
-          "tag": "7030231b189462457c8e2e45b11dd1e89d4fc9aa",
-          "publishedAt": "2026-12-25T08:37:28Z",
-          "url": "https://github.com/Finb/Bark/commit/7030231b189462457c8e2e45b11dd1e89d4fc9aa",
-          "title": "fix: avoid handling notification response twice on cold launch",
-          "summary": "fix #398",
-          "highlights": [],
-          "author": "Finb",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "6b1ef7d",
-          "tag": "6b1ef7d806b00ca517e4561559e58c7b035b5871",
-          "publishedAt": "2026-12-17T06:58:54Z",
-          "url": "https://github.com/Finb/Bark/commit/6b1ef7d806b00ca517e4561559e58c7b035b5871",
-          "title": "support pinning single-message groups",
-          "summary": "",
-          "highlights": [],
-          "author": "Finb",
-          "prerelease": false
-        },
-        {
-          "kind": "commit",
-          "version": "7c18dff",
-          "tag": "7c18dffafa356b631d617b7304b2f10d7e5471d8",
-          "publishedAt": "2026-12-15T08:38:03Z",
-          "url": "https://github.com/Finb/Bark/commit/7c18dffafa356b631d617b7304b2f10d7e5471d8",
-          "title": "add group pinning support",
-          "summary": "",
-          "highlights": [],
-          "author": "Finb",
           "prerelease": false
         }
       ]
@@ -1342,7 +1342,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PokeRNGPilot",
       "description": "",
       "language": "C#",
-      "stars": 6,
+      "stars": 7,
       "releases": [
         {
           "kind": "release",
@@ -1398,7 +1398,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8954,
+      "stars": 8964,
       "releases": [
         {
           "kind": "release",
@@ -1486,7 +1486,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7026,
+      "stars": 7025,
       "releases": [
         {
           "kind": "release",
@@ -1652,7 +1652,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5357,
+      "stars": 5358,
       "releases": [
         {
           "kind": "release",
@@ -1896,7 +1896,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "bank_and_mover_offline_patch",
       "description": "luma3ds layeredfs patch for pokemon bank and mover offline using",
       "language": "C",
-      "stars": 51,
+      "stars": 52,
       "releases": [
         {
           "kind": "release",
@@ -2004,7 +2004,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18643,
+      "stars": 18647,
       "releases": [
         {
           "kind": "release",
