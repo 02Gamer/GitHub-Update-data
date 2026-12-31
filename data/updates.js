@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-31T10:19:34+08:00",
+    "updatedAt": "2026-12-31T20:00:27+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4086,
+      "stars": 4088,
       "releases": [
         {
           "kind": "commit",
@@ -864,6 +864,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.83.2",
+          "tag": "v0.83.2",
+          "publishedAt": "2026-12-31T09:04:46Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.83.2",
+          "title": "pokeldn v0.83.2",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Incomplete installs are named: when a file pokeldn needs for wireless play is missing or blocked, such as the",
+            "Release check: every desktop build is now checked for working zstandard compression before it is published.",
+            "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder."
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.83.1",
           "tag": "v0.83.1",
           "publishedAt": "2026-12-29T20:06:31Z",
@@ -922,22 +938,6 @@ window.REPO_PULSE_UPDATES = {
             "Scrolling on Windows, macOS and Linux: when a box reaches its top or bottom, the same swipe or wheel turn…",
             "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder.",
             "macOS: the app is unsigned, so the first launch is blocked. Open it once and close the warning,"
-          ],
-          "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.81.0",
-          "tag": "v0.81.0",
-          "publishedAt": "2026-12-26T20:12:20Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.81.0",
-          "title": "pokeldn v0.81.0",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Sending mods is fixed: small FireRed/LeafGreen mods, such as Nuzlocke, Randomizer and Quality of Life, and",
-            "Survivors, a new mod for FireRed and LeafGreen: your first Pokemon holds out for ten minutes against waves of",
-            "Mods page: Minecraft, Roaming Pokemon and Linux have pictures, and DOOM a second one."
           ],
           "author": "Decryptu",
           "prerelease": false
@@ -1036,7 +1036,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PokeFinder",
       "description": "Cross platform Pokémon RNG tool",
       "language": "C++",
-      "stars": 498,
+      "stars": 499,
       "releases": [
         {
           "kind": "release",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9866,
+      "stars": 9869,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5542,
+      "stars": 5544,
       "releases": [
         {
           "kind": "release",
@@ -1346,16 +1346,28 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.5",
+          "tag": "v0.5",
+          "publishedAt": "2026-12-31T07:06:18Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.5",
+          "title": "PokeRNGPilot v0.5",
+          "summary": "日版《圆形竞技场》全部 51 只可异色暗影宝可梦均已通过人工实测验收（剧情 48 只，e 卡联动 3 只）。",
+          "highlights": [
+            "日版《圆形竞技场》全部 51 只可异色暗影宝可梦均已通过人工实测验收（剧情 48 只，e 卡联动 3 只）。",
+            "修复 Dolphin 队伍面板重复显示、展开模拟器菜单时窗口吸附错位的问题。"
+          ],
+          "author": "github-actions[bot]",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.4",
           "tag": "v0.4",
           "publishedAt": "2026-12-30T14:03:36Z",
           "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.4",
           "title": "PokeRNGPilot v0.4",
-          "summary": "日版绿宝石本轮 38 项自动驾驶通过实测，涵盖定点、游走和绘画路线。",
-          "highlights": [
-            "日版绿宝石本轮 38 项自动驾驶通过实测，涵盖定点、游走和绘画路线。",
-            "对战记录迁至软件目录下的 records 文件夹，首次启动时自动导入旧记录。"
-          ],
+          "summary": "该项目发布了新版本 v0.4，完整变更请查看 GitHub 发布说明。",
+          "highlights": [],
           "author": "github-actions[bot]",
           "prerelease": false
         },
@@ -1369,8 +1381,7 @@ window.REPO_PULSE_UPDATES = {
           "summary": "GBA 和 NGC 读取游戏时默认暂停，可在设置中关闭。",
           "highlights": [
             "GBA 和 NGC 读取游戏时默认暂停，可在设置中关闭。",
-            "速查按世代、游戏和语言筛选，内置超过 1200 张等待画面。",
-            "修复部分带实时时钟数据的 GBA 存档无法自动识别的问题。"
+            "修复部分 GBA 存档无法自动识别的问题。"
           ],
           "author": "github-actions[bot]",
           "prerelease": false
@@ -1382,11 +1393,11 @@ window.REPO_PULSE_UPDATES = {
           "publishedAt": "2026-12-28T02:14:20Z",
           "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.2",
           "title": "PokeRNGPilot v0.2",
-          "summary": "韩版黑、白、黑 2、白 2 暂不支持读取天气、重力及空间效果。",
+          "summary": "GBA、NDS 新增战斗面板，可查看招式打击面、属性相性和场上状态（韩版第五世代部分数据暂缺）。",
           "highlights": [
-            "GBA、NDS 接入战斗面板，可查看招式打击面、属性相性、天气和场上状态。",
-            "圆形竞技场和 XD 暗之旋风新增训练家、再战队伍和暗影招式资料。",
-            "钻石、珍珠支持投球前自动过帧。第六、七世代新增 3DSTimeFinder 定点检索试用。"
+            "GBA、NDS 新增战斗面板，可查看招式打击面、属性相性和场上状态（韩版第五世代部分数据暂缺）。",
+            "《圆形竞技场》和《XD 暗之旋风》新增训练家队伍和暗影招式查询。",
+            "存档管理支持批量移至回收站，GBA、NDS 导入同名存档时可保留备份。"
           ],
           "author": "github-actions[bot]",
           "prerelease": false
@@ -1401,8 +1412,8 @@ window.REPO_PULSE_UPDATES = {
           "summary": "GBA、NDS 支持 TID/SID、定点、野生、孵化和捕捉乱数。",
           "highlights": [
             "GBA、NDS 支持 TID/SID、定点、野生、孵化和捕捉乱数。",
-            "红宝石、蓝宝石支持用 TID/SID 反查启动日期。红宝石、蓝宝石和绿宝石支持宝可病毒乱数及丑丑鱼钓点查询。",
-            "圆形竞技场和 XD 暗之旋风支持 TID/SID、定点乱数及暗影队伍查询。XD 的 Poké Spot 需手动投食。"
+            "《圆形竞技场》和《XD 暗之旋风》支持 TID/SID、定点乱数和暗影队伍查询。",
+            "3DS 支持启动游戏和查看队伍。"
           ],
           "author": "github-actions[bot]",
           "prerelease": false
@@ -1501,7 +1512,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7026,
+      "stars": 7028,
       "releases": [
         {
           "kind": "release",
@@ -1667,7 +1678,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5366,
+      "stars": 5369,
       "releases": [
         {
           "kind": "release",
@@ -2019,7 +2030,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18648,
+      "stars": 18649,
       "releases": [
         {
           "kind": "release",
