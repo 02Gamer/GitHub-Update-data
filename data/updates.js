@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2026-12-31T20:00:27+08:00",
+    "updatedAt": "2027-01-01T05:45:53+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -636,8 +636,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 292,
+      "stars": 295,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.306",
+          "tag": "v0.1.306",
+          "publishedAt": "2026-12-31T18:12:52Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.306",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#678 Options shows the port's version, and has Exit to Title (the .cia restarts at the title; the .3dsx…",
+            "#679 #680 Wallpaper and flooring work again in the parts of the house that renovations change.",
+            "#681 Marlon's item recovery: he looks for the item that night and it comes in his letter the next morning…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.305",
@@ -701,22 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.301",
-          "tag": "v0.1.301",
-          "publishedAt": "2026-12-29T17:28:47Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.301",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#670 Saplings (tea and fruit trees) can be planted with Y too, as with A.",
-            "#669 The Community Center's Junimo walks smoothly and faces where it goes, carries a completed bundle's box…",
-            "#668 When you're several versions behind, the update notice lists what each one brought."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4088,
+      "stars": 4091,
       "releases": [
         {
           "kind": "commit",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9869,
+      "stars": 9870,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5544,
+      "stars": 5545,
       "releases": [
         {
           "kind": "release",
@@ -1424,7 +1424,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8965,
+      "stars": 8968,
       "releases": [
         {
           "kind": "release",
@@ -1512,7 +1512,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7028,
+      "stars": 7029,
       "releases": [
         {
           "kind": "release",
@@ -1678,7 +1678,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5369,
+      "stars": 5370,
       "releases": [
         {
           "kind": "release",
@@ -1838,6 +1838,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "plugin-zh-hans-v3.23.2",
+          "tag": "plugin-zh-hans-v3.23.2",
+          "publishedAt": "2026-12-31T13:40:52Z",
+          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.23.2",
+          "title": "Simplified Chinese language plugin 3.23.2 (pokeldn 0.83.2)",
+          "summary": "Simplified Chinese language plugin 3.23.2 for pokeldn v0.83.2 (upstream d2d797461b7f053ca0b4bacdf8ad9dc33afcc2d3).",
+          "highlights": [
+            "Translate the session warning for missing or blocked files, including zstandard. The setup guide now…",
+            "Translate three navigation titles (Code signing policy, Code organization and Desktop builds). Match the…",
+            "All five language checks reported zero differences. All 68 plugin tests passed. All 51 packaged files…"
+          ],
+          "author": "easyworld",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "plugin-zh-hans-v3.23.1",
           "tag": "plugin-zh-hans-v3.23.1",
           "publishedAt": "2026-12-29T21:33:07Z",
@@ -1896,22 +1912,6 @@ window.REPO_PULSE_UPDATES = {
             "Translate the new FireRed and LeafGreen Linux 7.4 preset, BusyBox preview, on-screen keyboard controls and…",
             "Update the guide for long trade queues and explain the Scarlet and Violet cancellation fix. Document the…",
             "All five language checks clean. All 60 plugin tests passed. Selected upstream suites passed 766 tests with…"
-          ],
-          "author": "easyworld",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "plugin-zh-hans-v3.20.0",
-          "tag": "plugin-zh-hans-v3.20.0",
-          "publishedAt": "2026-12-23T21:15:48Z",
-          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.20.0",
-          "title": "Simplified Chinese language plugin 3.20.0 (pokeldn 0.75.0)",
-          "summary": "Simplified Chinese language plugin 3.20.0 for pokeldn v0.75.0 (upstream b0961b2a85055e03c11aabd6e956b1850534fa4b).",
-          "highlights": [
-            "Update the Bad Apple!! preset and help for the new 248 KiB default, the estimated 20-minute transfer, resume…",
-            "Translate the M5Stack Atom Echo radio option and document its dedicated firmware. Update Sword and Shield…",
-            "The app displays some GTS waiting reasons directly in English. The Chinese online guide explains what they…"
           ],
           "author": "easyworld",
           "prerelease": false
@@ -2030,7 +2030,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18649,
+      "stars": 18652,
       "releases": [
         {
           "kind": "release",
