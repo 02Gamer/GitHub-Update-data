@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2027-01-01T05:45:53+08:00",
+    "updatedAt": "2027-01-01T10:33:07+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4211,
+      "stars": 4212,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 295,
+      "stars": 296,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.307",
+          "tag": "v0.1.307",
+          "publishedAt": "2026-12-31T22:15:03Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.307",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#683 Mr. Qi is in the casino again, with his lines; passing out from exhaustion uses the right frames (eyes…",
+            "The game converts its data again on the first start.",
+            "#683 El Sr. Qi vuelve a estar en el casino, con sus diálogos; al desmayarse de cansancio se usan los cuadros…"
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.306",
@@ -701,22 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.302",
-          "tag": "v0.1.302",
-          "publishedAt": "2026-12-29T22:11:32Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.302",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#674 Co-op: a farmhand's crafting recipes are all there after joining again.",
-            "#673 A Junimo Hut built when every chest was taken gets its chest back when the game loads: it opens and…",
-            "#674 Co-op: las recetas de fabricación del invitado están todas al volver a entrar."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4091,
+      "stars": 4092,
       "releases": [
         {
           "kind": "commit",
@@ -1424,7 +1424,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8968,
+      "stars": 8970,
       "releases": [
         {
           "kind": "release",
@@ -1512,7 +1512,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7029,
+      "stars": 7030,
       "releases": [
         {
           "kind": "release",
@@ -1678,7 +1678,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5370,
+      "stars": 5371,
       "releases": [
         {
           "kind": "release",
