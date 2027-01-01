@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2027-01-01T20:22:57+08:00",
+    "updatedAt": "2027-01-02T06:01:51+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4212,
+      "stars": 4214,
       "releases": [
         {
           "kind": "release",
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2720,
+      "stars": 2721,
       "releases": [
         {
           "kind": "release",
@@ -189,7 +189,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9i",
       "description": "GodMode9i Explorer - A full access file browser for the Nintendo DS and DSi consoles :godmode:",
       "language": "C",
-      "stars": 675,
+      "stars": 676,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 302,
+      "stars": 314,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.308",
+          "tag": "v0.1.308",
+          "publishedAt": "2027-01-01T19:05:44Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.308",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#684 Paintings and banners can only go on walls inside rooms, as in the original: they no longer cover the…",
+            "#685 The fishing guide and the controls panel shown the first time in the house and on the farm use the…",
+            "#687 On a villager's birthday, the Statue of Endless Fortune gives that villager's own favorite gift."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.307",
@@ -701,22 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.303",
-          "tag": "v0.1.303",
-          "publishedAt": "2026-12-29T23:19:17Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.303",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#671 While reeling a fish in, the rod is held bent in the hands as in the original, not stretched out from…",
-            "#671 Al recoger un pez, la caña se ve doblada en las manos como en el original, no estirada lejos del…",
-            "#671 Ao puxar um peixe, a vara aparece curvada nas mãos como no original, não esticada longe do fazendeiro…"
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4096,
+      "stars": 4099,
       "releases": [
         {
           "kind": "commit",
@@ -860,7 +860,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 355,
+      "stars": 357,
       "releases": [
         {
           "kind": "release",
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9871,
+      "stars": 9872,
       "releases": [
         {
           "kind": "commit",
@@ -1346,6 +1346,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.7",
+          "tag": "v0.7",
+          "publishedAt": "2027-01-01T18:10:09Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.7",
+          "title": "PokeRNGPilot v0.7",
+          "summary": "日版 GBA 五作的定点乱数均已通过玩家验收。",
+          "highlights": [
+            "日版 GBA 五作的定点乱数均已通过玩家验收。",
+            "补齐第四、第五世代定点清单中的等待画面和自动驾驶场景，支持《黑 2／白 2》摩天轮交换。",
+            "日版《圆形竞技场》单独列出 E 卡联动，改进图鉴过帧和自动回退。"
+          ],
+          "author": "github-actions[bot]",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.6",
           "tag": "v0.6",
           "publishedAt": "2027-01-01T10:31:06Z",
@@ -1394,22 +1410,6 @@ window.REPO_PULSE_UPDATES = {
           "highlights": [
             "GBA 和 NGC 读取游戏时默认暂停，可在设置中关闭。",
             "修复部分 GBA 存档无法自动识别的问题。"
-          ],
-          "author": "github-actions[bot]",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.2",
-          "tag": "v0.2",
-          "publishedAt": "2026-12-28T02:14:20Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.2",
-          "title": "PokeRNGPilot v0.2",
-          "summary": "GBA、NDS 新增战斗面板，可查看招式打击面、属性相性和场上状态（韩版第五世代部分数据暂缺）。",
-          "highlights": [
-            "GBA、NDS 新增战斗面板，可查看招式打击面、属性相性和场上状态（韩版第五世代部分数据暂缺）。",
-            "《圆形竞技场》和《XD 暗之旋风》新增训练家队伍和暗影招式查询。",
-            "存档管理支持批量移至回收站，GBA、NDS 导入同名存档时可保留备份。"
           ],
           "author": "github-actions[bot]",
           "prerelease": false
@@ -1508,7 +1508,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7030,
+      "stars": 7034,
       "releases": [
         {
           "kind": "release",
@@ -1834,6 +1834,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "plugin-zh-hans-v3.24.0",
+          "tag": "plugin-zh-hans-v3.24.0",
+          "publishedAt": "2027-01-01T13:47:17Z",
+          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.24.0",
+          "title": "Simplified Chinese language plugin 3.24.0 (pokeldn 0.84.1)",
+          "summary": "Simplified Chinese language plugin 3.24.0 for pokeldn v0.84.1 (upstream c51015f4a308549ae83d82b10c1d4ec22d279330).",
+          "highlights": [
+            "Translate GTS offer withdrawal, trade and gift queue confirmations, board save notifications and help…",
+            "Translate three documentation links and the Maushold family names in generated summaries.",
+            "All five language checks reported zero differences. All 69 plugin tests passed. Upstream regression tests…"
+          ],
+          "author": "easyworld",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "plugin-zh-hans-v3.23.2",
           "tag": "plugin-zh-hans-v3.23.2",
           "publishedAt": "2026-12-31T13:40:52Z",
@@ -1895,22 +1911,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "easyworld",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "plugin-zh-hans-v3.21.0",
-          "tag": "plugin-zh-hans-v3.21.0",
-          "publishedAt": "2026-12-24T13:14:56Z",
-          "url": "https://github.com/easyworld/pokeldn/releases/tag/plugin-zh-hans-v3.21.0",
-          "title": "Simplified Chinese language plugin 3.21.0 (pokeldn 0.76.0)",
-          "summary": "Simplified Chinese language plugin 3.21.0 for pokeldn v0.76.0 (upstream 090b403422f84158b2057c824121769396c4be9d).",
-          "highlights": [
-            "Translate the new FireRed and LeafGreen Linux 7.4 preset, BusyBox preview, on-screen keyboard controls and…",
-            "Update the guide for long trade queues and explain the Scarlet and Violet cancellation fix. Document the…",
-            "All five language checks clean. All 60 plugin tests passed. Selected upstream suites passed 766 tests with…"
-          ],
-          "author": "easyworld",
-          "prerelease": false
         }
       ]
     },
@@ -1918,7 +1918,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "bank_and_mover_offline_patch",
       "description": "luma3ds layeredfs patch for pokemon bank and mover offline using",
       "language": "C",
-      "stars": 52,
+      "stars": 53,
       "releases": [
         {
           "kind": "release",
