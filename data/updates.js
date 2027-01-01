@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2027-01-01T10:33:07+08:00",
+    "updatedAt": "2027-01-01T20:22:57+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -103,7 +103,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9",
       "description": "GodMode9 Explorer - A full access file browser for the Nintendo 3DS console :godmode:",
       "language": "C",
-      "stars": 2719,
+      "stars": 2720,
       "releases": [
         {
           "kind": "release",
@@ -189,7 +189,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "GodMode9i",
       "description": "GodMode9i Explorer - A full access file browser for the Nintendo DS and DSi consoles :godmode:",
       "language": "C",
-      "stars": 673,
+      "stars": 675,
       "releases": [
         {
           "kind": "release",
@@ -636,7 +636,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 296,
+      "stars": 302,
       "releases": [
         {
           "kind": "release",
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4092,
+      "stars": 4096,
       "releases": [
         {
           "kind": "commit",
@@ -860,8 +860,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 354,
+      "stars": 355,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.84.1",
+          "tag": "v0.84.1",
+          "publishedAt": "2027-01-01T10:49:40Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.84.1",
+          "title": "pokeldn v0.84.1",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Every form builds: a Furfrou trim, Arceus and Silvally types, Genesect drives, Origin and Therian forms…",
+            "Take back a GTS offer: an offer still waiting for the lister has a Take it back button that returns the…",
+            "Clear all: a queue of three or more trades or gifts can be emptied at once."
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.83.2",
@@ -922,22 +938,6 @@ window.REPO_PULSE_UPDATES = {
             "Shiny chain, an option of the Roaming Pokemon and Quality of Life mods: beat or catch the same species again…",
             "No wild Pokemon, an option of the Kanto 3D and Minecraft mods: nothing attacks while you look around or build.",
             "Roaming Pokemon and Kanto 3D no longer switch off the small mods sent before them, such as Nuzlocke or…"
-          ],
-          "author": "Decryptu",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.81.1",
-          "tag": "v0.81.1",
-          "publishedAt": "2026-12-26T21:22:38Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.81.1",
-          "title": "pokeldn v0.81.1",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Scrolling on Windows, macOS and Linux: when a box reaches its top or bottom, the same swipe or wheel turn…",
-            "Extract the archive for your computer. On Windows, run pokeldn.exe inside the extracted pokeldn folder.",
-            "macOS: the app is unsigned, so the first launch is blocked. Open it once and close the warning,"
           ],
           "author": "Decryptu",
           "prerelease": false
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9870,
+      "stars": 9871,
       "releases": [
         {
           "kind": "commit",
@@ -1187,7 +1187,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeapi",
       "description": "The Pokémon API",
       "language": "Python",
-      "stars": 5545,
+      "stars": 5547,
       "releases": [
         {
           "kind": "release",
@@ -1274,7 +1274,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PokeLua",
       "description": "Useful lua scripts for RNG abusing in Pokémon games",
       "language": "Lua",
-      "stars": 89,
+      "stars": 90,
       "releases": [
         {
           "kind": "commit",
@@ -1346,6 +1346,18 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.6",
+          "tag": "v0.6",
+          "publishedAt": "2027-01-01T10:31:06Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.6",
+          "title": "PokeRNGPilot v0.6",
+          "summary": "该项目发布了新版本 v0.6，完整变更请查看 GitHub 发布说明。",
+          "highlights": [],
+          "author": "github-actions[bot]",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.5",
           "tag": "v0.5",
           "publishedAt": "2026-12-31T07:06:18Z",
@@ -1401,22 +1413,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "github-actions[bot]",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1",
-          "tag": "v0.1",
-          "publishedAt": "2026-12-24T06:11:37Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.1",
-          "title": "PokeRNGPilot v0.1",
-          "summary": "GBA、NDS 支持 TID/SID、定点、野生、孵化和捕捉乱数。",
-          "highlights": [
-            "GBA、NDS 支持 TID/SID、定点、野生、孵化和捕捉乱数。",
-            "《圆形竞技场》和《XD 暗之旋风》支持 TID/SID、定点乱数和暗影队伍查询。",
-            "3DS 支持启动游戏和查看队伍。"
-          ],
-          "author": "github-actions[bot]",
-          "prerelease": false
         }
       ]
     },
@@ -1424,7 +1420,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8970,
+      "stars": 8975,
       "releases": [
         {
           "kind": "release",
@@ -1770,6 +1766,18 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v2.2.1",
+          "tag": "v2.2.1",
+          "publishedAt": "2027-01-01T02:45:36Z",
+          "url": "https://github.com/LegoFigure11/owoow/releases/tag/v2.2.1",
+          "title": "Enhanced Filters",
+          "summary": "Happy New Year! This release reworks the Shiny, Mark, Aura, and Height filters in the Main Window to use a new custom control that allows the selection of multiple options in the…",
+          "highlights": [],
+          "author": "LegoFigure11",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v2.2.0",
           "tag": "v2.2.0",
           "publishedAt": "2026-12-13T08:51:36Z",
@@ -1812,18 +1820,6 @@ window.REPO_PULSE_UPDATES = {
           "url": "https://github.com/LegoFigure11/owoow/releases/tag/v2.1.0",
           "title": "Fix Level generation and Capture Card Feed improvements",
           "summary": "This release fixes a generation inaccuracy affecting encounters where the min and max level is the same. Thanks to Nyashiro on discord for reporting, and Anubis and Billo for…",
-          "highlights": [],
-          "author": "LegoFigure11",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v2.0.3",
-          "tag": "v2.0.3",
-          "publishedAt": "2026-07-26T07:51:04Z",
-          "url": "https://github.com/LegoFigure11/owoow/releases/tag/v2.0.3",
-          "title": "Filter Update",
-          "summary": "This release adds support for an \"Any Mark except Uncommon\" filter, and also updates the bundle sys-module to be compatible with the latest release (this was meant to be done…",
           "highlights": [],
           "author": "LegoFigure11",
           "prerelease": false
@@ -2030,7 +2026,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "vitepress",
       "description": "Vite & Vue powered static site generator.",
       "language": "TypeScript",
-      "stars": 18652,
+      "stars": 18653,
       "releases": [
         {
           "kind": "release",
