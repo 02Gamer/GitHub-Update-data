@@ -9,7 +9,7 @@
  */
 window.REPO_PULSE_UPDATES = {
   "meta": {
-    "updatedAt": "2027-01-02T19:12:55+08:00",
+    "updatedAt": "2027-01-03T04:36:33+08:00",
     "source": "GitHub",
     "releaseLimit": 5
   },
@@ -18,7 +18,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "TWiLightMenu",
       "description": "DSi Menu replacement for DS/DSi/3DS/2DS",
       "language": "C++",
-      "stars": 4217,
+      "stars": 4219,
       "releases": [
         {
           "kind": "release",
@@ -636,8 +636,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "SV3DS-releases",
       "description": "Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files.",
       "language": "",
-      "stars": 320,
+      "stars": 323,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.1.309",
+          "tag": "v0.1.309",
+          "publishedAt": "2027-01-02T19:59:50Z",
+          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.309",
+          "title": "",
+          "summary": "FBI → Remote Install → Scan QR Code:",
+          "highlights": [
+            "#694 The Way of the Wind books no longer add speed while riding the horse, as in the original.",
+            "#695 Villagers no longer appear late when you enter a building.",
+            "#697 Entering a place with a cutscene goes straight to the cutscene."
+          ],
+          "author": "gonzalo-araoz",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.1.308",
@@ -701,22 +717,6 @@ window.REPO_PULSE_UPDATES = {
           ],
           "author": "gonzalo-araoz",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.1.304",
-          "tag": "v0.1.304",
-          "publishedAt": "2026-12-30T17:20:37Z",
-          "url": "https://github.com/gonzalo-araoz/SV3DS-releases/releases/tag/v0.1.304",
-          "title": "",
-          "summary": "FBI → Remote Install → Scan QR Code:",
-          "highlights": [
-            "#675 The Trout Derby's fishermen no longer vanish on an Old 3DS after leaving the Forest (they were missing…",
-            "#677 Co-op: the deepest mine floor a farmhand reaches is shared with the farm and saved, as in the original…",
-            "#667 Grass tufts are drawn on whole pixels, so they no longer flicker while the screen scrolls."
-          ],
-          "author": "gonzalo-araoz",
-          "prerelease": false
         }
       ]
     },
@@ -724,7 +724,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "MoonTVPlus",
       "description": "MoonTVPlus 是基于 MoonTV v100 二次开发的增强版影视聚合播放器。它在原版基础上新增了外部播放器支持、视频超分、弹幕系统、评论抓取等实用功能，提供更强大的观影体验。",
       "language": "TypeScript",
-      "stars": 4102,
+      "stars": 4103,
       "releases": [
         {
           "kind": "commit",
@@ -860,8 +860,24 @@ window.REPO_PULSE_UPDATES = {
       "name": "pokeldn",
       "description": "An ESP32 board as the radio speaks Nintendo Switch local wireless (LDN/Pia) to Pokémon games on a real Switch: trades and Mystery Gift with FRLG, LGPE, SwSh, BDSP, PLA, SV and PLZA, from the desktop app, Android (USB) or iPhone (Bluetooth).",
       "language": "Python",
-      "stars": 363,
+      "stars": 365,
       "releases": [
+        {
+          "kind": "release",
+          "version": "v0.85.0",
+          "tag": "v0.85.0",
+          "publishedAt": "2027-01-02T16:13:02Z",
+          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.85.0",
+          "title": "pokeldn v0.85.0",
+          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
+          "highlights": [
+            "Much faster mods: FireRed and LeafGreen mods now go through parts of the link the game leaves empty. DOOM…",
+            "Slow games keep the connection: FireRed and LeafGreen sessions follow a game that runs below full speed, as an",
+            "Full speed on Windows: FireRed and LeafGreen sessions ran at 40 to 53 updates a second there instead of 60."
+          ],
+          "author": "Decryptu",
+          "prerelease": false
+        },
         {
           "kind": "release",
           "version": "v0.84.1",
@@ -924,22 +940,6 @@ window.REPO_PULSE_UPDATES = {
             "Localized plugins: plugin tool names, summaries, and console steps are translated when registered."
           ],
           "author": "github-actions[bot]",
-          "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.82.0",
-          "tag": "v0.82.0",
-          "publishedAt": "2026-12-27T08:06:52Z",
-          "url": "https://github.com/Decryptu/pokeldn/releases/tag/v0.82.0",
-          "title": "pokeldn v0.82.0",
-          "summary": "This desktop app trades with seven Pokemon game families on a Switch or Switch 2 through an ESP32 radio connected by USB. Nothing is installed on the console.",
-          "highlights": [
-            "Shiny chain, an option of the Roaming Pokemon and Quality of Life mods: beat or catch the same species again…",
-            "No wild Pokemon, an option of the Kanto 3D and Minecraft mods: nothing attacks while you look around or build.",
-            "Roaming Pokemon and Kanto 3D no longer switch off the small mods sent before them, such as Nuzlocke or…"
-          ],
-          "author": "Decryptu",
           "prerelease": false
         }
       ]
@@ -1119,7 +1119,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Bark",
       "description": "Bark is an iOS App which allows you to push custom notifications to your iPhone",
       "language": "Swift",
-      "stars": 9875,
+      "stars": 9876,
       "releases": [
         {
           "kind": "commit",
@@ -1346,6 +1346,22 @@ window.REPO_PULSE_UPDATES = {
       "releases": [
         {
           "kind": "release",
+          "version": "v0.8",
+          "tag": "v0.8",
+          "publishedAt": "2027-01-02T18:59:55Z",
+          "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.8",
+          "title": "PokeRNGPilot v0.8",
+          "summary": "GBA 五作补齐六种语言的 TID/SID 等待画面。",
+          "highlights": [
+            "GBA 五作补齐六种语言的 TID/SID 等待画面。",
+            "GBA 和 NDS 定点乱数可在选择目标前预览等待画面，点击图片即可放大。",
+            "改进 GBA 野生乱数和孵化乱数。日版代表场景已通过人工验收，其他语言复用适配方案。"
+          ],
+          "author": "github-actions[bot]",
+          "prerelease": false
+        },
+        {
+          "kind": "release",
           "version": "v0.7",
           "tag": "v0.7",
           "publishedAt": "2027-01-01T18:10:09Z",
@@ -1398,21 +1414,6 @@ window.REPO_PULSE_UPDATES = {
           "highlights": [],
           "author": "github-actions[bot]",
           "prerelease": false
-        },
-        {
-          "kind": "release",
-          "version": "v0.3",
-          "tag": "v0.3",
-          "publishedAt": "2026-12-29T17:42:17Z",
-          "url": "https://github.com/HaKu76/PokeRNGPilot/releases/tag/v0.3",
-          "title": "PokeRNGPilot v0.3",
-          "summary": "GBA 和 NGC 读取游戏时默认暂停，可在设置中关闭。",
-          "highlights": [
-            "GBA 和 NGC 读取游戏时默认暂停，可在设置中关闭。",
-            "修复部分 GBA 存档无法自动识别的问题。"
-          ],
-          "author": "github-actions[bot]",
-          "prerelease": false
         }
       ]
     },
@@ -1420,7 +1421,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "RapidOCR",
       "description": "📄 Awesome OCR multiple programing languages toolkits based on ONNX Runtime, OpenVINO, MNN, PaddlePaddle, TensorRT and PyTorch.",
       "language": "Python",
-      "stars": 8981,
+      "stars": 8984,
       "releases": [
         {
           "kind": "release",
@@ -1508,7 +1509,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "Luma3DS",
       "description": "Nintendo 3DS \"Custom Firmware\"",
       "language": "C",
-      "stars": 7034,
+      "stars": 7036,
       "releases": [
         {
           "kind": "release",
@@ -1674,7 +1675,7 @@ window.REPO_PULSE_UPDATES = {
       "name": "PKHeX",
       "description": "Pokémon Save File Editor",
       "language": "C#",
-      "stars": 5374,
+      "stars": 5375,
       "releases": [
         {
           "kind": "release",
